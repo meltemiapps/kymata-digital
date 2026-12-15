@@ -1,0 +1,1844 @@
+{
+ "%@ left": [
+  "Απομένουν %@",
+  "Quedan %@",
+  "Restano %@",
+  "残り %@"
+ ],
+ "%@ voice stays on your radio and hotspot, because its voice coder runs in radio hardware. Switch modes and watch activity from here.": [
+  "Η φωνή %@ μένει στον πομποδέκτη και το hotspot σας, γιατί ο κωδικοποιητής φωνής της λειτουργεί μέσα στον πομποδέκτη. Από εδώ αλλάζετε τύπο και βλέπετε τη δραστηριότητα.",
+  "La voz de %@ se queda en tu radio y tu hotspot, porque su codificador de voz funciona en el hardware de la radio. Desde aquí cambias de modo y ves la actividad.",
+  "La voce %@ resta sulla radio e sull'hotspot, perché il suo codificatore vocale funziona nell'hardware della radio. Da qui cambi modo e segui l'attività.",
+  "%@の音声は無線機とホットスポットで扱います。音声コーデックが無線機のハードウェアで動くためです。ここではモードの切り替えと交信状況の確認ができます。"
+ ],
+ "00": [
+  "00",
+  "00",
+  "00",
+  "00"
+ ],
+ "1. Call": [
+  "1. Κλήση",
+  "1. Llamada",
+  "1. Chiamata",
+  "1. 呼び出し"
+ ],
+ "2. Answer": [
+  "2. Απάντηση",
+  "2. Respuesta",
+  "2. Risposta",
+  "2. 応答"
+ ],
+ "3. Sign off": [
+  "3. Αποχαιρετισμός",
+  "3. Despedida",
+  "3. Saluto finale",
+  "3. 終了"
+ ],
+ "59": [
+  "59",
+  "59",
+  "59",
+  "59"
+ ],
+ "73": [
+  "73",
+  "73",
+  "73",
+  "73"
+ ],
+ "73 means \"best regards\". Say thank you, 73, and both callsigns, then let go. It is always 73, never 73s.": [
+  "Το 73 σημαίνει «τους καλύτερους χαιρετισμούς». Πείτε ευχαριστώ, 73 και τα δύο διακριτικά και αφήστε το πλήκτρο. Λέμε πάντα 73, ποτέ 73s.",
+  "73 significa «saludos cordiales». Da las gracias, di 73 y los dos indicativos, y suelta. Siempre es 73, nunca 73s.",
+  "73 significa \"cordiali saluti\". Ringrazia, di' 73 e i due nominativi, poi rilascia. Si dice sempre 73, mai 73s.",
+  "73は「敬具」にあたる挨拶です。お礼と73、両局のコールサインを言ってからキーを離します。必ず73と言い、73sとは言いません。"
+ ],
+ "99": [
+  "99",
+  "99",
+  "99",
+  "99"
+ ],
+ "A color code from 0 to 15 keeps nearby repeaters apart. Your radio must use the same one as the repeater or hotspot, or it stays silent.": [
+  "Ο κωδικός χρώματος, από 0 έως 15, ξεχωρίζει κοντινούς επαναλήπτες. Ο πομποδέκτης σας πρέπει να έχει τον ίδιο με τον επαναλήπτη ή το hotspot, αλλιώς μένει σιωπηλός.",
+  "Un código de color de 0 a 15 separa repetidores cercanos. Tu radio debe usar el mismo que el repetidor o el hotspot, o no oirás nada.",
+  "Un codice colore da 0 a 15 separa i ripetitori vicini. La radio deve usare lo stesso del ripetitore o dell'hotspot, altrimenti resta muta.",
+  "0から15のカラーコードで近くのレピーターを区別します。無線機はレピーターやホットスポットと同じ番号にします。違うと何も聞こえません。"
+ ],
+ "A reflector links stations over the internet. Each has modules lettered A to Z, like separate rooms. Both stations need the same reflector and the same module.": [
+  "Ο reflector συνδέει σταθμούς μέσω διαδικτύου. Έχει modules από A έως Z, σαν ξεχωριστά δωμάτια. Και οι δύο σταθμοί χρειάζονται τον ίδιο reflector και το ίδιο module.",
+  "Un reflector une estaciones por internet. Cada uno tiene módulos de la A a la Z, como salas separadas. Las dos estaciones necesitan el mismo reflector y el mismo módulo.",
+  "Un reflector collega le stazioni via internet. Ognuno ha moduli dalla A alla Z, come stanze separate. Entrambe le stazioni devono usare lo stesso reflector e lo stesso modulo.",
+  "リフレクターはインターネット経由で局をつなぎます。AからZのモジュールがあり、それぞれ別の部屋のようなものです。両局が同じリフレクターの同じモジュールに入る必要があります。"
+ ],
+ "A talkgroup is a numbered room. TG 91 is worldwide, TG 235 is the UK and TG 202 is Greece. Keying up on a hotspot opens that talkgroup for you, and TG 4000 closes it.": [
+  "Το talkgroup είναι ένα αριθμημένο δωμάτιο. Το TG 91 είναι παγκόσμιο, το TG 235 το Ηνωμένο Βασίλειο και το TG 202 η Ελλάδα. Μια εκπομπή από το hotspot ανοίγει το talkgroup και το TG 4000 το κλείνει.",
+  "Un talkgroup es una sala con número. TG 91 es mundial, TG 235 es Reino Unido y TG 202 es Grecia. Al transmitir desde un hotspot se abre ese talkgroup, y TG 4000 lo cierra.",
+  "Un talkgroup è una stanza numerata. TG 91 è mondiale, TG 235 è il Regno Unito e TG 202 è la Grecia. Trasmettendo da un hotspot si apre quel talkgroup, e TG 4000 lo chiude.",
+  "トークグループは番号のついた部屋です。TG 91は全世界、TG 235は英国、TG 202はギリシャです。ホットスポットから送信するとそのトークグループが開き、TG 4000で閉じます。"
+ ],
+ "AMBE hardware (ThumbDV, DVMEGA)": [
+  "Υλικό AMBE (ThumbDV, DVMEGA)",
+  "Hardware AMBE (ThumbDV, DVMEGA)",
+  "Hardware AMBE (ThumbDV, DVMEGA)",
+  "AMBEハードウェア（ThumbDV、DVMEGA）"
+ ],
+ "AMBEserver address": [
+  "Διεύθυνση AMBEserver",
+  "Dirección de AMBEserver",
+  "Indirizzo AMBEserver",
+  "AMBEserverのアドレス"
+ ],
+ "API key": [
+  "Κλειδί API",
+  "Clave de API",
+  "Chiave API",
+  "APIキー"
+ ],
+ "Academy": [
+  "Ακαδημία",
+  "Academia",
+  "Accademia",
+  "アカデミー"
+ ],
+ "Add": [
+  "Προσθήκη",
+  "Añadir",
+  "Aggiungi",
+  "追加"
+ ],
+ "Add a reflector name and address in Settings.": [
+  "Προσθέστε όνομα και διεύθυνση reflector στις Ρυθμίσεις.",
+  "Añade el nombre y la dirección de un reflector en Ajustes.",
+  "Aggiungi nome e indirizzo di un reflector in Impostazioni.",
+  "設定でリフレクターの名前とアドレスを追加してください。"
+ ],
+ "Add contact": [
+  "Προσθήκη επαφής",
+  "Añadir contacto",
+  "Aggiungi collegamento",
+  "交信を追加"
+ ],
+ "Add your BrandMeister API key in Settings to change talkgroups.": [
+  "Προσθέστε το κλειδί API του BrandMeister στις Ρυθμίσεις για να αλλάζετε talkgroups.",
+  "Añade tu clave de API de BrandMeister en Ajustes para cambiar talkgroups.",
+  "Aggiungi la chiave API di BrandMeister in Impostazioni per modificare i talkgroup.",
+  "トークグループを変更するには、設定でBrandMeisterのAPIキーを追加してください。"
+ ],
+ "Add your BrandMeister server and hotspot password in Settings.": [
+  "Προσθέστε τον διακομιστή BrandMeister και τον κωδικό του hotspot στις Ρυθμίσεις.",
+  "Añade tu servidor de BrandMeister y la contraseña del hotspot en Ajustes.",
+  "Aggiungi il server BrandMeister e la password dell'hotspot in Impostazioni.",
+  "設定でBrandMeisterのサーバーとホットスポットのパスワードを追加してください。"
+ ],
+ "Add your Pi-Star or WPSD address in Settings.": [
+  "Προσθέστε τη διεύθυνση του Pi-Star ή του WPSD στις Ρυθμίσεις.",
+  "Añade la dirección de tu Pi-Star o WPSD en Ajustes.",
+  "Aggiungi l'indirizzo di Pi-Star o WPSD in Impostazioni.",
+  "設定でPi-StarまたはWPSDのアドレスを追加してください。"
+ ],
+ "Add your callsign in Settings and these fill in by themselves.": [
+  "Προσθέστε το διακριτικό σας στις Ρυθμίσεις και τα κείμενα συμπληρώνονται μόνα τους.",
+  "Añade tu indicativo en Ajustes y estos textos se completan solos.",
+  "Aggiungi il tuo nominativo in Impostazioni e questi testi si compilano da soli.",
+  "設定でコールサインを入力すると、自動で反映されます。"
+ ],
+ "Add your hotspot's address in Settings.": [
+  "Προσθέστε τη διεύθυνση του hotspot στις Ρυθμίσεις.",
+  "Añade la dirección de tu hotspot en Ajustes.",
+  "Aggiungi l'indirizzo dell'hotspot in Impostazioni.",
+  "設定でホットスポットのアドレスを追加してください。"
+ ],
+ "Address": [
+  "Διεύθυνση",
+  "Dirección",
+  "Indirizzo",
+  "アドレス"
+ ],
+ "Again": [
+  "Ξανά",
+  "Otra vez",
+  "Di nuovo",
+  "もう一度"
+ ],
+ "All": [
+  "Όλα",
+  "Todos",
+  "Tutti",
+  "すべて"
+ ],
+ "All modes": [
+  "Όλοι οι τύποι",
+  "Todos los modos",
+  "Tutti i modi",
+  "すべてのモード"
+ ],
+ "Allow the microphone in the Settings app to talk.": [
+  "Επιτρέψτε το μικρόφωνο στην εφαρμογή Ρυθμίσεις για να μιλήσετε.",
+  "Permite el micrófono en la app Ajustes para hablar.",
+  "Consenti il microfono nell'app Impostazioni per parlare.",
+  "話すには「設定」アプリでマイクを許可してください。"
+ ],
+ "Amateur radio is public. Anyone may hear, log or record what you transmit, and networks publish who was heard.": [
+  "Ο ραδιοερασιτεχνισμός είναι δημόσιος. Ο καθένας μπορεί να ακούσει, να καταγράψει ή να ηχογραφήσει όσα εκπέμπετε, και τα δίκτυα δημοσιεύουν ποιος ακούστηκε.",
+  "La radioafición es pública. Cualquiera puede oír, anotar o grabar lo que transmites, y las redes publican a quién se ha oído.",
+  "Il radiantismo è pubblico. Chiunque può ascoltare, annotare o registrare ciò che trasmetti, e le reti pubblicano chi è stato ascoltato.",
+  "アマチュア無線は公開の通信です。送信した内容は誰でも聞いたり記録したりでき、ネットワークは受信した局を公開します。"
+ ],
+ "Answer with a report": [
+  "Απαντήστε με αναφορά",
+  "Responde con un reporte",
+  "Rispondi con un rapporto",
+  "レポートを返す"
+ ],
+ "Audio level": [
+  "Στάθμη ήχου",
+  "Nivel de audio",
+  "Livello audio",
+  "音声レベル"
+ ],
+ "Back": [
+  "Πίσω",
+  "Atrás",
+  "Indietro",
+  "戻る"
+ ],
+ "Because the law requires it": [
+  "Επειδή το απαιτεί ο νόμος",
+  "Porque la ley lo exige",
+  "Perché lo impone la legge",
+  "法律で決まっているから"
+ ],
+ "BrandMeister cannot be reached. Check your internet connection.": [
+  "Δεν υπάρχει πρόσβαση στο BrandMeister. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο.",
+  "No se puede acceder a BrandMeister. Comprueba tu conexión a internet.",
+  "BrandMeister non è raggiungibile. Controlla la connessione a internet.",
+  "BrandMeisterに接続できません。インターネット接続を確認してください。"
+ ],
+ "BrandMeister did not accept the API key.": [
+  "Το BrandMeister δεν δέχτηκε το κλειδί API.",
+  "BrandMeister no aceptó la clave de API.",
+  "BrandMeister non ha accettato la chiave API.",
+  "BrandMeisterがAPIキーを受け付けませんでした。"
+ ],
+ "BrandMeister does not know this hotspot ID. It appears once the hotspot has logged in.": [
+  "Το BrandMeister δεν γνωρίζει αυτό το ID hotspot. Εμφανίζεται μόλις συνδεθεί το hotspot.",
+  "BrandMeister no conoce este ID de hotspot. Aparece cuando el hotspot ha iniciado sesión.",
+  "BrandMeister non conosce questo ID hotspot. Compare dopo il primo accesso dell'hotspot.",
+  "BrandMeisterにこのホットスポットIDがありません。ホットスポットがログインすると表示されます。"
+ ],
+ "BrandMeister hotspot": [
+  "Hotspot BrandMeister",
+  "Hotspot BrandMeister",
+  "Hotspot BrandMeister",
+  "BrandMeisterホットスポット"
+ ],
+ "BrandMeister returned an error. Try again later.": [
+  "Το BrandMeister επέστρεψε σφάλμα. Δοκιμάστε αργότερα.",
+  "BrandMeister devolvió un error. Inténtalo más tarde.",
+  "BrandMeister ha restituito un errore. Riprova più tardi.",
+  "BrandMeisterがエラーを返しました。後でもう一度お試しください。"
+ ],
+ "C4FM voice": [
+  "Φωνή C4FM",
+  "Voz C4FM",
+  "Voce C4FM",
+  "C4FMの音声"
+ ],
+ "C4FM, rooms and DG-ID": [
+  "C4FM, δωμάτια και DG-ID",
+  "C4FM, salas y DG-ID",
+  "C4FM, stanze e DG-ID",
+  "C4FM、ルーム、DG-ID"
+ ],
+ "CQ means \"calling any station\". Hold the key, wait for ON AIR, then give your callsign twice: once plainly and once in phonetics. Say which talkgroup you are on and that you are listening.": [
+  "Το CQ σημαίνει «καλώ κάθε σταθμό». Κρατήστε το πλήκτρο, περιμένετε το ON AIR και πείτε το διακριτικό σας δύο φορές: μία κανονικά και μία φωνητικά. Πείτε σε ποιο talkgroup είστε και ότι ακούτε.",
+  "CQ significa «llamada a cualquier estación». Mantén la tecla, espera a ON AIR y di tu indicativo dos veces: una normal y otra con el alfabeto fonético. Di en qué talkgroup estás y que quedas a la escucha.",
+  "CQ significa \"chiamo qualsiasi stazione\". Tieni premuto, aspetta ON AIR, poi di' il nominativo due volte: una normale e una con l'alfabeto fonetico. Indica il talkgroup e che resti in ascolto.",
+  "CQは「各局」を呼び出す合図です。キーを押し続け、ON AIRを待ってからコールサインを2回言います。1回は普通に、もう1回はフォネティックで。トークグループ名と受信に移ることも伝えます。"
+ ],
+ "CQCQCQ": [
+  "CQCQCQ",
+  "CQCQCQ",
+  "CQCQCQ",
+  "CQCQCQ"
+ ],
+ "Call CQ": [
+  "Καλέστε CQ",
+  "Llama CQ",
+  "Chiama CQ",
+  "CQを出す"
+ ],
+ "Calls appear here as they happen.": [
+  "Οι κλήσεις εμφανίζονται εδώ τη στιγμή που γίνονται.",
+  "Las llamadas aparecen aquí según ocurren.",
+  "Le chiamate compaiono qui in tempo reale.",
+  "交信があるとここに表示されます。"
+ ],
+ "Callsign": [
+  "Διακριτικό",
+  "Indicativo",
+  "Nominativo",
+  "コールサイン"
+ ],
+ "Callsign routing and reflectors": [
+  "Δρομολόγηση με διακριτικό και reflectors",
+  "Encaminamiento por indicativo y reflectores",
+  "Instradamento per nominativo e reflector",
+  "コールサインルーティングとリフレクター"
+ ],
+ "Callsigns in every over": [
+  "Διακριτικό σε κάθε εκπομπή",
+  "Indicativo en cada cambio",
+  "Nominativo a ogni passaggio",
+  "送信ごとにコールサイン"
+ ],
+ "Cancel": [
+  "Ακύρωση",
+  "Cancelar",
+  "Annulla",
+  "キャンセル"
+ ],
+ "Carrier dropped. Wait a second...": [
+  "Η φέρουσα έπεσε. Περιμένετε ένα δευτερόλεπτο...",
+  "Portadora caída. Espera un segundo...",
+  "Portante caduta. Aspetta un secondo...",
+  "送信が終わりました。1秒待って..."
+ ],
+ "Channel busy": [
+  "Κατειλημμένο κανάλι",
+  "Canal ocupado",
+  "Canale occupato",
+  "チャンネル使用中"
+ ],
+ "Channel clear": [
+  "Ελεύθερο κανάλι",
+  "Canal libre",
+  "Canale libero",
+  "チャンネルは空いています"
+ ],
+ "Choose TG 235": [
+  "Επιλέξτε TG 235",
+  "Elige TG 235",
+  "Scegli TG 235",
+  "TG 235を選ぶ"
+ ],
+ "Color codes": [
+  "Κωδικοί χρώματος",
+  "Códigos de color",
+  "Codici colore",
+  "カラーコード"
+ ],
+ "Confirm that you hold an amateur radio licence to transmit.": [
+  "Επιβεβαιώστε ότι έχετε άδεια ραδιοερασιτέχνη για να εκπέμψετε.",
+  "Confirma que tienes licencia de radioaficionado para transmitir.",
+  "Conferma di avere una licenza di radioamatore per trasmettere.",
+  "送信するには、アマチュア無線の免許を持っていることを確認してください。"
+ ],
+ "Connect": [
+  "Σύνδεση",
+  "Conectar",
+  "Connetti",
+  "接続"
+ ],
+ "Connect first, then hold to talk.": [
+  "Πρώτα συνδεθείτε, μετά κρατήστε πατημένο για ομιλία.",
+  "Conéctate primero y luego mantén pulsado para hablar.",
+  "Prima connettiti, poi tieni premuto per parlare.",
+  "先に接続してから、長押しして話してください。"
+ ],
+ "Connecting...": [
+  "Σύνδεση...",
+  "Conectando...",
+  "Connessione...",
+  "接続中..."
+ ],
+ "Connection": [
+  "Σύνδεση",
+  "Conexión",
+  "Connessione",
+  "接続方式"
+ ],
+ "Contact": [
+  "Επαφή",
+  "Contacto",
+  "Collegamento",
+  "交信"
+ ],
+ "Contact complete. 73!": [
+  "Η επαφή ολοκληρώθηκε. 73!",
+  "Contacto completado. ¡73!",
+  "Collegamento completato. 73!",
+  "交信完了。73！"
+ ],
+ "Copyright © 2026 Meltemi Apps. Please keep this notice and offer the source code with any copy you share.": [
+  "Copyright © 2026 Meltemi Apps. Διατηρήστε αυτή τη σημείωση και προσφέρετε τον πηγαίο κώδικα με κάθε αντίγραφο που μοιράζεστε.",
+  "Copyright © 2026 Meltemi Apps. Conserva este aviso y ofrece el código fuente con cada copia que compartas.",
+  "Copyright © 2026 Meltemi Apps. Mantieni questo avviso e offri il codice sorgente con ogni copia che condividi.",
+  "Copyright © 2026 Meltemi Apps. 複製を配布するときは、この表示を残し、ソースコードを提供してください。"
+ ],
+ "Correct.": [
+  "Σωστά.",
+  "Correcto.",
+  "Esatto.",
+  "正解です。"
+ ],
+ "Courtesy tones": [
+  "Ήχοι ειδοποίησης",
+  "Tonos de cortesía",
+  "Toni di cortesia",
+  "お知らせ音"
+ ],
+ "Create the API key and the hotspot password in BrandMeister SelfCare. Both are kept in this device's keychain.": [
+  "Δημιουργήστε το κλειδί API και τον κωδικό του hotspot στο BrandMeister SelfCare. Και τα δύο φυλάσσονται στο keychain αυτής της συσκευής.",
+  "Crea la clave de API y la contraseña del hotspot en BrandMeister SelfCare. Ambas se guardan en el llavero de este dispositivo.",
+  "Crea la chiave API e la password dell'hotspot in BrandMeister SelfCare. Entrambe restano nel portachiavi di questo dispositivo.",
+  "APIキーとホットスポットのパスワードはBrandMeister SelfCareで作成します。どちらもこのデバイスのキーチェーンに保存されます。"
+ ],
+ "Current (MQTT)": [
+  "Τρέχουσα (MQTT)",
+  "Actual (MQTT)",
+  "Attuale (MQTT)",
+  "現行（MQTT）"
+ ],
+ "D-STAR": [
+  "D-STAR",
+  "D-STAR",
+  "D-STAR",
+  "D-STAR"
+ ],
+ "D-STAR came from the Japan Amateur Radio League. Each transmission carries your callsign in its header, so the other radio shows who is talking.": [
+  "Το D-STAR δημιουργήθηκε από την Ένωση Ραδιοερασιτεχνών Ιαπωνίας (JARL). Κάθε εκπομπή έχει το διακριτικό σας στην κεφαλίδα της, οπότε ο άλλος πομποδέκτης δείχνει ποιος μιλάει.",
+  "D-STAR nació en la Liga de Radioaficionados de Japón (JARL). Cada transmisión lleva tu indicativo en la cabecera, así la otra radio muestra quién habla.",
+  "D-STAR nasce dalla Japan Amateur Radio League (JARL). Ogni trasmissione porta il tuo nominativo nell'intestazione, così l'altra radio mostra chi parla.",
+  "D-STARは日本アマチュア無線連盟（JARL）が開発しました。送信のたびにヘッダーにコールサインが入るので、相手の無線機に誰が話しているか表示されます。"
+ ],
+ "D-STAR reflector (DExtra)": [
+  "Reflector D-STAR (DExtra)",
+  "Reflector D-STAR (DExtra)",
+  "Reflector D-STAR (DExtra)",
+  "D-STARリフレクター（DExtra）"
+ ],
+ "D-STAR voice uses the AMBE coder, which runs on a licensed chip such as the one in a ThumbDV. The app sends sound to your own chip over your network.": [
+  "Η φωνή D-STAR χρησιμοποιεί τον κωδικοποιητή AMBE, που λειτουργεί σε αδειοδοτημένο τσιπ, όπως του ThumbDV. Η εφαρμογή στέλνει τον ήχο στο δικό σας τσιπ μέσω του δικτύου σας.",
+  "La voz de D-STAR usa el codificador AMBE, que funciona en un chip con licencia como el de un ThumbDV. La app envía el sonido a tu propio chip por tu red.",
+  "La voce D-STAR usa il codificatore AMBE, che funziona su un chip con licenza come quello di un ThumbDV. L'app invia il suono al tuo chip attraverso la tua rete.",
+  "D-STARの音声はAMBEコーデックを使い、ThumbDVなどのライセンス済みチップで動きます。アプリはネットワーク経由でお手持ちのチップに音声を送ります。"
+ ],
+ "DMR": [
+  "DMR",
+  "DMR",
+  "DMR",
+  "DMR"
+ ],
+ "DMR ID %@": [
+  "DMR ID %@",
+  "DMR ID %@",
+  "DMR ID %@",
+  "DMR ID %@"
+ ],
+ "DMR ID (7 digits)": [
+  "DMR ID (7 ψηφία)",
+  "DMR ID (7 cifras)",
+  "DMR ID (7 cifre)",
+  "DMR ID（7桁）"
+ ],
+ "DMR and D-STAR voice is coded by your own AMBE chip, shared on your network with AMBEserver. The app contains no AMBE software.": [
+  "Η φωνή DMR και D-STAR κωδικοποιείται από το δικό σας τσιπ AMBE, που μοιράζεται στο δίκτυό σας με το AMBEserver. Η εφαρμογή δεν περιέχει λογισμικό AMBE.",
+  "La voz de DMR y D-STAR la codifica tu propio chip AMBE, compartido en tu red con AMBEserver. La app no contiene software AMBE.",
+  "La voce DMR e D-STAR è codificata dal tuo chip AMBE, condiviso in rete con AMBEserver. L'app non contiene software AMBE.",
+  "DMRとD-STARの音声は、AMBEserverでネットワークに共有したお手持ちのAMBEチップが処理します。アプリにAMBEソフトウェアは含まれていません。"
+ ],
+ "DMR splits one 12.5 kHz channel into two time slots, TS1 and TS2, that take turns every 30 ms. Two conversations share one repeater. Simple hotspots use a single slot.": [
+  "Το DMR χωρίζει ένα κανάλι 12,5 kHz σε δύο χρονοθυρίδες, TS1 και TS2, που εναλλάσσονται κάθε 30 ms. Δύο συνομιλίες μοιράζονται έναν επαναλήπτη. Τα απλά hotspots χρησιμοποιούν μία.",
+  "DMR divide un canal de 12,5 kHz en dos intervalos, TS1 y TS2, que se alternan cada 30 ms. Dos conversaciones comparten un repetidor. Los hotspots sencillos usan uno solo.",
+  "DMR divide un canale da 12,5 kHz in due slot temporali, TS1 e TS2, che si alternano ogni 30 ms. Due conversazioni condividono un ripetitore. Gli hotspot semplici usano un solo slot.",
+  "DMRは12.5 kHzのチャンネルをTS1とTS2の2つのタイムスロットに分け、30ミリ秒ごとに交互に使います。1台のレピーターで2組が同時に交信できます。簡易なホットスポットは1スロットだけ使います。"
+ ],
+ "Digital links take about a second to open along the whole path. Speak too soon and your first word is lost. The key shows LINKING SLOTS... and then ON AIR • SPEAK NOW.": [
+  "Οι ψηφιακές ζεύξεις χρειάζονται περίπου ένα δευτερόλεπτο για να ανοίξουν σε όλη τη διαδρομή. Αν μιλήσετε νωρίς, χάνεται η πρώτη λέξη. Το πλήκτρο δείχνει ΣΥΝΔΕΣΗ SLOTS... και μετά ON AIR • ΜΙΛΗΣΤΕ.",
+  "Los enlaces digitales tardan cerca de un segundo en abrirse en todo el trayecto. Si hablas antes, se pierde la primera palabra. La tecla muestra ENLAZANDO SLOTS... y luego ON AIR • HABLA YA.",
+  "I collegamenti digitali impiegano circa un secondo ad aprirsi lungo tutto il percorso. Se parli troppo presto, la prima parola va persa. Il tasto mostra COLLEGO GLI SLOT... e poi ON AIR • PARLA ORA.",
+  "デジタル回線は全区間が開くまで約1秒かかります。早く話し始めると最初の言葉が切れます。キーには「スロット接続中...」、続いて「ON AIR • 話してください」と表示されます。"
+ ],
+ "Disconnect": [
+  "Αποσύνδεση",
+  "Desconectar",
+  "Disconnetti",
+  "切断"
+ ],
+ "Disconnect all (TG 4000)": [
+  "Αποσύνδεση όλων (TG 4000)",
+  "Desconectar todos (TG 4000)",
+  "Disconnetti tutti (TG 4000)",
+  "すべて切断（TG 4000）"
+ ],
+ "Disconnect with TG 4000": [
+  "Αποσύνδεση με TG 4000",
+  "Desconecta con TG 4000",
+  "Disconnetti con TG 4000",
+  "TG 4000で切断"
+ ],
+ "Disconnected": [
+  "Αποσυνδέθηκε",
+  "Desconectado",
+  "Disconnesso",
+  "切断されました"
+ ],
+ "Done": [
+  "Τέλος",
+  "Listo",
+  "Fine",
+  "完了"
+ ],
+ "Double tap to start talking, and again to stop.": [
+  "Πατήστε δύο φορές για να μιλήσετε και ξανά για να σταματήσετε.",
+  "Toca dos veces para empezar a hablar y otra vez para parar.",
+  "Tocca due volte per iniziare a parlare e di nuovo per smettere.",
+  "ダブルタップで話し始め、もう一度で終了します。"
+ ],
+ "Dynamic talkgroups": [
+  "Δυναμικά talkgroups",
+  "Talkgroups dinámicos",
+  "Talkgroup dinamici",
+  "ダイナミックトークグループ"
+ ],
+ "Echo test": [
+  "Δοκιμή ηχούς",
+  "Prueba de eco",
+  "Prova eco",
+  "エコーテスト"
+ ],
+ "Edit": [
+  "Επεξεργασία",
+  "Editar",
+  "Modifica",
+  "編集"
+ ],
+ "End": [
+  "Τέλος",
+  "Fin",
+  "Fine",
+  "終了"
+ ],
+ "End with 73": [
+  "Κλείστε με 73",
+  "Termina con 73",
+  "Chiudi con 73",
+  "73で締める"
+ ],
+ "Enter your 7-digit DMR ID in Settings.": [
+  "Εισαγάγετε το 7ψήφιο DMR ID σας στις Ρυθμίσεις.",
+  "Introduce tu DMR ID de 7 cifras en Ajustes.",
+  "Inserisci il tuo DMR ID di 7 cifre in Impostazioni.",
+  "設定で7桁のDMR IDを入力してください。"
+ ],
+ "Enter your callsign in Settings to transmit. Listening needs no licence.": [
+  "Εισαγάγετε το διακριτικό σας στις Ρυθμίσεις για να εκπέμψετε. Η ακρόαση δεν χρειάζεται άδεια.",
+  "Introduce tu indicativo en Ajustes para transmitir. Escuchar no requiere licencia.",
+  "Inserisci il tuo nominativo in Impostazioni per trasmettere. Per ascoltare non serve licenza.",
+  "送信するには設定でコールサインを入力してください。受信だけなら免許は不要です。"
+ ],
+ "Erase everything": [
+  "Διαγραφή όλων",
+  "Borrar todo",
+  "Cancella tutto",
+  "すべて消去"
+ ],
+ "Erase everything at any time from Settings. Deleting the app removes your settings and logbook too.": [
+  "Διαγράψτε τα πάντα όποτε θέλετε από τις Ρυθμίσεις. Η διαγραφή της εφαρμογής αφαιρεί επίσης τις ρυθμίσεις και το ημερολόγιο.",
+  "Borra todo cuando quieras desde Ajustes. Al eliminar la app también se borran tus ajustes y tu libro de guardia.",
+  "Cancella tutto in qualsiasi momento da Impostazioni. Anche eliminando l'app si rimuovono impostazioni e log.",
+  "設定からいつでもすべて消去できます。アプリを削除すると、設定とログも消えます。"
+ ],
+ "Erase everything on this device": [
+  "Διαγραφή όλων από αυτή τη συσκευή",
+  "Borrar todo en este dispositivo",
+  "Cancella tutto da questo dispositivo",
+  "このデバイスのデータをすべて消去"
+ ],
+ "Erase your settings, saved keys and logbook?": [
+  "Διαγραφή ρυθμίσεων, αποθηκευμένων κλειδιών και ημερολογίου;",
+  "¿Borrar tus ajustes, claves guardadas y libro de guardia?",
+  "Cancellare impostazioni, chiavi salvate e log?",
+  "設定、保存したキー、ログを消去しますか？"
+ ],
+ "Every operator has a 7-digit ID, free from RadioID.net once you hold a licence. Networks use it to show your callsign to others.": [
+  "Κάθε χειριστής έχει ένα 7ψήφιο ID, δωρεάν από το RadioID.net μόλις αποκτήσει άδεια. Τα δίκτυα το χρησιμοποιούν για να δείχνουν το διακριτικό σας.",
+  "Cada operador tiene un ID de 7 cifras, gratis en RadioID.net cuando tiene licencia. Las redes lo usan para mostrar tu indicativo.",
+  "Ogni operatore ha un ID di 7 cifre, gratuito su RadioID.net una volta ottenuta la licenza. Le reti lo usano per mostrare il tuo nominativo.",
+  "各オペレーターには7桁のIDがあり、免許を取得するとRadioID.netで無料でもらえます。ネットワークはこれを使ってあなたのコールサインを表示します。"
+ ],
+ "Export ADIF": [
+  "Εξαγωγή ADIF",
+  "Exportar ADIF",
+  "Esporta ADIF",
+  "ADIFを書き出す"
+ ],
+ "Filter": [
+  "Φίλτρο",
+  "Filtro",
+  "Filtro",
+  "フィルター"
+ ],
+ "Finish": [
+  "Ολοκλήρωση",
+  "Terminar",
+  "Termina",
+  "終了"
+ ],
+ "Finished": [
+  "Ολοκληρώθηκε",
+  "Terminada",
+  "Completata",
+  "修了"
+ ],
+ "Four fields": [
+  "Τέσσερα πεδία",
+  "Cuatro campos",
+  "Quattro campi",
+  "4つの項目"
+ ],
+ "Give a report": [
+  "Δώστε αναφορά",
+  "Da un reporte",
+  "Dai un rapporto",
+  "レポートを送る"
+ ],
+ "Greece": [
+  "Ελλάδα",
+  "Grecia",
+  "Grecia",
+  "ギリシャ"
+ ],
+ "Hardware": [
+  "Υλικό",
+  "Hardware",
+  "Hardware",
+  "ハードウェア"
+ ],
+ "Hear yourself back. Nothing leaves this device, so no licence is needed.": [
+  "Ακούστε τη φωνή σας. Τίποτα δεν φεύγει από τη συσκευή, οπότε δεν χρειάζεται άδεια.",
+  "Escúchate a ti mismo. Nada sale de este dispositivo, así que no hace falta licencia.",
+  "Riascolta la tua voce. Nulla esce da questo dispositivo, quindi non serve licenza.",
+  "自分の声を聞き返せます。このデバイスの外には何も送信しないので、免許は不要です。"
+ ],
+ "Hold to talk": [
+  "Κρατήστε για ομιλία",
+  "Mantén para hablar",
+  "Tieni premuto per parlare",
+  "押して話す"
+ ],
+ "Hotspot": [
+  "Hotspot",
+  "Hotspot",
+  "Hotspot",
+  "ホットスポット"
+ ],
+ "Hotspot ID": [
+  "ID hotspot",
+  "ID del hotspot",
+  "ID hotspot",
+  "ホットスポットID"
+ ],
+ "Hotspot activity": [
+  "Δραστηριότητα hotspot",
+  "Actividad del hotspot",
+  "Attività dell'hotspot",
+  "ホットスポットの状況"
+ ],
+ "Hotspot address": [
+  "Διεύθυνση hotspot",
+  "Dirección del hotspot",
+  "Indirizzo hotspot",
+  "ホットスポットのアドレス"
+ ],
+ "Hotspot password": [
+  "Κωδικός hotspot",
+  "Contraseña del hotspot",
+  "Password hotspot",
+  "ホットスポットのパスワード"
+ ],
+ "Hotspot remote (Pi-Star, WPSD)": [
+  "Τηλεχειρισμός hotspot (Pi-Star, WPSD)",
+  "Control del hotspot (Pi-Star, WPSD)",
+  "Controllo hotspot (Pi-Star, WPSD)",
+  "ホットスポットの遠隔操作（Pi-Star、WPSD）"
+ ],
+ "Hotspot suffix (2 digits)": [
+  "Κατάληξη hotspot (2 ψηφία)",
+  "Sufijo del hotspot (2 cifras)",
+  "Suffisso hotspot (2 cifre)",
+  "ホットスポットの接尾番号（2桁）"
+ ],
+ "I hold an amateur radio licence": [
+  "Έχω άδεια ραδιοερασιτέχνη",
+  "Tengo licencia de radioaficionado",
+  "Ho una licenza di radioamatore",
+  "アマチュア無線の免許を持っています"
+ ],
+ "Icom and Kenwood created NXDN. It fits a voice channel into 6.25 kHz, half the width of a DMR channel, with one conversation per channel.": [
+  "Η Icom και η Kenwood δημιούργησαν το NXDN. Χωράει ένα κανάλι φωνής σε 6,25 kHz, το μισό πλάτος ενός καναλιού DMR, με μία συνομιλία ανά κανάλι.",
+  "Icom y Kenwood crearon NXDN. Mete un canal de voz en 6,25 kHz, la mitad de un canal DMR, con una conversación por canal.",
+  "Icom e Kenwood hanno creato NXDN. Un canale voce occupa 6,25 kHz, metà di un canale DMR, con una conversazione per canale.",
+  "NXDNはアイコムとケンウッドが開発しました。音声チャンネルをDMRの半分の6.25 kHzに収め、1チャンネルで1つの交信を行います。"
+ ],
+ "It has no voice coder": [
+  "Δεν έχει κωδικοποιητή φωνής",
+  "No tiene codificador de voz",
+  "Non ha un codificatore vocale",
+  "音声コーデックがないから"
+ ],
+ "It only sends text": [
+  "Στέλνει μόνο κείμενο",
+  "Solo envía texto",
+  "Invia solo testo",
+  "文字しか送らないから"
+ ],
+ "Its voice coder, Codec2, is open": [
+  "Ο κωδικοποιητής φωνής του, Codec2, είναι ανοιχτός",
+  "Su codificador de voz, Codec2, es abierto",
+  "Il suo codificatore vocale, Codec2, è aperto",
+  "音声コーデックのCodec2がオープンだから"
+ ],
+ "Keep it short": [
+  "Μιλήστε σύντομα",
+  "Sé breve",
+  "Sii breve",
+  "短くまとめる"
+ ],
+ "Key up once to open a talkgroup. TG 4000 closes it again.": [
+  "Εκπέμψτε μία φορά για να ανοίξει το talkgroup. Το TG 4000 το κλείνει.",
+  "Transmite una vez para abrir un talkgroup. TG 4000 lo cierra.",
+  "Trasmetti una volta per aprire un talkgroup. TG 4000 lo chiude.",
+  "一度送信するとトークグループが開きます。TG 4000で閉じます。"
+ ],
+ "Key up quickly three times": [
+  "Πατάτε γρήγορα το πλήκτρο τρεις φορές",
+  "Pulsar rápido tres veces",
+  "Premere in fretta tre volte",
+  "素早く3回キーを押す"
+ ],
+ "Kymata Digital": [
+  "Kymata Digital",
+  "Kymata Digital",
+  "Kymata Digital",
+  "Kymata Digital"
+ ],
+ "Kymata Digital is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later. It comes with no warranty.": [
+  "Το Kymata Digital είναι ελεύθερο λογισμικό. Μπορείτε να το χρησιμοποιείτε, να το μελετάτε, να το μοιράζεστε και να το αλλάζετε με την GNU General Public License, έκδοση 3 ή νεότερη. Δεν συνοδεύεται από εγγύηση.",
+  "Kymata Digital es software libre. Puedes usarlo, estudiarlo, compartirlo y cambiarlo bajo la GNU General Public License, versión 3 o posterior. No incluye ninguna garantía.",
+  "Kymata Digital è software libero. Puoi usarlo, studiarlo, condividerlo e modificarlo secondo la GNU General Public License, versione 3 o successiva. Non è fornita alcuna garanzia.",
+  "Kymata Digitalはフリーソフトウェアです。GNU General Public License バージョン3以降のもとで、自由に使用、研究、共有、変更できます。保証はありません。"
+ ],
+ "Kymata Digital log (ADIF)": [
+  "Ημερολόγιο Kymata Digital (ADIF)",
+  "Libro de guardia de Kymata Digital (ADIF)",
+  "Log di Kymata Digital (ADIF)",
+  "Kymata Digitalのログ（ADIF）"
+ ],
+ "LINKING SLOTS...": [
+  "ΣΥΝΔΕΣΗ SLOTS...",
+  "ENLAZANDO SLOTS...",
+  "COLLEGO GLI SLOT...",
+  "スロット接続中..."
+ ],
+ "Last heard": [
+  "Τελευταίες λήψεις",
+  "Últimos oídos",
+  "Ultimi ascoltati",
+  "最近の受信局"
+ ],
+ "Last heard is offline": [
+  "Οι τελευταίες λήψεις είναι εκτός σύνδεσης",
+  "Últimos oídos sin conexión",
+  "Ultimi ascoltati non in linea",
+  "受信局リストはオフラインです"
+ ],
+ "Last heard on TG %@": [
+  "Τελευταίες λήψεις στο TG %@",
+  "Últimos oídos en TG %@",
+  "Ultimi ascoltati su TG %@",
+  "TG %@の受信局"
+ ],
+ "Last heard: %@": [
+  "Τελευταία λήψη: %@",
+  "Último oído: %@",
+  "Ultimo ascoltato: %@",
+  "最後に受信: %@"
+ ],
+ "Last seen": [
+  "Τελευταία σύνδεση",
+  "Última conexión",
+  "Ultima connessione",
+  "最終接続"
+ ],
+ "Leave a gap": [
+  "Αφήστε κενό",
+  "Deja un hueco",
+  "Lascia una pausa",
+  "間を空ける"
+ ],
+ "Leave the talkgroup open and its traffic keeps coming to your hotspot. Send TG 4000 to close it.": [
+  "Αν αφήσετε ανοιχτό το talkgroup, η κίνησή του συνεχίζει να έρχεται στο hotspot σας. Στείλτε TG 4000 για να κλείσει.",
+  "Si dejas abierto el talkgroup, su tráfico sigue llegando a tu hotspot. Envía TG 4000 para cerrarlo.",
+  "Se lasci aperto il talkgroup, il suo traffico continua ad arrivare all'hotspot. Invia TG 4000 per chiuderlo.",
+  "トークグループを開いたままにすると、ホットスポットに音声が届き続けます。TG 4000を送って閉じましょう。"
+ ],
+ "Lessons": [
+  "Μαθήματα",
+  "Lecciones",
+  "Lezioni",
+  "レッスン"
+ ],
+ "Let go too early. Wait for ON AIR and read the whole line.": [
+  "Αφήσατε το πλήκτρο νωρίς. Περιμένετε το ON AIR και διαβάστε όλη τη φράση.",
+  "Has soltado demasiado pronto. Espera a ON AIR y lee la frase entera.",
+  "Hai rilasciato troppo presto. Aspetta ON AIR e leggi tutta la frase.",
+  "離すのが早すぎます。ON AIRを待って、最後まで読みましょう。"
+ ],
+ "Licence": [
+  "Άδεια χρήσης",
+  "Licencia",
+  "Licenza",
+  "ライセンス"
+ ],
+ "Listen first": [
+  "Πρώτα ακούστε",
+  "Primero, escucha",
+  "Prima ascolta",
+  "まず聞く"
+ ],
+ "Listen to check the channel is free": [
+  "Ακούτε αν το κανάλι είναι ελεύθερο",
+  "Escuchar si el canal está libre",
+  "Ascoltare se il canale è libero",
+  "チャンネルが空いているか聞いて確かめる"
+ ],
+ "Listen, call, report, sign off": [
+  "Ακρόαση, κλήση, αναφορά, αποχαιρετισμός",
+  "Escuchar, llamar, reportar, despedirse",
+  "Ascolto, chiamata, rapporto, saluto",
+  "受信、呼び出し、レポート、終了"
+ ],
+ "Listener": [
+  "Ακροατής",
+  "Oyente",
+  "Ascoltatore",
+  "リスナー"
+ ],
+ "Listening": [
+  "Σε ακρόαση",
+  "A la escucha",
+  "In ascolto",
+  "受信待機中"
+ ],
+ "Logbook": [
+  "Ημερολόγιο",
+  "Libro de guardia",
+  "Log",
+  "ログ"
+ ],
+ "Logging contacts": [
+  "Καταγραφή επαφών",
+  "Registrar contactos",
+  "Registrare i collegamenti",
+  "交信を記録する"
+ ],
+ "Logs the contact when you let go": [
+  "Καταγράφει την επαφή μόλις αφήσετε",
+  "Guarda el contacto al soltar",
+  "Registra il collegamento al rilascio",
+  "離すと交信を記録します"
+ ],
+ "M17 and Codec2": [
+  "M17 και Codec2",
+  "M17 y Codec2",
+  "M17 e Codec2",
+  "M17とCodec2"
+ ],
+ "M17 reflector": [
+  "Reflector M17",
+  "Reflector M17",
+  "Reflector M17",
+  "M17リフレクター"
+ ],
+ "M17 voice uses Codec2 by David Rowe and contributors, under the GNU Lesser General Public License 2.1.": [
+  "Η φωνή M17 χρησιμοποιεί το Codec2 του David Rowe και των συνεισφερόντων, με την GNU Lesser General Public License 2.1.",
+  "La voz M17 usa Codec2, de David Rowe y colaboradores, bajo la GNU Lesser General Public License 2.1.",
+  "La voce M17 usa Codec2 di David Rowe e collaboratori, secondo la GNU Lesser General Public License 2.1.",
+  "M17の音声には、David Rowe氏と協力者によるCodec2を、GNU Lesser General Public License 2.1のもとで使用しています。"
+ ],
+ "MQTT name": [
+  "Όνομα MQTT",
+  "Nombre MQTT",
+  "Nome MQTT",
+  "MQTT名"
+ ],
+ "MYCALL is you. URCALL is who you want, usually CQCQCQ. RPT1 and RPT2 are the repeater and its gateway.": [
+  "Το MYCALL είστε εσείς. Το URCALL είναι ποιον καλείτε, συνήθως CQCQCQ. Τα RPT1 και RPT2 είναι ο επαναλήπτης και το gateway του.",
+  "MYCALL eres tú. URCALL es a quién llamas, normalmente CQCQCQ. RPT1 y RPT2 son el repetidor y su gateway.",
+  "MYCALL sei tu. URCALL è chi chiami, di solito CQCQCQ. RPT1 e RPT2 sono il ripetitore e il suo gateway.",
+  "MYCALLは自局、URCALLは相手局で、通常はCQCQCQです。RPT1とRPT2はレピーターとそのゲートウェイです。"
+ ],
+ "Make a full contact with a simulated station, from CQ to 73.": [
+  "Κάντε μια ολόκληρη επαφή με εικονικό σταθμό, από το CQ έως το 73.",
+  "Haz un contacto completo con una estación simulada, de CQ a 73.",
+  "Fai un collegamento completo con una stazione simulata, dal CQ al 73.",
+  "模擬局を相手に、CQから73まで通して交信します。"
+ ],
+ "Matching your radio to the repeater": [
+  "Ταιριάζει τον πομποδέκτη με τον επαναλήπτη",
+  "Hacer coincidir tu radio con el repetidor",
+  "Abbinare la radio al ripetitore",
+  "無線機をレピーターに合わせる"
+ ],
+ "Mode": [
+  "Τύπος",
+  "Modo",
+  "Modo",
+  "モード"
+ ],
+ "Module": [
+  "Module",
+  "Módulo",
+  "Modulo",
+  "モジュール"
+ ],
+ "NXDN": [
+  "NXDN",
+  "NXDN",
+  "NXDN",
+  "NXDN"
+ ],
+ "Name": [
+  "Όνομα",
+  "Nombre",
+  "Nome",
+  "名前"
+ ],
+ "Name (optional)": [
+  "Όνομα (προαιρετικό)",
+  "Nombre (opcional)",
+  "Nome (facoltativo)",
+  "名前（任意）"
+ ],
+ "Narrow channels and RAN": [
+  "Στενά κανάλια και RAN",
+  "Canales estrechos y RAN",
+  "Canali stretti e RAN",
+  "狭帯域チャンネルとRAN"
+ ],
+ "New contact": [
+  "Νέα επαφή",
+  "Nuevo contacto",
+  "Nuovo collegamento",
+  "新しい交信"
+ ],
+ "Next": [
+  "Επόμενο",
+  "Siguiente",
+  "Avanti",
+  "次へ"
+ ],
+ "No DMR ID": [
+  "Χωρίς DMR ID",
+  "Sin DMR ID",
+  "Nessun DMR ID",
+  "DMR IDなし"
+ ],
+ "No analytics, no tracking, no advertising, no crash reporting and no accounts. The app has no server of its own.": [
+  "Χωρίς στατιστικά, παρακολούθηση, διαφημίσεις, αναφορές σφαλμάτων ή λογαριασμούς. Η εφαρμογή δεν έχει δικό της διακομιστή.",
+  "Sin analítica, rastreo, publicidad, informes de fallos ni cuentas. La app no tiene servidor propio.",
+  "Nessuna analisi, nessun tracciamento, nessuna pubblicità, nessuna segnalazione di errori e nessun account. L'app non ha un proprio server.",
+  "分析、追跡、広告、クラッシュ報告、アカウントは一切ありません。アプリ独自のサーバーもありません。"
+ ],
+ "No answer. Check the address and your internet connection.": [
+  "Καμία απάντηση. Ελέγξτε τη διεύθυνση και τη σύνδεσή σας στο διαδίκτυο.",
+  "Sin respuesta. Comprueba la dirección y tu conexión a internet.",
+  "Nessuna risposta. Controlla l'indirizzo e la connessione a internet.",
+  "応答がありません。アドレスとインターネット接続を確認してください。"
+ ],
+ "No contacts yet": [
+  "Καμία επαφή ακόμη",
+  "Aún no hay contactos",
+  "Ancora nessun collegamento",
+  "まだ交信がありません"
+ ],
+ "None": [
+  "Κανένα",
+  "Ninguno",
+  "Nessuno",
+  "なし"
+ ],
+ "None set": [
+  "Δεν έχει οριστεί",
+  "Sin configurar",
+  "Non impostato",
+  "未設定"
+ ],
+ "Not connected": [
+  "Χωρίς σύνδεση",
+  "Sin conexión",
+  "Non connesso",
+  "未接続"
+ ],
+ "Not quite. Try again.": [
+  "Όχι ακριβώς. Δοκιμάστε ξανά.",
+  "No exactamente. Inténtalo otra vez.",
+  "Non proprio. Riprova.",
+  "惜しい。もう一度どうぞ。"
+ ],
+ "Notes": [
+  "Σημειώσεις",
+  "Notas",
+  "Note",
+  "メモ"
+ ],
+ "ON AIR • SPEAK NOW": [
+  "ON AIR • ΜΙΛΗΣΤΕ",
+  "ON AIR • HABLA YA",
+  "ON AIR • PARLA ORA",
+  "ON AIR • 話してください"
+ ],
+ "Older (UDP)": [
+  "Παλαιότερη (UDP)",
+  "Anterior (UDP)",
+  "Precedente (UDP)",
+  "旧方式（UDP）"
+ ],
+ "Open Settings": [
+  "Άνοιγμα Ρυθμίσεων",
+  "Abrir Ajustes",
+  "Apri Impostazioni",
+  "設定を開く"
+ ],
+ "Open from end to end": [
+  "Ανοιχτό από άκρη σε άκρη",
+  "Abierto de principio a fin",
+  "Aperto da un capo all'altro",
+  "すべてがオープン"
+ ],
+ "Open source licence (GPLv3)": [
+  "Άδεια ανοιχτού κώδικα (GPLv3)",
+  "Licencia de código abierto (GPLv3)",
+  "Licenza open source (GPLv3)",
+  "オープンソースライセンス（GPLv3）"
+ ],
+ "Operator": [
+  "Χειριστής",
+  "Operador",
+  "Operatore",
+  "オペレーター"
+ ],
+ "Optional": [
+  "Προαιρετικό",
+  "Opcional",
+  "Facoltativo",
+  "任意"
+ ],
+ "Other": [
+  "Άλλο",
+  "Otro",
+  "Altro",
+  "その他"
+ ],
+ "Other talkgroup": [
+  "Άλλο talkgroup",
+  "Otro talkgroup",
+  "Altro talkgroup",
+  "ほかのトークグループ"
+ ],
+ "Password": [
+  "Κωδικός",
+  "Contraseña",
+  "Password",
+  "パスワード"
+ ],
+ "Phonetic alphabet": [
+  "Φωνητικό αλφάβητο",
+  "Alfabeto fonético",
+  "Alfabeto fonetico",
+  "フォネティックコード"
+ ],
+ "Pick a talkgroup and listen for a minute. If people are talking, wait for a pause. If nobody is, the channel is yours to use.": [
+  "Επιλέξτε ένα talkgroup και ακούστε για ένα λεπτό. Αν κάποιοι μιλούν, περιμένετε μια παύση. Αν δεν μιλάει κανείς, το κανάλι είναι ελεύθερο.",
+  "Elige un talkgroup y escucha un minuto. Si hay gente hablando, espera una pausa. Si no hay nadie, puedes usar el canal.",
+  "Scegli un talkgroup e ascolta per un minuto. Se qualcuno parla, aspetta una pausa. Se non c'è nessuno, il canale è a tua disposizione.",
+  "トークグループを選び、1分ほど聞きます。誰かが話していたら切れ目を待ちます。誰もいなければ、そのまま使えます。"
+ ],
+ "Port": [
+  "Θύρα",
+  "Puerto",
+  "Porta",
+  "ポート"
+ ],
+ "Practice contact": [
+  "Επαφή εξάσκησης",
+  "Contacto de práctica",
+  "Collegamento di prova",
+  "交信の練習"
+ ],
+ "Pre-roll, gaps and time-outs": [
+  "Αναμονή, κενά και όρια χρόνου",
+  "Espera, pausas y tiempo límite",
+  "Attesa, pause e limiti di tempo",
+  "送信前の待ち、間、時間制限"
+ ],
+ "Privacy": [
+  "Απόρρητο",
+  "Privacidad",
+  "Privacy",
+  "プライバシー"
+ ],
+ "Privacy and licence": [
+  "Απόρρητο και άδεια χρήσης",
+  "Privacidad y licencia",
+  "Privacy e licenza",
+  "プライバシーとライセンス"
+ ],
+ "Quiet for now": [
+  "Ησυχία προς το παρόν",
+  "Silencio por ahora",
+  "Per ora silenzio",
+  "今は静かです"
+ ],
+ "RAN and talkgroups": [
+  "RAN και talkgroups",
+  "RAN y talkgroups",
+  "RAN e talkgroup",
+  "RANとトークグループ"
+ ],
+ "Radio amateurs designed M17 as an open standard. Its voice coder, Codec2, is open too, so this app can talk M17 with no extra hardware.": [
+  "Ραδιοερασιτέχνες σχεδίασαν το M17 ως ανοιχτό πρότυπο. Ο κωδικοποιητής φωνής του, Codec2, είναι επίσης ανοιχτός, οπότε η εφαρμογή μιλάει M17 χωρίς επιπλέον υλικό.",
+  "Radioaficionados diseñaron M17 como estándar abierto. Su codificador de voz, Codec2, también es abierto, así que esta app habla M17 sin hardware adicional.",
+  "I radioamatori hanno progettato M17 come standard aperto. Anche il suo codificatore vocale, Codec2, è aperto, quindi l'app parla M17 senza altro hardware.",
+  "M17はアマチュア無線家がオープン規格として設計しました。音声コーデックのCodec2もオープンなので、このアプリだけでM17の交信ができます。"
+ ],
+ "Receiving %@": [
+  "Λήψη %@",
+  "Recibiendo %@",
+  "In ricezione %@",
+  "%@を受信中"
+ ],
+ "Reflector": [
+  "Reflector",
+  "Reflector",
+  "Reflector",
+  "リフレクター"
+ ],
+ "Reflectors and modules": [
+  "Reflectors και modules",
+  "Reflectores y módulos",
+  "Reflector e moduli",
+  "リフレクターとモジュール"
+ ],
+ "Refresh": [
+  "Ανανέωση",
+  "Actualizar",
+  "Aggiorna",
+  "更新"
+ ],
+ "Remove": [
+  "Αφαίρεση",
+  "Eliminar",
+  "Rimuovi",
+  "削除"
+ ],
+ "Report received": [
+  "Αναφορά που λήφθηκε",
+  "Reporte recibido",
+  "Rapporto ricevuto",
+  "受信レポート"
+ ],
+ "Report sent": [
+  "Αναφορά που δόθηκε",
+  "Reporte enviado",
+  "Rapporto inviato",
+  "送信レポート"
+ ],
+ "Rooms and reflectors": [
+  "Δωμάτια και reflectors",
+  "Salas y reflectores",
+  "Stanze e reflector",
+  "ルームとリフレクター"
+ ],
+ "Save": [
+  "Αποθήκευση",
+  "Guardar",
+  "Salva",
+  "保存"
+ ],
+ "Saved": [
+  "Αποθηκεύτηκε",
+  "Guardado",
+  "Salvato",
+  "保存済み"
+ ],
+ "Saved %@ to your logbook. 73!": [
+  "Ο σταθμός %@ καταγράφηκε στο ημερολόγιο. 73!",
+  "%@ guardado en tu libro de guardia. ¡73!",
+  "%@ salvato nel log. 73!",
+  "%@をログに保存しました。73！"
+ ],
+ "Saved to your logbook. Add the other callsign there.": [
+  "Καταγράφηκε στο ημερολόγιο. Προσθέστε εκεί το άλλο διακριτικό.",
+  "Guardado en tu libro de guardia. Añade allí el otro indicativo.",
+  "Salvato nel log. Aggiungi lì l'altro nominativo.",
+  "ログに保存しました。相手のコールサインはログで追加してください。"
+ ],
+ "Select": [
+  "Επιλογή",
+  "Seleccionar",
+  "Seleziona",
+  "選択"
+ ],
+ "Send TG 4000": [
+  "Στέλνετε TG 4000",
+  "Enviar TG 4000",
+  "Inviare TG 4000",
+  "TG 4000を送る"
+ ],
+ "Server": [
+  "Διακομιστής",
+  "Servidor",
+  "Server",
+  "サーバー"
+ ],
+ "Server address": [
+  "Διεύθυνση διακομιστή",
+  "Dirección del servidor",
+  "Indirizzo del server",
+  "サーバーのアドレス"
+ ],
+ "Setting the volume": [
+  "Ρύθμιση έντασης",
+  "Ajustar el volumen",
+  "Regolare il volume",
+  "音量を調整する"
+ ],
+ "Settings": [
+  "Ρυθμίσεις",
+  "Ajustes",
+  "Impostazioni",
+  "設定"
+ ],
+ "Share script": [
+  "Κοινοποίηση κειμένου",
+  "Compartir guion",
+  "Condividi testo",
+  "台本を共有"
+ ],
+ "Short beeps when you can speak and when an over ends. They are never transmitted.": [
+  "Σύντομοι ήχοι όταν μπορείτε να μιλήσετε και όταν τελειώνει μια εκπομπή. Δεν εκπέμπονται ποτέ.",
+  "Pitidos cortos cuando puedes hablar y cuando termina un cambio. Nunca se transmiten.",
+  "Brevi toni quando puoi parlare e quando finisce un passaggio. Non vengono mai trasmessi.",
+  "話せるようになったときと送信が終わったときに短い音が鳴ります。この音は送信されません。"
+ ],
+ "Sign off with 73": [
+  "Αποχαιρετισμός με 73",
+  "Despídete con 73",
+  "Saluta con 73",
+  "73で終える"
+ ],
+ "Simplex": [
+  "Simplex",
+  "Símplex",
+  "Simplex",
+  "シンプレックス"
+ ],
+ "Slot": [
+  "Χρονοθυρίδα",
+  "Slot",
+  "Slot",
+  "スロット"
+ ],
+ "So others can break in and the network can reset": [
+  "Για να μπουν άλλοι και να επανέλθει το δίκτυο",
+  "Para que otros entren y la red se reinicie",
+  "Perché altri possano inserirsi e la rete si ripristini",
+  "ほかの局が入れるように、またネットワークが戻るように"
+ ],
+ "Someone answered. Let them finish, leave a gap, then read: %@": [
+  "Κάποιος απάντησε. Αφήστε τον να τελειώσει, αφήστε κενό και διαβάστε: %@",
+  "Alguien ha respondido. Deja que termine, espera un hueco y lee: %@",
+  "Qualcuno ha risposto. Lascialo finire, fai una pausa, poi leggi: %@",
+  "応答がありました。終わるのを待ち、間を空けてから読みます: %@"
+ ],
+ "Someone is talking. Wait for them to finish.": [
+  "Κάποιος μιλάει. Περιμένετε να τελειώσει.",
+  "Alguien está hablando. Espera a que termine.",
+  "Qualcuno sta parlando. Aspetta che finisca.",
+  "ほかの局が話しています。終わるまでお待ちください。"
+ ],
+ "Sound": [
+  "Ήχος",
+  "Sonido",
+  "Suono",
+  "サウンド"
+ ],
+ "Source code": [
+  "Πηγαίος κώδικας",
+  "Código fuente",
+  "Codice sorgente",
+  "ソースコード"
+ ],
+ "Start": [
+  "Έναρξη",
+  "Inicio",
+  "Inizio",
+  "開始"
+ ],
+ "Static talkgroups": [
+  "Στατικά talkgroups",
+  "Talkgroups estáticos",
+  "Talkgroup statici",
+  "スタティックトークグループ"
+ ],
+ "Station": [
+  "Σταθμός",
+  "Estación",
+  "Stazione",
+  "相手局"
+ ],
+ "Status": [
+  "Κατάσταση",
+  "Estado",
+  "Stato",
+  "状態"
+ ],
+ "Step %lld of %lld": [
+  "Βήμα %lld από %lld",
+  "Paso %lld de %lld",
+  "Passo %lld di %lld",
+  "ステップ %lld / %lld"
+ ],
+ "Step %lld of 5": [
+  "Βήμα %lld από 5",
+  "Paso %lld de 5",
+  "Passo %lld di 5",
+  "ステップ %lld / 5"
+ ],
+ "Support": [
+  "Υποστήριξη",
+  "Soporte",
+  "Assistenza",
+  "サポート"
+ ],
+ "Switch hotspot to %@": [
+  "Αλλαγή του hotspot σε %@",
+  "Cambiar hotspot a %@",
+  "Passa l'hotspot a %@",
+  "ホットスポットを%@に切り替える"
+ ],
+ "Switch your hotspot to NXDN from the transceiver, talk on your radio, and follow the activity there.": [
+  "Γυρίστε το hotspot σε NXDN από την καρτέλα Πομποδέκτης, μιλήστε από τον πομποδέκτη σας και δείτε εκεί τη δραστηριότητα.",
+  "Cambia tu hotspot a NXDN desde el transceptor, habla con tu radio y sigue allí la actividad.",
+  "Passa l'hotspot a NXDN dal ricetrasmettitore, parla con la tua radio e segui lì l'attività.",
+  "「トランシーバー」でホットスポットをNXDNに切り替え、お手持ちの無線機で話し、状況をそこで確認します。"
+ ],
+ "Switch your hotspot to YSF from the transceiver, talk on your radio, and follow the activity there.": [
+  "Γυρίστε το hotspot σε YSF από την καρτέλα Πομποδέκτης, μιλήστε από τον πομποδέκτη σας και δείτε εκεί τη δραστηριότητα.",
+  "Cambia tu hotspot a YSF desde el transceptor, habla con tu radio y sigue allí la actividad.",
+  "Passa l'hotspot a YSF dal ricetrasmettitore, parla con la tua radio e segui lì l'attività.",
+  "「トランシーバー」でホットスポットをYSFに切り替え、お手持ちの無線機で話し、状況をそこで確認します。"
+ ],
+ "TG 235": [
+  "TG 235",
+  "TG 235",
+  "TG 235",
+  "TG 235"
+ ],
+ "TG 4000": [
+  "TG 4000",
+  "TG 4000",
+  "TG 4000",
+  "TG 4000"
+ ],
+ "TG 4000 Disconnect": [
+  "TG 4000 Αποσύνδεση",
+  "TG 4000 Desconectar",
+  "TG 4000 Disconnetti",
+  "TG 4000 切断"
+ ],
+ "TG 91": [
+  "TG 91",
+  "TG 91",
+  "TG 91",
+  "TG 91"
+ ],
+ "TIME OUT • RELEASE THE KEY": [
+  "ΤΕΛΟΣ ΧΡΟΝΟΥ • ΑΦΗΣΤΕ ΤΟ ΠΛΗΚΤΡΟ",
+  "TIEMPO AGOTADO • SUELTA LA TECLA",
+  "TEMPO SCADUTO • RILASCIA IL TASTO",
+  "時間切れ • キーを離してください"
+ ],
+ "Talkgroup": [
+  "Talkgroup",
+  "Talkgroup",
+  "Talkgroup",
+  "トークグループ"
+ ],
+ "Talkgroup number": [
+  "Αριθμός talkgroup",
+  "Número de talkgroup",
+  "Numero del talkgroup",
+  "トークグループ番号"
+ ],
+ "Talkgroup or reflector": [
+  "Talkgroup ή reflector",
+  "Talkgroup o reflector",
+  "Talkgroup o reflector",
+  "トークグループまたはリフレクター"
+ ],
+ "Talkgroups": [
+  "Talkgroups",
+  "Talkgroups",
+  "Talkgroup",
+  "トークグループ"
+ ],
+ "Talkgroups, time slots, color codes": [
+  "Talkgroups, χρονοθυρίδες, κωδικοί χρώματος",
+  "Talkgroups, intervalos, códigos de color",
+  "Talkgroup, slot, codici colore",
+  "トークグループ、タイムスロット、カラーコード"
+ ],
+ "Talking": [
+  "Μιλάει",
+  "Hablando",
+  "Sta parlando",
+  "送信中"
+ ],
+ "That address is not usable. Check the host name and port in Settings.": [
+  "Αυτή η διεύθυνση δεν είναι έγκυρη. Ελέγξτε το όνομα και τη θύρα στις Ρυθμίσεις.",
+  "Esa dirección no es válida. Comprueba el nombre y el puerto en Ajustes.",
+  "Questo indirizzo non è utilizzabile. Controlla nome host e porta in Impostazioni.",
+  "このアドレスは使用できません。設定でホスト名とポートを確認してください。"
+ ],
+ "That does not look like a callsign.": [
+  "Αυτό δεν μοιάζει με διακριτικό.",
+  "Eso no parece un indicativo.",
+  "Non sembra un nominativo.",
+  "コールサインの形式ではないようです。"
+ ],
+ "That is not the talkgroup you need here.": [
+  "Δεν είναι αυτό το talkgroup που χρειάζεστε εδώ.",
+  "Ese no es el talkgroup que necesitas ahora.",
+  "Non è il talkgroup che serve qui.",
+  "ここで使うトークグループではありません。"
+ ],
+ "The Radio Access Number, 0 to 63, works like a color code: match it to the repeater. Talkgroups choose who hears you, as on DMR.": [
+  "Ο αριθμός RAN, από 0 έως 63, λειτουργεί σαν κωδικός χρώματος: βάλτε τον ίδιο με τον επαναλήπτη. Τα talkgroups ορίζουν ποιος σας ακούει, όπως στο DMR.",
+  "El número RAN, de 0 a 63, funciona como un código de color: usa el del repetidor. Los talkgroups deciden quién te oye, como en DMR.",
+  "Il numero RAN, da 0 a 63, funziona come un codice colore: usa quello del ripetitore. I talkgroup decidono chi ti ascolta, come in DMR.",
+  "RAN（0〜63）はカラーコードと同じ役割で、レピーターに合わせます。誰に届くかはDMRと同じくトークグループで決まります。"
+ ],
+ "The app stops transmitting after 180 seconds. Aim for under a minute, so others get their turn.": [
+  "Η εφαρμογή σταματά την εκπομπή μετά από 180 δευτερόλεπτα. Μιλήστε λιγότερο από ένα λεπτό, για να πάρουν σειρά και οι άλλοι.",
+  "La app deja de transmitir a los 180 segundos. Procura hablar menos de un minuto para que otros tengan su turno.",
+  "L'app smette di trasmettere dopo 180 secondi. Resta sotto il minuto, così anche gli altri hanno il loro turno.",
+  "180秒で送信は自動的に止まります。ほかの局にも順番が回るよう、1分以内を目安にしましょう。"
+ ],
+ "The hotspot accepted the change.": [
+  "Το hotspot δέχτηκε την αλλαγή.",
+  "El hotspot aceptó el cambio.",
+  "L'hotspot ha accettato la modifica.",
+  "ホットスポットが変更を受け付けました。"
+ ],
+ "The hotspot refused the change. Turn the mode on in its settings first.": [
+  "Το hotspot αρνήθηκε την αλλαγή. Ενεργοποιήστε πρώτα τον τύπο στις ρυθμίσεις του.",
+  "El hotspot rechazó el cambio. Activa primero el modo en su configuración.",
+  "L'hotspot ha rifiutato la modifica. Attiva prima il modo nelle sue impostazioni.",
+  "ホットスポットが変更を拒否しました。先にホットスポット側でモードを有効にしてください。"
+ ],
+ "The keychain did not accept this. Unlock the device and try again.": [
+  "Το keychain δεν το δέχτηκε. Ξεκλειδώστε τη συσκευή και δοκιμάστε ξανά.",
+  "El llavero no lo aceptó. Desbloquea el dispositivo e inténtalo de nuevo.",
+  "Il portachiavi non l'ha accettata. Sblocca il dispositivo e riprova.",
+  "キーチェーンに保存できませんでした。デバイスのロックを解除してもう一度お試しください。"
+ ],
+ "The microphone is on only while you hold the talk key. Nothing is recorded.": [
+  "Το μικρόφωνο λειτουργεί μόνο όσο κρατάτε το πλήκτρο ομιλίας. Τίποτα δεν ηχογραφείται.",
+  "El micrófono solo funciona mientras mantienes la tecla de hablar. No se graba nada.",
+  "Il microfono è attivo solo mentre tieni premuto il tasto per parlare. Nulla viene registrato.",
+  "マイクは送信キーを押している間だけオンになります。録音はしません。"
+ ],
+ "The network is unreachable.": [
+  "Το δίκτυο δεν είναι προσβάσιμο.",
+  "No se puede acceder a la red.",
+  "La rete non è raggiungibile.",
+  "ネットワークに接続できません。"
+ ],
+ "The open digital voice mode": [
+  "Ο ανοιχτός τύπος ψηφιακής φωνής",
+  "El modo de voz digital abierto",
+  "Il modo vocale digitale aperto",
+  "オープンなデジタル音声モード"
+ ],
+ "The other end closed the connection.": [
+  "Η άλλη πλευρά έκλεισε τη σύνδεση.",
+  "El otro extremo cerró la conexión.",
+  "L'altra parte ha chiuso la connessione.",
+  "相手側が接続を閉じました。"
+ ],
+ "The other end refused the connection. Your callsign or module may not be accepted there.": [
+  "Η άλλη πλευρά αρνήθηκε τη σύνδεση. Ίσως δεν δέχεται το διακριτικό ή το module σας.",
+  "El otro extremo rechazó la conexión. Puede que no acepte tu indicativo o el módulo.",
+  "L'altra parte ha rifiutato la connessione. Forse non accetta il nominativo o il modulo.",
+  "接続を拒否されました。コールサインまたはモジュールが受け付けられていない可能性があります。"
+ ],
+ "The password was not accepted.": [
+  "Ο κωδικός δεν έγινε δεκτός.",
+  "No se aceptó la contraseña.",
+  "La password non è stata accettata.",
+  "パスワードが正しくありません。"
+ ],
+ "This app is independent. DMR, D-STAR, YSF, NXDN, AMBE, BrandMeister, MMDVM, Pi-Star, ThumbDV and DVMEGA are names or trademarks of their owners, used only to say what the app works with.": [
+  "Η εφαρμογή είναι ανεξάρτητη. Τα DMR, D-STAR, YSF, NXDN, AMBE, BrandMeister, MMDVM, Pi-Star, ThumbDV και DVMEGA είναι ονόματα ή σήματα των κατόχων τους και αναφέρονται μόνο για να δείξουν με τι συνεργάζεται η εφαρμογή.",
+  "Esta app es independiente. DMR, D-STAR, YSF, NXDN, AMBE, BrandMeister, MMDVM, Pi-Star, ThumbDV y DVMEGA son nombres o marcas de sus titulares y solo se usan para indicar con qué funciona la app.",
+  "Questa app è indipendente. DMR, D-STAR, YSF, NXDN, AMBE, BrandMeister, MMDVM, Pi-Star, ThumbDV e DVMEGA sono nomi o marchi dei rispettivi titolari, usati solo per indicare con cosa funziona l'app.",
+  "このアプリは独立したものです。DMR、D-STAR、YSF、NXDN、AMBE、BrandMeister、MMDVM、Pi-Star、ThumbDV、DVMEGAは各所有者の名称または商標で、対応先を示すためにのみ使用しています。"
+ ],
+ "This cannot be undone. Export your logbook first if you want to keep it.": [
+  "Δεν αναιρείται. Εξαγάγετε πρώτα το ημερολόγιο αν θέλετε να το κρατήσετε.",
+  "No se puede deshacer. Exporta antes tu libro de guardia si quieres conservarlo.",
+  "Non si può annullare. Esporta prima il log se vuoi conservarlo.",
+  "この操作は取り消せません。ログを残したい場合は先に書き出してください。"
+ ],
+ "This is a rehearsal. Nothing is transmitted. Start by opening the UK Wide talkgroup.": [
+  "Αυτή είναι πρόβα. Τίποτα δεν εκπέμπεται. Ξεκινήστε ανοίγοντας το talkgroup του Ηνωμένου Βασιλείου.",
+  "Esto es un ensayo. No se transmite nada. Empieza abriendo el talkgroup de Reino Unido.",
+  "Questa è una prova. Non si trasmette nulla. Inizia aprendo il talkgroup del Regno Unito.",
+  "これは練習です。実際には何も送信されません。まず英国のトークグループを開きます。"
+ ],
+ "This mode needs your own AMBE hardware. Add its address in Settings.": [
+  "Αυτός ο τύπος χρειάζεται δικό σας υλικό AMBE. Προσθέστε τη διεύθυνσή του στις Ρυθμίσεις.",
+  "Este modo necesita tu propio hardware AMBE. Añade su dirección en Ajustes.",
+  "Questo modo richiede un tuo hardware AMBE. Aggiungi il suo indirizzo in Impostazioni.",
+  "このモードにはお手持ちのAMBEハードウェアが必要です。設定でアドレスを追加してください。"
+ ],
+ "Time to end. Wait for the gap, then read: %@": [
+  "Ώρα για κλείσιμο. Περιμένετε το κενό και διαβάστε: %@",
+  "Hora de terminar. Espera el hueco y lee: %@",
+  "È ora di chiudere. Aspetta la pausa, poi leggi: %@",
+  "締めくくりです。間を待ってから読みます: %@"
+ ],
+ "Timing and good manners": [
+  "Χρονισμός και καλοί τρόποι",
+  "Tiempos y buenas maneras",
+  "Tempi e buone maniere",
+  "タイミングとマナー"
+ ],
+ "To save battery": [
+  "Για οικονομία μπαταρίας",
+  "Para ahorrar batería",
+  "Per risparmiare batteria",
+  "電池を節約するため"
+ ],
+ "Too many requests. Wait a minute and try again.": [
+  "Πάρα πολλά αιτήματα. Περιμένετε ένα λεπτό και δοκιμάστε ξανά.",
+  "Demasiadas solicitudes. Espera un minuto e inténtalo de nuevo.",
+  "Troppe richieste. Aspetta un minuto e riprova.",
+  "リクエストが多すぎます。1分待ってからお試しください。"
+ ],
+ "Too soon. Leave a full second after the carrier drops.": [
+  "Πολύ νωρίς. Αφήστε ένα ολόκληρο δευτερόλεπτο αφού πέσει η φέρουσα.",
+  "Demasiado pronto. Deja un segundo entero tras caer la portadora.",
+  "Troppo presto. Lascia un secondo intero dopo la caduta della portante.",
+  "早すぎます。相手の送信が終わってから丸1秒待ちましょう。"
+ ],
+ "Transceiver": [
+  "Πομποδέκτης",
+  "Transceptor",
+  "Ricetrasmettitore",
+  "トランシーバー"
+ ],
+ "Transmitting is locked. Listening and lessons work without a licence.": [
+  "Η εκπομπή είναι κλειδωμένη. Η ακρόαση και τα μαθήματα δεν χρειάζονται άδεια.",
+  "La transmisión está bloqueada. Escuchar y las lecciones no requieren licencia.",
+  "La trasmissione è bloccata. Ascolto e lezioni funzionano senza licenza.",
+  "送信はロックされています。受信とレッスンは免許なしで使えます。"
+ ],
+ "Transmitting is unlocked once your callsign is set.": [
+  "Η εκπομπή ξεκλειδώνει μόλις ορίσετε το διακριτικό σας.",
+  "La transmisión se desbloquea al configurar tu indicativo.",
+  "La trasmissione si sblocca quando imposti il nominativo.",
+  "コールサインを設定すると送信できるようになります。"
+ ],
+ "Try again": [
+  "Δοκιμάστε ξανά",
+  "Reintentar",
+  "Riprova",
+  "再試行"
+ ],
+ "Try it safely": [
+  "Δοκιμάστε με ασφάλεια",
+  "Pruébalo sin riesgo",
+  "Prova in sicurezza",
+  "安心して試す"
+ ],
+ "Trying again shortly.": [
+  "Νέα προσπάθεια σε λίγο.",
+  "Se reintentará en breve.",
+  "Nuovo tentativo a breve.",
+  "まもなく再試行します。"
+ ],
+ "Turn on Remote Control in the hotspot's MMDVM settings. Only use this on a network you trust.": [
+  "Ενεργοποιήστε το Remote Control στις ρυθμίσεις MMDVM του hotspot. Χρησιμοποιήστε το μόνο σε δίκτυο που εμπιστεύεστε.",
+  "Activa Remote Control en la configuración MMDVM del hotspot. Úsalo solo en una red de confianza.",
+  "Attiva Remote Control nelle impostazioni MMDVM dell'hotspot. Usalo solo su una rete fidata.",
+  "ホットスポットのMMDVM設定でRemote Controlを有効にしてください。信頼できるネットワークでのみ使用してください。"
+ ],
+ "Two stations are finishing. Wait for the carrier to drop, leave a second, then hold the key and read: %@": [
+  "Δύο σταθμοί τελειώνουν. Περιμένετε να πέσει η φέρουσα, αφήστε ένα δευτερόλεπτο, κρατήστε το πλήκτρο και διαβάστε: %@",
+  "Dos estaciones están terminando. Espera a que caiga la portadora, deja un segundo, mantén la tecla y lee: %@",
+  "Due stazioni stanno finendo. Aspetta che cada la portante, lascia un secondo, poi tieni premuto e leggi: %@",
+  "2局の交信が終わるところです。送信が終わるのを待ち、1秒空けてからキーを押し続けて読みます: %@"
+ ],
+ "Two time slots": [
+  "Δύο χρονοθυρίδες",
+  "Dos intervalos",
+  "Due slot temporali",
+  "2つのタイムスロット"
+ ],
+ "Type a callsign or word": [
+  "Γράψτε διακριτικό ή λέξη",
+  "Escribe un indicativo o una palabra",
+  "Scrivi un nominativo o una parola",
+  "コールサインや単語を入力"
+ ],
+ "UK Wide": [
+  "Ηνωμένο Βασίλειο",
+  "Reino Unido",
+  "Regno Unito",
+  "英国全域"
+ ],
+ "Use Echo test in the transceiver to hear how you sound. It stays on this device, so you can practise before you are licensed.": [
+  "Χρησιμοποιήστε τη Δοκιμή ηχούς στον πομποδέκτη για να ακούσετε πώς ακούγεστε. Μένει στη συσκευή, οπότε εξασκείστε πριν πάρετε άδεια.",
+  "Usa la Prueba de eco en el transceptor para oír cómo suenas. Se queda en este dispositivo, así que puedes practicar antes de tener licencia.",
+  "Usa la Prova eco nel ricetrasmettitore per sentire come suoni. Resta su questo dispositivo, quindi puoi esercitarti prima della licenza.",
+  "「トランシーバー」のエコーテストで自分の声を確認できます。デバイス内だけで動くので、免許を取る前でも練習できます。"
+ ],
+ "User name": [
+  "Όνομα χρήστη",
+  "Usuario",
+  "Nome utente",
+  "ユーザー名"
+ ],
+ "Version": [
+  "Έκδοση",
+  "Versión",
+  "Versione",
+  "バージョン"
+ ],
+ "Very narrow": [
+  "Πολύ στενό",
+  "Muy estrecho",
+  "Molto stretto",
+  "とても狭い帯域"
+ ],
+ "View": [
+  "Προβολή",
+  "Vista",
+  "Vista",
+  "表示"
+ ],
+ "Voice hardware": [
+  "Υλικό φωνής",
+  "Hardware de voz",
+  "Hardware vocale",
+  "音声ハードウェア"
+ ],
+ "Wait for ON AIR": [
+  "Περιμένετε το ON AIR",
+  "Espera a ON AIR",
+  "Aspetta ON AIR",
+  "ON AIRを待つ"
+ ],
+ "We collect nothing": [
+  "Δεν συλλέγουμε τίποτα",
+  "No recopilamos nada",
+  "Non raccogliamo nulla",
+  "何も収集しません"
+ ],
+ "Well done.": [
+  "Μπράβο.",
+  "Bien hecho.",
+  "Ben fatto.",
+  "よくできました。"
+ ],
+ "What do you do before calling CQ?": [
+  "Τι κάνετε πριν καλέσετε CQ;",
+  "¿Qué haces antes de llamar CQ?",
+  "Cosa fai prima di chiamare CQ?",
+  "CQを出す前に何をしますか？"
+ ],
+ "What goes in URCALL for a general call?": [
+  "Τι μπαίνει στο URCALL για γενική κλήση;",
+  "¿Qué va en URCALL para una llamada general?",
+  "Cosa va in URCALL per una chiamata generale?",
+  "一般呼び出しのとき、URCALLには何を入れますか？"
+ ],
+ "What is the RAN for?": [
+  "Σε τι χρησιμεύει το RAN;",
+  "¿Para qué sirve el RAN?",
+  "A cosa serve il RAN?",
+  "RANは何のためのものですか？"
+ ],
+ "What makes M17 voice free to use?": [
+  "Τι κάνει τη φωνή M17 ελεύθερη στη χρήση;",
+  "¿Por qué la voz M17 es de uso libre?",
+  "Perché la voce M17 è libera da usare?",
+  "M17の音声を自由に使えるのはなぜですか？"
+ ],
+ "When someone answers, say their callsign then yours. On digital voice a clear signal is simply \"five and nine\". Add your name and town, then hand back.": [
+  "Όταν κάποιος απαντήσει, πείτε το διακριτικό του και μετά το δικό σας. Στην ψηφιακή φωνή ένα καθαρό σήμα είναι απλώς «πέντε και εννέα». Προσθέστε το όνομα και την πόλη σας και δώστε τον λόγο.",
+  "Cuando alguien responda, di su indicativo y luego el tuyo. En voz digital, una señal clara es simplemente «cinco nueve». Añade tu nombre y tu ciudad, y cede el cambio.",
+  "Quando qualcuno risponde, di' il suo nominativo e poi il tuo. Nella voce digitale un segnale chiaro è semplicemente \"cinque e nove\". Aggiungi nome e città, poi ripassa.",
+  "応答があったら、相手のコールサイン、自局の順に言います。デジタル音声でよく聞こえるときは「ファイブ・ナイン」と伝えます。名前と町名を添えて相手に渡します。"
+ ],
+ "When the other station stops, count one second before you key up. The gap lets the network reset and lets a third station join in.": [
+  "Όταν ο άλλος σταθμός σταματήσει, μετρήστε ένα δευτερόλεπτο πριν εκπέμψετε. Το κενό αφήνει το δίκτυο να επανέλθει και έναν τρίτο σταθμό να μπει.",
+  "Cuando la otra estación termine, cuenta un segundo antes de transmitir. El hueco permite que la red se reinicie y que entre una tercera estación.",
+  "Quando l'altra stazione finisce, conta un secondo prima di trasmettere. La pausa permette alla rete di ripristinarsi e a una terza stazione di entrare.",
+  "相手が終わったら、1秒数えてから送信します。その間にネットワークが元に戻り、ほかの局も入れます。"
+ ],
+ "When you connect, the app talks straight to the reflector, BrandMeister server or hotspot you chose. They see your internet address, and your callsign or DMR ID when you identify yourself.": [
+  "Όταν συνδέεστε, η εφαρμογή μιλάει απευθείας με τον reflector, τον διακομιστή BrandMeister ή το hotspot που επιλέξατε. Βλέπουν τη διεύθυνσή σας στο διαδίκτυο και το διακριτικό ή το DMR ID σας όταν ταυτοποιείστε.",
+  "Al conectarte, la app habla directamente con el reflector, el servidor de BrandMeister o el hotspot que elegiste. Ven tu dirección de internet, y tu indicativo o DMR ID cuando te identificas.",
+  "Quando ti connetti, l'app parla direttamente con il reflector, il server BrandMeister o l'hotspot che hai scelto. Vedono il tuo indirizzo internet e, quando ti identifichi, il nominativo o il DMR ID.",
+  "接続すると、アプリは選んだリフレクター、BrandMeisterサーバー、ホットスポットと直接通信します。相手にはIPアドレスと、名乗ったときはコールサインまたはDMR IDが伝わります。"
+ ],
+ "Which DG-ID hears every group?": [
+  "Ποιο DG-ID ακούει όλες τις ομάδες;",
+  "¿Qué DG-ID oye todos los grupos?",
+  "Quale DG-ID ascolta tutti i gruppi?",
+  "すべてのグループが聞こえるDG-IDはどれですか？"
+ ],
+ "Which talkgroup disconnects your hotspot?": [
+  "Ποιο talkgroup αποσυνδέει το hotspot σας;",
+  "¿Qué talkgroup desconecta tu hotspot?",
+  "Quale talkgroup disconnette il tuo hotspot?",
+  "ホットスポットを切断するトークグループはどれですか？"
+ ],
+ "Why leave a second between overs?": [
+  "Γιατί αφήνουμε ένα δευτερόλεπτο ανάμεσα στις εκπομπές;",
+  "¿Por qué dejar un segundo entre cambios?",
+  "Perché lasciare un secondo tra i passaggi?",
+  "送信の間に1秒空けるのはなぜですか？"
+ ],
+ "Wires-X rooms and YSF reflectors link repeaters and hotspots. A DG-ID from 00 to 99 picks a group, and 00 hears them all.": [
+  "Τα δωμάτια Wires-X και οι YSF reflectors συνδέουν επαναλήπτες και hotspots. Το DG-ID, από 00 έως 99, επιλέγει ομάδα και το 00 τις ακούει όλες.",
+  "Las salas Wires-X y los reflectores YSF unen repetidores y hotspots. Un DG-ID de 00 a 99 elige un grupo, y 00 los oye todos.",
+  "Le stanze Wires-X e i reflector YSF collegano ripetitori e hotspot. Un DG-ID da 00 a 99 sceglie un gruppo, e 00 li ascolta tutti.",
+  "Wires-XのルームやYSFリフレクターがレピーターとホットスポットをつなぎます。00〜99のDG-IDでグループを選び、00ならすべて聞こえます。"
+ ],
+ "With this app": [
+  "Με αυτή την εφαρμογή",
+  "Con esta app",
+  "Con questa app",
+  "このアプリでは"
+ ],
+ "Worldwide": [
+  "Παγκόσμιο",
+  "Mundial",
+  "Mondiale",
+  "全世界"
+ ],
+ "YSF": [
+  "YSF",
+  "YSF",
+  "YSF",
+  "YSF"
+ ],
+ "YSF is Yaesu System Fusion, which uses C4FM modulation. Radios can switch between digital and FM by themselves, which makes it easy to start with.": [
+  "Το YSF είναι το Yaesu System Fusion, με διαμόρφωση C4FM. Οι πομποδέκτες αλλάζουν μόνοι τους μεταξύ ψηφιακού και FM, οπότε είναι εύκολο για αρχή.",
+  "YSF es Yaesu System Fusion, que usa modulación C4FM. Las radios cambian solas entre digital y FM, lo que facilita empezar.",
+  "YSF è Yaesu System Fusion, che usa la modulazione C4FM. Le radio passano da sole tra digitale e FM, quindi è facile iniziare.",
+  "YSFはYaesu System Fusionのことで、C4FM変調を使います。無線機がデジタルとFMを自動で切り替えるので、始めやすいモードです。"
+ ],
+ "You keyed over another station. On the air, neither of you would be heard.": [
+  "Εκπέμψατε πάνω σε άλλον σταθμό. Στον αέρα δεν θα ακουγόταν κανείς από τους δύο.",
+  "Has transmitido encima de otra estación. En el aire no se oiría a ninguna de las dos.",
+  "Hai trasmesso sopra un'altra stazione. In aria nessuno dei due si sentirebbe.",
+  "ほかの局に重なりました。実際の交信ではどちらも聞こえなくなります。"
+ ],
+ "You listened, left gaps, gave a report, signed off with 73 and closed the talkgroup. You are ready for the air once you hold a licence.": [
+  "Ακούσατε, αφήσατε κενά, δώσατε αναφορά, κλείσατε με 73 και κλείσατε το talkgroup. Είστε έτοιμοι για τον αέρα μόλις έχετε άδεια.",
+  "Escuchaste, dejaste huecos, diste un reporte, te despediste con 73 y cerraste el talkgroup. Con tu licencia, ya puedes salir al aire.",
+  "Hai ascoltato, lasciato pause, dato un rapporto, salutato con 73 e chiuso il talkgroup. Con la licenza, sei pronto per andare in aria.",
+  "よく聞き、間を空け、レポートを送り、73で締め、トークグループを閉じました。免許があれば、もう実際の交信ができます。"
+ ],
+ "Your AMBE hardware did not answer. Check that AMBEserver is running on it and that this device is on the same network.": [
+  "Το υλικό AMBE δεν απάντησε. Ελέγξτε ότι εκτελείται το AMBEserver και ότι η συσκευή είναι στο ίδιο δίκτυο.",
+  "Tu hardware AMBE no respondió. Comprueba que AMBEserver esté en marcha y que este dispositivo esté en la misma red.",
+  "L'hardware AMBE non ha risposto. Controlla che AMBEserver sia in esecuzione e che questo dispositivo sia sulla stessa rete.",
+  "AMBEハードウェアが応答しません。AMBEserverが動いているか、このデバイスが同じネットワークにあるか確認してください。"
+ ],
+ "Your DMR ID": [
+  "Το DMR ID σας",
+  "Tu DMR ID",
+  "Il tuo DMR ID",
+  "DMR ID"
+ ],
+ "Your First CQ Call": [
+  "Η πρώτη σας κλήση CQ",
+  "Tu primera llamada CQ",
+  "La tua prima chiamata CQ",
+  "はじめてのCQ台本"
+ ],
+ "Your callsign goes out on air and to the network you connect to, as licence rules require. It goes nowhere else.": [
+  "Το διακριτικό σας εκπέμπεται και στέλνεται στο δίκτυο όπου συνδέεστε, όπως απαιτούν οι κανόνες της άδειας. Δεν πηγαίνει πουθενά αλλού.",
+  "Tu indicativo sale al aire y a la red a la que te conectas, como exigen las normas. No va a ningún otro sitio.",
+  "Il tuo nominativo va in aria e alla rete a cui ti connetti, come richiedono le regole. Non va da nessun'altra parte.",
+  "コールサインは、免許の規則に従い、送信時と接続先のネットワークにのみ送られます。それ以外には送られません。"
+ ],
+ "Your callsign, IDs, settings and logbook stay on this device. Keys and passwords stay in its keychain.": [
+  "Το διακριτικό, τα ID, οι ρυθμίσεις και το ημερολόγιό σας μένουν σε αυτή τη συσκευή. Τα κλειδιά και οι κωδικοί μένουν στο keychain της.",
+  "Tu indicativo, tus ID, tus ajustes y tu libro de guardia se quedan en este dispositivo. Las claves y contraseñas, en su llavero.",
+  "Nominativo, ID, impostazioni e log restano su questo dispositivo. Chiavi e password restano nel suo portachiavi.",
+  "コールサイン、ID、設定、ログはこのデバイスに保存されます。キーとパスワードはキーチェーンに保存されます。"
+ ],
+ "Your first CQ call": [
+  "Η πρώτη σας κλήση CQ",
+  "Tu primera llamada CQ",
+  "La tua prima chiamata CQ",
+  "はじめてのCQ"
+ ],
+ "Your hotspot carries voice in this mode. Talk from your radio and watch the activity here.": [
+  "Σε αυτόν τον τύπο η φωνή περνά από το hotspot σας. Μιλήστε από τον πομποδέκτη σας και δείτε εδώ τη δραστηριότητα.",
+  "En este modo la voz pasa por tu hotspot. Habla con tu radio y mira aquí la actividad.",
+  "In questo modo la voce passa dal tuo hotspot. Parla con la radio e segui qui l'attività.",
+  "このモードの音声はホットスポットが扱います。無線機で話し、ここで状況を確認してください。"
+ ],
+ "Your own callsign": [
+  "Το δικό σας διακριτικό",
+  "Tu propio indicativo",
+  "Il tuo nominativo",
+  "自分のコールサイン"
+ ],
+ "Zero Data Collection Privacy Manifesto": [
+  "Μανιφέστο απορρήτου: μηδενική συλλογή δεδομένων",
+  "Manifiesto de privacidad: cero recopilación de datos",
+  "Manifesto sulla privacy: zero dati raccolti",
+  "データ収集ゼロのプライバシー宣言"
+ ],
+ "Search": [
+  "Αναζήτηση",
+  "Buscar",
+  "Cerca",
+  "検索"
+ ],
+ "Transmitting is unlocked.": [
+  "Η εκπομπή είναι ξεκλείδωτη.",
+  "La transmisión está desbloqueada.",
+  "La trasmissione è sbloccata.",
+  "送信できます。"
+ ],
+ "Tap 73 before your last over and the contact is saved when you let go.": [
+  "Πατήστε 73 πριν από την τελευταία σας εκπομπή και η επαφή αποθηκεύεται μόλις αφήσετε το πλήκτρο.",
+  "Toca 73 antes de tu último cambio y el contacto se guarda al soltar.",
+  "Tocca 73 prima dell'ultimo passaggio e il collegamento si salva al rilascio.",
+  "最後の送信の前に73をタップすると、離したときに交信が保存されます。"
+ ]
+}

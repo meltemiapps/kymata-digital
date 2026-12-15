@@ -1,0 +1,101 @@
+name: KymataDigital
+options:
+  bundleIdPrefix: uk.co.meltemiapps
+  deploymentTarget:
+    iOS: "26.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  xcodeVersion: "27.0"
+
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "2"
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    CODE_SIGN_STYLE: Automatic
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    LM_SKIP_METADATA_EXTRACTION: YES
+
+packages:
+  KymataCore:
+    path: Packages/KymataCore
+
+targets:
+  KymataDigital:
+    type: application
+    platform: iOS
+    sources: [App]
+    dependencies:
+      - package: KymataCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uk.co.meltemiapps.kymatadigital
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: accent
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
+        ENABLE_PREVIEWS: YES
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Kymata Digital
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSHumanReadableCopyright: "© 2026 Meltemi Apps. GPL-3.0-or-later."
+    info:
+      path: App/Resources/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleLocalizations: [en, el, es, it, ja]
+        ITSAppUsesNonExemptEncryption: false
+        UIBackgroundModes: [audio]
+        NSMicrophoneUsageDescription: "Kymata Digital uses the microphone to send your voice while you hold the talk key. Nothing is recorded."
+        NSLocalNetworkUsageDescription: "Kymata Digital connects to your own hotspot or AMBE hardware on your local network."
+
+  KymataDigitalTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: AppTests
+      - path: Packages/KymataCore/Tests/KymataCoreTests
+        group: AppTests/Core
+    dependencies:
+      - target: KymataDigital
+      - package: KymataCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uk.co.meltemiapps.kymatadigital.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+  KymataDigitalUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: KymataDigital
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uk.co.meltemiapps.kymatadigital.uitests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  KymataDigital:
+    build:
+      targets:
+        KymataDigital: all
+        KymataDigitalTests: [test]
+        KymataDigitalUITests: [test]
+    test:
+      targets: [KymataDigitalTests, KymataDigitalUITests]
+    archive:
+      config: Release

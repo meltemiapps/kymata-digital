@@ -1,0 +1,236 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+import XCTest
+
+@MainActor
+final class UITests: XCTestCase {
+    private var app = XCUIApplication()
+
+    override func setUp() async throws { continueAfterFailure = false; XCUIDevice.shared.orientation = .portrait }
+
+    private func launch(_ arguments: String...) {
+        app = XCUIApplication()
+        app.launchArguments = ["-uitest"] + arguments
+        app.launch()
+    }
+    private func element(_ id: String) -> XCUIElement { app.descendants(matching: .any).matching(identifier: id).firstMatch }
+    private func containing(_ text: String) -> XCUIElement {
+        app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
+    }
+    private func open(_ tab: String, _ titles: String...) {
+        let item = element("tab-\(tab)")
+        func candidates() -> [XCUIElement] { [item] + titles.map { app.tabBars.buttons[$0] } }
+        // The sidebar or tab bar can still be moving in just after launch, so give it a moment before unfolding it by hand.
+        for attempt in 0..<12 {
+            for e in candidates() where e.exists && e.isHittable { e.tap(); return }
+            if attempt == 8 { app.navigationBars.buttons.firstMatch.tap() }
+            Thread.sleep(forTimeInterval: 0.5)
+        }
+        XCTFail("tab-\(tab) is out of reach")
+    }
+    private func shot(_ name: String) {
+        let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a)
+    }
+    private func scroll(to e: XCUIElement, in container: XCUIElement? = nil) {
+        for _ in 0..<12 where !(e.exists && e.isHittable) { (container ?? app).swipeUp(velocity: .slow) }
+        XCTAssert(e.isHittable, "\(e) is out of reach")
+    }
+    /// Swipes a chip row until the chip is on screen.
+    private func chip(_ id: String) -> XCUIElement {
+        let e = element(id)
+        XCTAssert(e.waitForExistence(timeout: 5), id)
+        let width = app.frame.width
+        for _ in 0..<6 where e.frame.maxX > width - 8 || e.frame.minX < 0 {
+            let y = e.frame.midY / app.frame.height, left = e.frame.minX < 0
+            app.coordinate(withNormalizedOffset: CGVector(dx: left ? 0.3 : 0.7, dy: y)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: left ? 0.7 : 0.3, dy: y)))
+        }
+        return e
+    }
+    private func audit(_ screen: String) throws {
+        try app.performAccessibilityAudit(for: [.textClipped, .sufficientElementDescription]) { issue in
+            print("AUDIT \(screen): \(issue.compactDescription) \(issue.detailedDescription) | \(issue.element?.debugDescription.prefix(200) ?? "-")")
+            // "May be clipped at larger sizes" is a guess. testLargestText renders those sizes for real.
+            return issue.detailedDescription.contains("may be clipped at larger")
+        }
+    }
+
+    private static let titles: [String: [String: [String]]] = [
+        "en": ["radio": ["Transceiver"], "academy": ["Academy"], "log": ["Logbook"], "settings": ["Settings"]],
+        "el": ["radio": ["Πομποδέκτης"], "academy": ["Ακαδημία"], "log": ["Ημερολόγιο"], "settings": ["Ρυθμίσεις"]],
+        "es": ["radio": ["Transceptor"], "academy": ["Academia"], "log": ["Libro de guardia"], "settings": ["Ajustes"]],
+        "it": ["radio": ["Ricetrasmettitore"], "academy": ["Accademia"], "log": ["Log"], "settings": ["Impostazioni"]],
+        "ja": ["radio": ["トランシーバー"], "academy": ["アカデミー"], "log": ["ログ"], "settings": ["設定"]],
+    ]
+    private func tour(_ language: String) throws {
+        launch("-licensed", "-AppleLanguages", "(\(language))", "-AppleLocale", language)
+        for tab in ["radio", "academy", "log", "settings"] {
+            let title = Self.titles[language]![tab]![0]
+            open(tab, title)
+            XCTAssert(app.navigationBars[title].waitForExistence(timeout: 5), "\(language) \(tab)")
+            shot("\(language)-\(tab)")
+            try audit("\(language)-\(tab)")
+        }
+    }
+    func testEveryTabInTheDark() throws {
+        launch("-licensed")
+        XCUIDevice.shared.appearance = .dark
+        defer { XCUIDevice.shared.appearance = .light }
+        Thread.sleep(forTimeInterval: 2)
+        for tab in ["radio", "academy", "log", "settings"] { open(tab, Self.titles["en"]![tab]![0]); shot("dark-\(tab)"); try audit("dark-\(tab)") }
+    }
+    func testEveryTabInEnglish() throws { try tour("en") }
+    func testEveryTabInGreek() throws { try tour("el") }
+    func testEveryTabInSpanish() throws { try tour("es") }
+    func testEveryTabInItalian() throws { try tour("it") }
+    func testEveryTabInJapanese() throws { try tour("ja") }
+
+    func testLicenceGateBlocksTransmitting() {
+        launch()
+        chip("reflector-M17-M17").tap()
+        element("link-button").tap()
+        XCTAssert(app.staticTexts["Listening"].waitForExistence(timeout: 5))
+        element("ptt").press(forDuration: 0.5)
+        XCTAssert(element("ptt-problem").waitForExistence(timeout: 3))
+        shot("gate")
+    }
+
+    func testEchoNeedsNoLicence() {
+        launch()
+        element("link-button").tap()
+        XCTAssert(app.staticTexts["Listening"].waitForExistence(timeout: 5))
+        element("ptt").press(forDuration: 2.5)
+        XCTAssertFalse(element("ptt-problem").exists)
+        XCTAssert(app.staticTexts["Last heard: ECHO"].waitForExistence(timeout: 8))
+    }
+
+    func testSignOffLogsContactAndExports() {
+        launch("-licensed")
+        chip("reflector-M17-M17").tap()
+        element("link-button").tap()
+        XCTAssert(app.staticTexts["Listening"].waitForExistence(timeout: 5))
+        element("ptt").press(forDuration: 2.2)
+        XCTAssert(app.staticTexts["Last heard: ECHO"].waitForExistence(timeout: 8))
+        element("seventy-three").tap()
+        element("ptt").press(forDuration: 2.2)
+        XCTAssert(element("logged-banner").waitForExistence(timeout: 3)); shot("logged")
+        open("log", "Logbook")
+        XCTAssert(containing("ECHO, ").waitForExistence(timeout: 5) || containing("ECHO").exists)
+        let export = element("export-adif")
+        XCTAssert(export.waitForExistence(timeout: 3) && export.isEnabled)
+        export.tap()
+        sleep(2); shot("export")
+    }
+
+    func testTalkgroups() {
+        launch("-licensed")
+        chip("mode-dmr").tap()
+        for tg in [91, 235, 202] {
+            let c = chip("tg-\(tg)"); c.tap(); XCTAssert(c.isSelected, "TG \(tg)")
+        }
+        shot("dmr")
+        chip("tg-custom").tap()
+        XCTAssert(element("tg-number").waitForExistence(timeout: 3))
+        app.typeText("2350")
+        element("tg-select").tap()
+        XCTAssert(chip("tg-2350").isSelected)
+        chip("tg-4000").tap()
+        chip("mode-ysf").tap()
+        XCTAssertFalse(element("ptt").exists)
+        shot("ysf")
+    }
+
+    func testLesson() {
+        launch()
+        open("academy", "Academy")
+        scroll(to: element("lesson-dmr")); element("lesson-dmr").tap()
+        for title in ["Two time slots", "Talkgroups", "Color codes", "Your DMR ID"] {
+            XCTAssert(app.staticTexts[title].waitForExistence(timeout: 5), title)
+            element("lesson-next").tap()
+        }
+        XCTAssert(element("option-0").waitForExistence(timeout: 3))
+        XCTAssertFalse(element("lesson-next").isEnabled)
+        element("option-0").tap(); XCTAssert(app.staticTexts["Not quite. Try again."].waitForExistence(timeout: 2))
+        element("option-2").tap(); XCTAssert(app.staticTexts["Correct."].waitForExistence(timeout: 2))
+        shot("quiz")
+        element("lesson-next").tap()
+        XCTAssert(app.navigationBars["Academy"].waitForExistence(timeout: 3))
+    }
+
+    func testPracticeContact() {
+        launch("-licensed")
+        open("academy", "Academy")
+        element("practice-link").tap()
+        XCTAssert(element("practice-tg-235").waitForExistence(timeout: 3))
+        element("practice-tg-235").tap()
+        let ptt = element("practice-ptt"), channel = element("practice-channel")
+        XCTAssert(ptt.waitForExistence(timeout: 3))
+        ptt.press(forDuration: 0.2)   // over the other station
+        XCTAssert(element("practice-feedback").waitForExistence(timeout: 2)); shot("practice")
+        for step in 1...3 {
+            let clear = expectation(for: NSPredicate(format: "label == 'Channel clear'"), evaluatedWith: channel)
+            wait(for: [clear], timeout: 12)
+            ptt.press(forDuration: 4.5)
+            if step < 3 { XCTAssert(element("practice-feedback").waitForExistence(timeout: 2)) }
+        }
+        XCTAssert(element("practice-tg-4000").waitForExistence(timeout: 3))
+        element("practice-tg-4000").tap()
+        XCTAssert(element("practice-done").waitForExistence(timeout: 3)); shot("practice-done")
+    }
+
+    func testPhoneticsFollowTyping() {
+        launch()
+        open("academy", "Academy")
+        let field = element("phonetic-field")
+        scroll(to: field); field.tap(); field.typeText("SV9X")
+        for w in ["Sierra", "Victor", "Nine", "X-ray"] {
+            XCTAssert(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", w)).firstMatch.waitForExistence(timeout: 2), w)
+        }
+    }
+
+    func testSettingsAndSecrets() {
+        launch()
+        open("settings", "Settings")
+        let call = element("callsign-field")
+        XCTAssert(call.waitForExistence(timeout: 5)); call.tap(); call.typeText("sv9demo\n")
+        wait(for: [expectation(for: NSPredicate(format: "value == 'SV9DEMO'"), evaluatedWith: call)], timeout: 5)
+        let token = element("brandmeister-api-token")
+        scroll(to: token); token.tap(); token.typeText("abc123\n")
+        XCTAssert(app.staticTexts["Saved"].waitForExistence(timeout: 3))
+        scroll(to: element("privacy-link")); element("privacy-link").tap()
+        XCTAssert(app.staticTexts["We collect nothing"].waitForExistence(timeout: 3)); shot("privacy")
+        app.navigationBars["Privacy"].buttons.firstMatch.tap()
+        XCTAssert(element("privacy-link").waitForExistence(timeout: 5))
+        scroll(to: element("licence-link")); element("licence-link").tap()
+        XCTAssert(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Kymata Digital is free software'")).firstMatch.waitForExistence(timeout: 3))
+    }
+
+    func testAddAndFindContact() {
+        launch("-licensed")
+        open("log", "Logbook")
+        element("add-contact").tap()
+        let call = element("contact-call")
+        XCTAssert(call.waitForExistence(timeout: 3)); call.tap(); call.typeText("2e0demo\n")
+        element("contact-save").tap()
+        XCTAssert(containing("2E0DEMO").waitForExistence(timeout: 3))
+        app.segmentedControls.buttons.element(boundBy: 1).tap()
+        XCTAssert(containing("SV9DEMO").waitForExistence(timeout: 5))
+        shot("heard")
+    }
+
+    /// Every tab at an accessibility text size: nothing may reach past the sides of the screen.
+    private func large(_ language: String) {
+        launch("-licensed", "-AppleLanguages", "(\(language))", "-AppleLocale", language, "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXL")
+        for tab in ["radio", "academy", "log", "settings"] {
+            open(tab, Self.titles[language]![tab]![0])
+            shot("large-\(language)-\(tab)")
+            if tab == "radio" { XCTAssert(element("ptt").isHittable) }
+            guard tab != "radio" else { continue }   // chip rows scroll sideways on purpose
+            let width = app.frame.width
+            for text in app.staticTexts.allElementsBoundByIndex where text.exists && text.frame.height > 0 {
+                XCTAssert(text.frame.minX >= -1 && text.frame.maxX <= width + 1, "\(language) \(tab): \(text.label)")
+            }
+        }
+    }
+    func testLargestTextInEnglish() { large("en") }
+    func testLargestTextInGreek() { large("el") }
+    func testLargestTextInJapanese() { large("ja") }
+}

@@ -1,0 +1,76 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digital connects to your own hotspot or AMBE hardware on your local network."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Kymata Digital συνδέεται με το δικό σας hotspot ή υλικό AMBE στο τοπικό σας δίκτυο."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digital se conecta a tu propio hotspot o hardware AMBE en tu red local."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digital si collega al tuo hotspot o hardware AMBE sulla rete locale."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digitalは、ローカルネットワーク上のお手持ちのホットスポットやAMBEハードウェアに接続します。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digital uses the microphone to send your voice while you hold the talk key. Nothing is recorded."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Kymata Digital χρησιμοποιεί το μικρόφωνο για να στείλει τη φωνή σας όσο κρατάτε το πλήκτρο ομιλίας. Τίποτα δεν ηχογραφείται."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digital usa el micrófono para enviar tu voz mientras mantienes la tecla de hablar. No se graba nada."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digital usa il microfono per inviare la tua voce mentre tieni premuto il tasto per parlare. Nulla viene registrato."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digitalは、送信キーを押している間だけマイクを使って音声を送ります。録音はしません。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
