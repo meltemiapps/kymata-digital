@@ -241,6 +241,7 @@ final class UITests: XCTestCase {
             if allow.waitForExistence(timeout: 5) { allow.tap() }
         }
         XCTAssert(element("hotspot-state").waitForExistence(timeout: 30), "no status from \(host)")
+        XCTAssert(containing("Ready").exists && containing("Linked to BM 2341").exists && containing("431.550 MHz").exists, "idle Pi-Star panel")
         XCTAssert(element("hotspot-heard").waitForExistence(timeout: 10))
         Thread.sleep(forTimeInterval: 6)
         shot("live-dashboard")

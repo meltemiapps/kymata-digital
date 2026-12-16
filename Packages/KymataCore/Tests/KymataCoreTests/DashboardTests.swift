@@ -155,3 +155,78 @@ enum DashboardSample {
         #expect(r.contains("===== /mmdvmhost/lh.php\nHTTP 200") && r.contains("Listening DMR") && r.contains("calls"))
     }
 }
+
+/// Copied from an idle Pi-Star 4.1.10 hotspot (dashboard 20260220): the Trx cell is blank and
+/// one attribute is malformed, exactly as the hotspot sent it.
+enum RealPiStar {
+    static let repeaterInfo = """
+    <table>
+      <tr><th colspan="2">Modes Enabled</th></tr>
+      <tr><td style="background:#606060; color:#b0b0b0;" aria-disabled="true>">D-Star</td>
+    <td style="background:#0b0; color:#030; width:50%;">DMR</td>
+    </tr>
+      <tr><td style="background:#606060; color:#b0b0b0;" aria-disabled="true>">YSF</td>
+    <td style="background:#606060; color:#b0b0b0;" aria-disabled="true>">P25</td>
+    </tr>
+    </table>
+    <br />
+    <table>
+      <tr><th colspan="2">Network Status</th></tr>
+      <tr><td style="background:#606060; color:#b0b0b0;" aria-disabled="true>">D-Star Net</td>
+    <td style="background:#0b0; color:#030; width:50%;">DMR Net</td>
+    </tr>
+    </table>
+    <br />
+    <table>
+    <tr><th colspan="2">Radio Info</th></tr>
+    <tr><th>Trx</th><td></td></tr>
+    <tr><th>Tx</th><td style="background: #ffffff;">431.550000 MHz</td></tr>
+    <tr><th>Rx</th><td style="background: #ffffff;">431.550000 MHz</td></tr>
+    <tr><th>FW</th><td style="background: #ffffff;">HS_Hat:v1.5.2</td></tr>
+    <tr><th>TCXO</th><td style="background: #ffffff;">14.7456 MHz</td></tr>
+    </table>
+    <br />
+    <table>
+    <tr><th colspan="2">DMR Repeater</th></tr>
+    <tr><th>DMR ID</th><td style="background: #ffffff;">2357329</td></tr>
+    <tr><th>DMR CC</th><td style="background: #ffffff;">1</td></tr>
+    <tr><th>TS1</th><td style="background:#606060; color:#b0b0b0;">disabled</td></tr>
+    <tr><th>TS2</th><td style="background:#0b0;">enabled</td></tr>
+    <tr><th colspan="2">DMR Master</th></tr>
+    <tr><td  style="background: #ffffff;" colspan="2">BM 2341 United Ki..</td></tr>
+    </table>
+    """
+    /// The real heading row, with one call added in the row layout Pi-Star's lh.php writes.
+    static let lastHeard = """
+    <b>Gateway Activity</b>
+    <table>
+      <tr>
+        <th><a class="tooltip" href="#">Time (GMT)<span><b>Time in GMT time zone</b></span></a></th>
+        <th><a class="tooltip" href="#">Mode<span><b>Transmitted Mode</b></span></a></th>
+        <th style="min-width:14ch"><a class="tooltip" href="#">Callsign<span><b>Callsign</b></span></a></th>
+        <th><a class="tooltip" href="#">Target<span><b>Target, D-Star Reflector, DMR Talk Group etc</b></span></a></th>
+        <th><a class="tooltip" href="#">Src<span><b>Received from source</b></span></a></th>
+        <th><a class="tooltip" href="#">Dur(s)<span><b>Duration in Seconds</b></span></a></th>
+        <th><a class="tooltip" href="#">Loss<span><b>Packet Loss</b></span></a></th>
+        <th><a class="tooltip" href="#">BER<span><b>Bit Error Rate</b></span></a></th>
+      </tr>
+      <tr><td align="left">07:41:02 Dec 16th</td><td align="left">DMR Slot 2</td><td align="left"><a href="https://www.qrz.com/db/G4ABC" target="_blank">G4ABC</a></td><td align="left">TG&nbsp;91</td><td>Net</td><td>4.2</td><td>0%</td><td>0.0%</td></tr>
+    </table>
+    """
+}
+
+@Suite struct RealPiStarTests {
+    @Test func readsAnIdleHotspot() throws {
+        let s = try #require(PiStarDashboard.parseStatus(RealPiStar.repeaterInfo))
+        #expect(s.isIdle && s.tx == "431.550000 MHz" && s.dmrID == "2357329" && s.colorCode == "1" && s.firmware == "HS_Hat:v1.5.2")
+        #expect(s.master == "BM 2341 United Ki.." && s.modes == ["DMR"])
+    }
+    @Test func readsCallsUnderTooltipHeadings() throws {
+        let h = PiStarDashboard.parseLastHeard(RealPiStar.lastHeard)
+        let c = try #require(h.first)
+        #expect(h.count == 1 && c.callsign == "G4ABC" && c.talkgroup == 91 && c.target == "TG 91" && c.duration == 4.2 && !c.isRF)
+    }
+    @Test func anEmptyTableIsQuiet() {
+        #expect(PiStarDashboard.parseLastHeard(RealPiStar.lastHeard.split(separator: "\n").filter { !$0.contains("G4ABC") }.joined(separator: "\n")).isEmpty)
+    }
+}

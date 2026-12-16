@@ -2212,5 +2212,23 @@
   "Enviar un informe",
   "Invia un rapporto",
   "レポートを送信"
+ ],
+ "Ready": [
+  "Έτοιμο",
+  "Listo",
+  "Pronto",
+  "待機中"
+ ],
+ "Hotspot: Ready": [
+  "Hotspot: Έτοιμο",
+  "Hotspot: listo",
+  "Hotspot: pronto",
+  "ホットスポット：待機中"
+ ],
+ "Linked to %@": [
+  "Συνδεδεμένο με %@",
+  "Enlazado a %@",
+  "Collegato a %@",
+  "%@ に接続"
  ]
 }

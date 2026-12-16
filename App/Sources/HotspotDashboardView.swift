@@ -47,7 +47,8 @@ struct HotspotDashboard: View {
                     .accessibilityIdentifier("hotspot-problem")
             }
             if let s = network.hotspotStatus {
-                Text(verbatim: s.state).font(.title3.weight(.semibold)).foregroundStyle(Color.ink)
+                Group { if s.isIdle { Text("Ready") } else { Text(verbatim: s.state) } }
+                    .font(.title3.weight(.semibold)).foregroundStyle(Color.ink)
                     .accessibilityIdentifier("hotspot-state")
                 ViewThatFits(in: .horizontal) {
                     HStack(spacing: 18) { facts(s) }
@@ -80,6 +81,7 @@ struct HotspotDashboard: View {
         if let tx = s.tx { Text("Frequency \(Self.mhz(tx))") }
         if let cc = s.colorCode { Text("Color code \(cc)") }
         if let id = s.dmrID { Text("ID \(id)") }
+        if let m = s.master { Text("Linked to \(m)") }
     }
 
     /// "431.550000 MHz" reads better as "431.550 MHz".

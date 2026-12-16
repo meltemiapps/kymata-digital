@@ -36,8 +36,14 @@ public struct HotspotStatus: Equatable, Sendable {
     /// Such as "Listening DMR", "RX DMR", "Standby: DMR" or "In call", in the hotspot's own words.
     public let state: String
     public let tx, rx, firmware, dmrID, colorCode: String?
-    public init(state: String, tx: String? = nil, rx: String? = nil, firmware: String? = nil, dmrID: String? = nil, colorCode: String? = nil) {
+    /// The network server it is linked to, such as "BM 2341 United Ki..", and the modes switched on.
+    public var master: String?, modes: [String] = []
+    /// Pi-Star leaves the state blank while nothing is happening.
+    public var isIdle: Bool { state.isEmpty }
+    public init(state: String, tx: String? = nil, rx: String? = nil, firmware: String? = nil, dmrID: String? = nil, colorCode: String? = nil,
+                master: String? = nil, modes: [String] = []) {
         self.state = state; self.tx = tx; self.rx = rx; self.firmware = firmware; self.dmrID = dmrID; self.colorCode = colorCode
+        self.master = master; self.modes = modes
     }
 }
 
@@ -98,9 +104,12 @@ public enum PiStarDashboard {
     public static func parseStatus(_ html: String) -> HotspotStatus? {
         var pairs: [String: String] = [:]
         for m in matches(#"<th[^>]*>\s*([^<]+?)\s*</th>\s*<td[^>]*>(.*?)</td>"#, html) where pairs[m[0]] == nil { pairs[m[0]] = text(m[1]) }
-        if let state = pairs["Trx"], !state.isEmpty {
+        // A blank Trx cell is how Pi-Star shows an idle hotspot, so the radio panel itself is the sign it was read.
+        if let state = pairs["Trx"], !state.isEmpty || pairs["Tx"] != nil || pairs["DMR ID"] != nil {
             func get(_ k: String) -> String? { pairs[k].flatMap { $0.isEmpty ? nil : $0 } }
-            return HotspotStatus(state: state, tx: get("Tx"), rx: get("Rx"), firmware: get("FW"), dmrID: get("DMR ID"), colorCode: get("DMR CC"))
+            let master = matches(#">\s*DMR Master\s*</th>\s*</tr>\s*<tr[^>]*>\s*<td[^>]*>(.*?)</td>"#, html).first.map { text($0[0]) }
+            return HotspotStatus(state: state, tx: get("Tx"), rx: get("Rx"), firmware: get("FW"), dmrID: get("DMR ID"), colorCode: get("DMR CC"),
+                                 master: master.flatMap { $0.isEmpty ? nil : $0 }, modes: enabledModes(html))
         }
         let heads = matches(#"class="divTableHeadCell"[^>]*>(.*?)</div>"#, html).map { text($0[0]) }
         let values = matches(#"class="divTableCell[^"]*"[^>]*>(.*?)</div>"#, html).map { text($0[0]) }
@@ -109,6 +118,13 @@ public enum PiStarDashboard {
         for (k, h) in heads[i...].enumerated() where i + k < values.count && info[h] == nil { info[h] = values[i + k] }
         guard let state = info["Radio Status"], !state.isEmpty else { return nil }
         return HotspotStatus(state: state, tx: info["TX Freq."], rx: info["RX Freq."], firmware: info["Modem Firmware"])
+    }
+
+    /// Pi-Star paints a switched-on mode green (#0b0) in its "Modes Enabled" table.
+    static func enabledModes(_ html: String) -> [String] {
+        guard let start = html.range(of: "Modes Enabled") else { return [] }
+        let rest = String(html[start.upperBound...]); let end = rest.range(of: "</table>")?.lowerBound ?? rest.endIndex
+        return matches(#"<td[^>]*background:\s*#0b0[^>]*>(.*?)</td>"#, String(rest[..<end])).map { text($0[0]) }.filter { !$0.isEmpty }
     }
 
     /// The home page title is "<callsign> - Digital Voice Dashboard"; WPSD credits W0CHP on the page.
