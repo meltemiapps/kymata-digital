@@ -165,8 +165,8 @@ struct RadioDisplay: View {
         case .idle: break
         }
         if let i = radio.incoming { return "Receiving \(i.call)" }
-        if radio.linkState == .idle, network.dashboard == .live, let state = network.hotspotStatus?.state {
-            return "Hotspot: \(state)"
+        if radio.linkState == .idle, network.dashboard == .live, let status = network.hotspotStatus {
+            return status.isIdle ? "Hotspot: Ready" : "Hotspot: \(status.state)"
         }
         if radio.linkState == .idle, network.dashboard == .live { return "Hotspot connected" }
         switch radio.linkState {
