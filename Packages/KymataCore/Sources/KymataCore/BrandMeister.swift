@@ -240,10 +240,19 @@ public enum LastHeardProtocol {
 
 public struct LastHeardStream: Sendable {
     public init() {}
+    /// A quiet talkgroup can go minutes without a call, and the server pings every 25 seconds,
+    /// so the socket must not give up after the 15 seconds that suit ordinary requests.
+    public static let session: URLSession = {
+        let c = URLSessionConfiguration.ephemeral
+        c.timeoutIntervalForRequest = 90
+        c.httpShouldSetCookies = false
+        return URLSession(configuration: c)
+    }()
     /// Yields group voice calls until cancelled. Throws when the socket drops, and the caller decides when to retry.
-    public func calls(talkgroup: Int?) -> AsyncThrowingStream<HeardCall, Error> {
+    /// `joined` runs once the server has put the socket in the talkgroup's room.
+    public func calls(talkgroup: Int?, joined: @escaping @Sendable () -> Void = {}) -> AsyncThrowingStream<HeardCall, Error> {
         AsyncThrowingStream(bufferingPolicy: .bufferingNewest(200)) { continuation in
-            let socket = BrandMeisterClient.privateSession.webSocketTask(with: LastHeardProtocol.url)
+            let socket = Self.session.webSocketTask(with: LastHeardProtocol.url)
             let task = Task {
                 socket.resume()
                 do {
@@ -251,7 +260,7 @@ public struct LastHeardStream: Sendable {
                         guard case .string(let text) = try await socket.receive() else { continue }
                         switch LastHeardProtocol.parse(text) {
                         case .open: try await socket.send(.string("40"))
-                        case .connected: try await socket.send(.string(LastHeardProtocol.join(talkgroup: talkgroup)))
+                        case .connected: try await socket.send(.string(LastHeardProtocol.join(talkgroup: talkgroup))); joined()
                         case .ping: try await socket.send(.string("3"))
                         case .call(let call) where call.isGroupVoice: continuation.yield(call)
                         default: break

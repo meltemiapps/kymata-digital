@@ -84,3 +84,14 @@ final class StubProtocol: URLProtocol, @unchecked Sendable {
         #expect(LastHeardProtocol.parse(#"42["mqtt",{"topic":"LH","payload":"nope"}]"#) == .other)
     }
 }
+
+@Suite struct LastHeardSocketTests {
+    @Test func quietTalkgroupsDoNotTimeOut() {
+        // TG 91 can be silent for longer than an ordinary request timeout; the server pings every 25 s.
+        #expect(LastHeardStream.session.configuration.timeoutIntervalForRequest > 25)
+    }
+    @Test func joinsTheTalkgroupRoom() {
+        #expect(LastHeardProtocol.join(talkgroup: 91) == #"42["join","dst_91"]"#)
+        #expect(LastHeardProtocol.join(talkgroup: nil) == #"42["join","everything"]"#)
+    }
+}

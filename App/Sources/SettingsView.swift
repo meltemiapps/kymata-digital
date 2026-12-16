@@ -71,7 +71,7 @@ struct SettingsView: View {
             SwiftUI.Section("Privacy and licence") {
                 NavigationLink("Zero Data Collection Privacy Manifesto") { PrivacyView() }.accessibilityIdentifier("privacy-link")
                 NavigationLink("Open source licence (GPLv3)") { LicenceView() }.accessibilityIdentifier("licence-link")
-                Link("Source code", destination: URL(string: "https://github.com/meltemiapps")!)
+                Link("Source code", destination: URL(string: "https://github.com/meltemiapps/kymata-digital")!)
                 Link("Support", destination: URL(string: "https://meltemiapps.co.uk")!)
                 LabeledContent("Version", value: "\(Bundle.main.version) (\(Bundle.main.build))")
             }

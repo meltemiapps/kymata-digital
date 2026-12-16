@@ -46,7 +46,8 @@ final class NetworkModel {
             while !Task.isCancelled {
                 do {
                     var batch: [HeardCall] = [], flushed = ContinuousClock.now
-                    for try await call in LastHeardStream().calls(talkgroup: talkgroup) {
+                    let joined: @Sendable () -> Void = { Task { @MainActor in if self?.feed == .connecting { self?.feed = .live } } }
+                    for try await call in LastHeardStream().calls(talkgroup: talkgroup, joined: joined) {
                         wait = 1; batch.append(call)
                         // The worldwide feed runs to dozens of calls a second.
                         if ContinuousClock.now - flushed > .milliseconds(400) || batch.count == 1 {

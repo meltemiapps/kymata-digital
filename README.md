@@ -9,7 +9,7 @@ Digital voice for licensed radio amateurs, on iPhone and iPad. Listening and the
 | D-STAR | Full voice through DExtra reflectors with your own AMBE chip. |
 | YSF, NXDN | Mode switching and live activity on your Pi-Star or WPSD hotspot. Voice stays on your radio. |
 
-Also: a live last-heard list, a logbook with ADIF 3.1.4 export, and an Academy with lessons, a phonetic converter, CQ scripts and a practice contact.
+Also: a live last-heard list for any talkgroup ([see it follow TG 91](docs/demo-tg91.mp4)), a logbook with ADIF 3.1.4 export, and an Academy with lessons, a phonetic converter, CQ scripts and a practice contact.
 
 The app contains no AMBE software or firmware. It collects nothing: see [PRIVACY.md](PRIVACY.md). Available in English, Greek, Spanish, Italian and Japanese.
 

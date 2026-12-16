@@ -233,4 +233,22 @@ final class UITests: XCTestCase {
     func testLargestTextInEnglish() { large("en") }
     func testLargestTextInGreek() { large("el") }
     func testLargestTextInJapanese() { large("ja") }
+
+    /// A recorded walkthrough against the live network, run by hand: TEST_RUNNER_KYMATA_DEMO=1 scripts/test.sh ...
+    func testDemoListeningToTG91() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["KYMATA_DEMO"] == "1", "Live demo, run by hand")
+        app = XCUIApplication(); app.launchArguments = []; app.launch()
+        let pause = { (s: Double) in Thread.sleep(forTimeInterval: s) }
+        pause(3)
+        chip("mode-dmr").tap(); pause(2)
+        chip("tg-91").tap(); pause(3)
+        open("log", "Logbook"); pause(1)
+        app.segmentedControls.buttons.element(boundBy: 1).tap(); pause(2)
+        let tg91 = app.buttons.matching(NSPredicate(format: "label == 'TG 91'")).firstMatch
+        XCTAssert(tg91.waitForExistence(timeout: 5)); tg91.tap()
+        // A call row names the talkgroup; the chip alone says only "TG 91".
+        XCTAssert(app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'World-wide'")).firstMatch.waitForExistence(timeout: 90), "no live calls on TG 91")
+        pause(25)
+        shot("demo-tg91")
+    }
 }
