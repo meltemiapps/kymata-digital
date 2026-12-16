@@ -395,3 +395,35 @@ public enum HotspotFinder {
         }
     }
 }
+
+/// A plain-text record of what the hotspot's pages returned, for the operator to share when the app can't read them.
+/// It holds the pages as the hotspot sent them and what the app made of them. No password or login token goes in it.
+public enum HotspotReport {
+    public static let pagesFor: [HotspotKind: [String]] = [
+        .piStar: ["/", "/mmdvmhost/lh.php", "/mmdvmhost/repeaterinfo.php", "/mmdvmhost/radioinfo.php", "/mmdvmhost/localtx.php"],
+        .wpsd: ["/", "/mmdvmhost/lh.php", "/mmdvmhost/repeaterinfo.php", "/mmdvmhost/radioinfo.php", "/mmdvmhost/localtx.php"],
+        .openSpot: ["/", "/gettok.cgi"],
+    ]
+    static let limit = 60_000
+
+    public static func make(kind: HotspotKind, host: String, password: String, app: String,
+                            session: URLSession = Hotspots.session) async -> String {
+        var out = ["Kymata Digital \(app) hotspot report", "Type: \(kind.name)", "Address: \(host)", "Time: \(Date().formatted(.iso8601))", ""]
+        do {
+            let page = try await Hotspots.reader(kind, host: host, password: password).read()
+            out.append("Read: status \(page.status.map { "\($0)" } ?? "none"), \(page.heard.count) calls")
+            for h in page.heard.prefix(5) { out.append("  \(h)") }
+        } catch { out.append("Read failed: \(error)") }
+        for path in pagesFor[kind] ?? [] {
+            out.append(""); out.append("===== \(path)")
+            guard let url = PiStarDashboard.url(host, path) else { out.append("bad address"); continue }
+            do {
+                let (code, data) = try await Hotspots.get(url, session: session)
+                var body = String(decoding: data, as: UTF8.self)
+                if body.count > limit { body = String(body.prefix(limit)) + "\n[cut at \(limit) characters]" }
+                out.append("HTTP \(code), \(data.count) bytes"); out.append(body)
+            } catch { out.append("failed: \(error.localizedDescription)") }
+        }
+        return out.joined(separator: "\n")
+    }
+}

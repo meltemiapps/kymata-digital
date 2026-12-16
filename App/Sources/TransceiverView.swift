@@ -125,6 +125,7 @@ struct TransceiverView: View {
 struct RadioDisplay: View {
     @Environment(OperatorSettings.self) private var settings
     @Environment(RadioModel.self) private var radio
+    @Environment(NetworkModel.self) private var network
     @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
@@ -164,6 +165,10 @@ struct RadioDisplay: View {
         case .idle: break
         }
         if let i = radio.incoming { return "Receiving \(i.call)" }
+        if radio.linkState == .idle, network.dashboard == .live, let state = network.hotspotStatus?.state {
+            return "Hotspot: \(state)"
+        }
+        if radio.linkState == .idle, network.dashboard == .live { return "Hotspot connected" }
         switch radio.linkState {
         case .idle: return "Not connected"
         case .linking: return "Connecting..."
@@ -245,7 +250,12 @@ struct PTTDock: View {
     var body: some View {
         VStack(spacing: 10) {
             if let problem = radio.problem {
-                Notice(text: problem.message, symbol: "exclamationmark.triangle.fill").accessibilityIdentifier("ptt-problem")
+                if problem == .setup(.vocoder) && !settings.values.hotspot.host.isEmpty {
+                    Notice(text: "Your hotspot is connected, so talk and listen on your radio. To hear DMR on this phone too, add your own AMBE hardware in Settings.", symbol: "radio")
+                        .accessibilityIdentifier("ptt-problem")
+                } else {
+                    Notice(text: problem.message, symbol: "exclamationmark.triangle.fill").accessibilityIdentifier("ptt-problem")
+                }
             }
             if settings.values.mode.carriesVoice {
                 GlassEffectContainer(spacing: 10) {

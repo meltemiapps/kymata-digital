@@ -3655,6 +3655,35 @@
         }
       }
     },
+    "Hotspot connected": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotspot συνδεδεμένο"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotspot conectado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotspot collegato"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポット接続中"
+          }
+        }
+      }
+    },
     "Hotspot password": {
       "extractionState": "manual",
       "localizations": {
@@ -3709,6 +3738,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "ホットスポットの接尾番号（2桁）"
+          }
+        }
+      }
+    },
+    "Hotspot: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotspot: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotspot: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotspot: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポット：%@"
           }
         }
       }
@@ -4144,6 +4202,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kymata Digital"
+          }
+        }
+      }
+    },
+    "Kymata Digital hotspot report": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναφορά hotspot Kymata Digital"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe de hotspot de Kymata Digital"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rapporto hotspot Kymata Digital"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kymata Digital ホットスポットレポート"
           }
         }
       }
@@ -6961,6 +7048,35 @@
         }
       }
     },
+    "Send a report": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποστολή αναφοράς"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar un informe"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invia un rapporto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "レポートを送信"
+          }
+        }
+      }
+    },
     "Server": {
       "extractionState": "manual",
       "localizations": {
@@ -8262,6 +8378,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "ホットスポットが変更を受け付けました。"
+          }
+        }
+      }
+    },
+    "The hotspot answered, but the app can't read its page yet. Tap Send a report and send it to us, and we'll add your hotspot.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το hotspot απάντησε, αλλά η εφαρμογή δεν μπορεί ακόμη να διαβάσει τη σελίδα του. Πατήστε Αποστολή αναφοράς και στείλτε τη μας, και θα προσθέσουμε το hotspot σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El hotspot respondió, pero la app aún no puede leer su página. Toca Enviar un informe y envíanoslo, y añadiremos tu hotspot."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'hotspot ha risposto, ma l'app non sa ancora leggerne la pagina. Tocca Invia un rapporto e mandacelo: aggiungeremo il tuo hotspot."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットは応答しましたが、アプリはまだそのページを読み取れません。「レポートを送信」をタップして送ってください。対応を追加します。"
           }
         }
       }
@@ -10437,6 +10582,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "このモードの音声はホットスポットが扱います。無線機で話し、ここで状況を確認してください。"
+          }
+        }
+      }
+    },
+    "Your hotspot is connected, so talk and listen on your radio. To hear DMR on this phone too, add your own AMBE hardware in Settings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το hotspot σας είναι συνδεδεμένο, οπότε μιλάτε και ακούτε από τον ασύρματό σας. Για να ακούτε DMR και σε αυτό το τηλέφωνο, προσθέστε το δικό σας υλικό AMBE στις Ρυθμίσεις."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu hotspot está conectado, así que habla y escucha con tu radio. Para oír DMR también en este teléfono, añade tu propio hardware AMBE en Ajustes."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo hotspot è collegato, quindi parla e ascolta con la tua radio. Per sentire il DMR anche su questo telefono, aggiungi il tuo hardware AMBE in Impostazioni."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットが接続されているので、無線機で送受信してください。この電話でもDMRを聞くには、設定でお使いのAMBEハードウェアを追加します。"
           }
         }
       }
