@@ -120,7 +120,7 @@ import Testing
         #expect(bundle.localizedString(forKey: "NSMicrophoneUsageDescription", value: nil, table: "InfoPlist").contains("Kymata"))
     }
     @Test @MainActor func lessonsAreComplete() {
-        #expect(Set(Lesson.all.map(\.id)).count == 8)
+        #expect(Set(Lesson.all.map(\.id)).count == 9)
         for l in Lesson.all { #expect(l.steps.count >= 3 && l.quiz.options.indices.contains(l.quiz.answer)) }
     }
     @Test func adifFileIsWritten() throws {

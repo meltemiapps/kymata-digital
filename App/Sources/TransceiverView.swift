@@ -74,6 +74,7 @@ struct TransceiverView: View {
                 }
                 Text("Key up once to open a talkgroup. TG 4000 closes it again.")
                     .font(.footnote).foregroundStyle(Color.inkSoft).frame(maxWidth: .infinity, alignment: .leading)
+                DMRListenCard().padding(.top, 8)
                 HotspotDashboard(limit: 5).padding(.top, 8)
             }
         case .m17:

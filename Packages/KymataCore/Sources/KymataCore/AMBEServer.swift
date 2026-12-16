@@ -26,6 +26,13 @@ public enum AMBEPacket {
     static let reset = withParity(0, [0x33])
     static let disableParity = withParity(0, [0x3F, 0x00])
     static func setRate(_ rate: Rate) -> [UInt8] { packet(0, [0x0A] + rate.parameters) }
+    /// Asks the chip its name ("AMBE3000R"). It changes nothing on the chip, so it is safe to send to any address.
+    static let productID = packet(0, [0x30])
+    static func productName(_ d: [UInt8]) -> String? {
+        guard d.count > 5, d[0] == 0x61, d[3] == 0, d[4] == 0x30 else { return nil }
+        let name = String(decoding: d[5...].prefix { $0 != 0 }, as: UTF8.self).trimmingCharacters(in: .whitespaces)
+        return name.isEmpty ? nil : name
+    }
     static func encode(_ pcm: [Int16]) -> [UInt8] {
         var body: [UInt8] = [0x00, 160]
         for i in 0..<160 { body.append16(UInt16(bitPattern: i < pcm.count ? pcm[i] : 0)) }

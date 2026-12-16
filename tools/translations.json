@@ -2230,5 +2230,257 @@
   "Enlazado a %@",
   "Collegato a %@",
   "%@ に接続"
+ ],
+ "To talk as well as listen, the app needs your own AMBE chip, such as a ThumbDV or DVstick 30, on your Wi-Fi.": [
+  "Για να μιλάτε και όχι μόνο να ακούτε, η εφαρμογή χρειάζεται το δικό σας τσιπ AMBE, όπως ThumbDV ή DVstick 30, στο Wi-Fi σας.",
+  "Para hablar además de escuchar, la app necesita tu propio chip AMBE, como un ThumbDV o un DVstick 30, en tu Wi-Fi.",
+  "Per parlare oltre che ascoltare, l'app ha bisogno del tuo chip AMBE, come un ThumbDV o un DVstick 30, sulla tua Wi-Fi.",
+  "聞くだけでなく話すには、ThumbDVやDVstick 30など、Wi-Fi上にあるご自身のAMBEチップが必要です。"
+ ],
+ "Use": [
+  "Χρήση",
+  "Usar",
+  "Usa",
+  "使う"
+ ],
+ "Sign in at brandmeister.network, open SelfCare and set a hotspot security password. Type the same password in the app. This is the only thing you type.": [
+  "Συνδεθείτε στο brandmeister.network, ανοίξτε το SelfCare και ορίστε κωδικό ασφαλείας hotspot. Πληκτρολογήστε τον ίδιο κωδικό στην εφαρμογή. Μόνο αυτό χρειάζεται να πληκτρολογήσετε.",
+  "Inicia sesión en brandmeister.network, abre SelfCare y define una contraseña de seguridad de hotspot. Escribe la misma en la app. Es lo único que tienes que escribir.",
+  "Accedi a brandmeister.network, apri SelfCare e imposta una password di sicurezza per l'hotspot. Scrivi la stessa nell'app. È l'unica cosa da scrivere.",
+  "brandmeister.networkにサインインしてSelfCareを開き、ホットスポットのセキュリティパスワードを設定します。同じパスワードをアプリに入力します。入力が必要なのはこれだけです。"
+ ],
+ "If no device is found, check AMBEserver is running and type its address. If BrandMeister refuses the login, check the password and that the 2 digits differ from your Pi-Star's. The app warns if the chip does not answer.": [
+  "Αν δεν βρεθεί συσκευή, ελέγξτε ότι τρέχει το AMBEserver και πληκτρολογήστε τη διεύθυνσή του. Αν το BrandMeister αρνηθεί τη σύνδεση, ελέγξτε τον κωδικό και ότι τα 2 ψηφία διαφέρουν από του Pi-Star σας. Η εφαρμογή ειδοποιεί αν το τσιπ δεν απαντά.",
+  "Si no aparece ningún dispositivo, comprueba que AMBEserver está en marcha y escribe su dirección. Si BrandMeister rechaza el acceso, revisa la contraseña y que los 2 dígitos sean distintos de los de tu Pi-Star. La app avisa si el chip no responde.",
+  "Se non viene trovato alcun dispositivo, controlla che AMBEserver sia in funzione e scrivi il suo indirizzo. Se BrandMeister rifiuta l'accesso, controlla la password e che le 2 cifre siano diverse da quelle del tuo Pi-Star. L'app avvisa se il chip non risponde.",
+  "デバイスが見つからないときは、AMBEserverが動いているか確認し、アドレスを入力します。BrandMeisterにログインを拒否されたら、パスワードと、2桁がPi-Starと違うかを確認します。チップが応答しないとアプリが知らせます。"
+ ],
+ "AMBE hardware settings": [
+  "Ρυθμίσεις υλικού AMBE",
+  "Ajustes del hardware AMBE",
+  "Impostazioni hardware AMBE",
+  "AMBEハードウェアの設定"
+ ],
+ "1. AMBE device": [
+  "1. Συσκευή AMBE",
+  "1. Dispositivo AMBE",
+  "1. Dispositivo AMBE",
+  "1. AMBEデバイス"
+ ],
+ "Connect and talk": [
+  "Σύνδεση και ομιλία",
+  "Conecta y habla",
+  "Collegati e parla",
+  "接続して話す"
+ ],
+ "What do you need to talk on DMR from the app?": [
+  "Τι χρειάζεστε για να μιλήσετε σε DMR από την εφαρμογή;",
+  "¿Qué necesitas para hablar en DMR desde la app?",
+  "Cosa serve per parlare in DMR dall'app?",
+  "アプリからDMRで話すには何が必要ですか？"
+ ],
+ "Go back to the transceiver, tap Connect, then hold to talk. You hear the talkgroup on this phone through your chip.": [
+  "Επιστρέψτε στον πομποδέκτη, πατήστε Σύνδεση και κρατήστε πατημένο για ομιλία. Ακούτε την ομάδα ομιλίας σε αυτό το τηλέφωνο μέσω του τσιπ σας.",
+  "Vuelve al transceptor, toca Conectar y mantén pulsado para hablar. Oyes el grupo en este teléfono a través de tu chip.",
+  "Torna al ricetrasmettitore, tocca Connetti e tieni premuto per parlare. Senti il talkgroup su questo telefono tramite il tuo chip.",
+  "トランシーバーに戻って接続をタップし、押したまま話します。トークグループの音声はチップを通してこの電話で聞こえます。"
+ ],
+ "Just listening": [
+  "Μόνο ακρόαση",
+  "Solo escuchar",
+  "Solo ascolto",
+  "聞くだけ"
+ ],
+ "4. Hotspot password": [
+  "4. Κωδικός hotspot",
+  "4. Contraseña del hotspot",
+  "4. Password dell'hotspot",
+  "4. ホットスポットのパスワード"
+ ],
+ "3. Hotspot ID": [
+  "3. ID hotspot",
+  "3. ID del hotspot",
+  "3. ID dell'hotspot",
+  "3. ホットスポットID"
+ ],
+ "Listen and talk on DMR": [
+  "Ακρόαση και ομιλία σε DMR",
+  "Escucha y habla en DMR",
+  "Ascolta e parla in DMR",
+  "DMRで聞いて話す"
+ ],
+ "2. BrandMeister server": [
+  "2. Διακομιστής BrandMeister",
+  "2. Servidor de BrandMeister",
+  "2. Server BrandMeister",
+  "2. BrandMeisterサーバー"
+ ],
+ "A ThumbDV, DVstick 30 or DV3000 plugged into a computer on your Wi-Fi that runs AMBEserver, usually on port 2460.": [
+  "Ένα ThumbDV, DVstick 30 ή DV3000 συνδεδεμένο σε υπολογιστή στο Wi-Fi σας που τρέχει AMBEserver, συνήθως στη θύρα 2460.",
+  "Un ThumbDV, DVstick 30 o DV3000 conectado a un ordenador de tu Wi-Fi que ejecute AMBEserver, normalmente en el puerto 2460.",
+  "Un ThumbDV, DVstick 30 o DV3000 collegato a un computer sulla tua Wi-Fi che esegue AMBEserver, di solito sulla porta 2460.",
+  "Wi-Fi上のパソコンに挿したThumbDV、DVstick 30、DV3000。そのパソコンでAMBEserverを動かします（通常はポート2460）。"
+ ],
+ "Tap Set up talking with AMBE hardware under the talkgroups. Tap Find my AMBE device, then Use. Tap Choose automatically for the BrandMeister server. The hotspot ID gets 01 after your DMR ID.": [
+  "Πατήστε Ρύθμιση ομιλίας με υλικό AMBE κάτω από τις ομάδες ομιλίας. Πατήστε Βρες τη συσκευή AMBE και μετά Χρήση. Πατήστε Αυτόματη επιλογή για τον διακομιστή BrandMeister. Το ID του hotspot παίρνει 01 μετά το DMR ID σας.",
+  "Toca Configurar para hablar con hardware AMBE, bajo los grupos. Toca Buscar mi dispositivo AMBE y luego Usar. Toca Elegir automáticamente para el servidor de BrandMeister. El ID del hotspot lleva 01 tras tu ID DMR.",
+  "Tocca Configura per parlare con hardware AMBE, sotto i talkgroup. Tocca Trova il mio dispositivo AMBE e poi Usa. Tocca Scegli automaticamente per il server BrandMeister. L'ID dell'hotspot riceve 01 dopo il tuo ID DMR.",
+  "トークグループの下の「AMBEハードウェアで話す設定」をタップします。「AMBEデバイスを探す」、続いて「使う」をタップします。BrandMeisterサーバーは「自動で選ぶ」をタップします。ホットスポットIDはDMR IDの後に01が付きます。"
+ ],
+ "Finish the steps above.": [
+  "Ολοκληρώστε τα παραπάνω βήματα.",
+  "Completa los pasos de arriba.",
+  "Completa i passaggi qui sopra.",
+  "上の手順を済ませてください。"
+ ],
+ "Your own AMBE chip on your network": [
+  "Το δικό σας τσιπ AMBE στο δίκτυό σας",
+  "Tu propio chip AMBE en tu red",
+  "Il tuo chip AMBE sulla tua rete",
+  "ネットワーク上のご自身のAMBEチップ"
+ ],
+ "Listen to TG %@": [
+  "Ακρόαση TG %@",
+  "Escuchar TG %@",
+  "Ascolta TG %@",
+  "TG %@ を聞く"
+ ],
+ "Open BrandMeister": [
+  "Άνοιγμα BrandMeister",
+  "Abrir BrandMeister",
+  "Apri BrandMeister",
+  "BrandMeisterを開く"
+ ],
+ "Listen on this phone": [
+  "Ακρόαση σε αυτό το τηλέφωνο",
+  "Escuchar en este teléfono",
+  "Ascolta su questo telefono",
+  "この電話で聞く"
+ ],
+ "A ThumbDV, DVstick 30 or DV3000, plugged into a computer on your Wi-Fi, such as a Raspberry Pi. That computer runs AMBEserver, usually on UDP port 2460. A hotspot board such as a DV-Mega has no AMBE chip.": [
+  "Ένα ThumbDV, DVstick 30 ή DV3000, συνδεδεμένο σε υπολογιστή στο Wi-Fi σας, όπως ένα Raspberry Pi. Ο υπολογιστής τρέχει AMBEserver, συνήθως στη θύρα UDP 2460. Μια πλακέτα hotspot όπως το DV-Mega δεν έχει τσιπ AMBE.",
+  "Un ThumbDV, DVstick 30 o DV3000 conectado a un ordenador de tu Wi-Fi, como una Raspberry Pi. Ese ordenador ejecuta AMBEserver, normalmente en el puerto UDP 2460. Una placa de hotspot como DV-Mega no tiene chip AMBE.",
+  "Un ThumbDV, DVstick 30 o DV3000 collegato a un computer sulla tua Wi-Fi, come un Raspberry Pi. Quel computer esegue AMBEserver, di solito sulla porta UDP 2460. Una scheda hotspot come il DV-Mega non ha un chip AMBE.",
+  "Wi-Fi上のパソコン（Raspberry Piなど）に挿したThumbDV、DVstick 30、DV3000。そのパソコンでAMBEserverを動かします（通常はUDPポート2460）。DV-Megaのようなホットスポット基板にはAMBEチップがありません。"
+ ],
+ "Hoseline, or your own AMBE chip": [
+  "Hoseline ή το δικό σας τσιπ AMBE",
+  "Hoseline o tu propio chip AMBE",
+  "Hoseline o il tuo chip AMBE",
+  "Hoselineまたはご自身のAMBEチップ"
+ ],
+ "The app joins BrandMeister as a hotspot of its own. Two digits after your DMR ID keep it apart from your Pi-Star. 01 is a good choice if your hotspot uses none.": [
+  "Η εφαρμογή συνδέεται στο BrandMeister ως δικό της hotspot. Δύο ψηφία μετά το DMR ID σας την ξεχωρίζουν από το Pi-Star σας. Το 01 είναι καλή επιλογή αν το hotspot σας δεν χρησιμοποιεί κανένα.",
+  "La app se une a BrandMeister como un hotspot propio. Dos dígitos tras tu ID DMR la separan de tu Pi-Star. 01 es buena opción si tu hotspot no usa ninguno.",
+  "L'app si collega a BrandMeister come un hotspot a sé. Due cifre dopo il tuo ID DMR la distinguono dal tuo Pi-Star. 01 va bene se il tuo hotspot non ne usa.",
+  "アプリは独立したホットスポットとしてBrandMeisterに接続します。DMR IDの後の2桁でPi-Starと区別します。ホットスポットが使っていなければ01がおすすめです。"
+ ],
+ "Let the app set it up": [
+  "Αφήστε την εφαρμογή να το ρυθμίσει",
+  "Deja que la app lo configure",
+  "Lascia che sia l'app a configurarlo",
+  "アプリに設定を任せる"
+ ],
+ "No AMBE device answered. Check that AMBEserver is running and that this phone is on the same Wi-Fi, or type its address below.": [
+  "Καμία συσκευή AMBE δεν απάντησε. Ελέγξτε ότι τρέχει το AMBEserver και ότι το τηλέφωνο είναι στο ίδιο Wi-Fi, ή πληκτρολογήστε τη διεύθυνση παρακάτω.",
+  "Ningún dispositivo AMBE respondió. Comprueba que AMBEserver está en marcha y que este teléfono está en la misma Wi-Fi, o escribe su dirección abajo.",
+  "Nessun dispositivo AMBE ha risposto. Controlla che AMBEserver sia in funzione e che il telefono sia sulla stessa Wi-Fi, oppure scrivi l'indirizzo qui sotto.",
+  "応答したAMBEデバイスはありません。AMBEserverが動いているか、この電話が同じWi-Fiにあるか確認するか、下にアドレスを入力してください。"
+ ],
+ "Sign in to BrandMeister, open SelfCare and set a hotspot security password. Type the same one here. It is kept in this phone's keychain.": [
+  "Συνδεθείτε στο BrandMeister, ανοίξτε το SelfCare και ορίστε κωδικό ασφαλείας hotspot. Πληκτρολογήστε τον ίδιο εδώ. Φυλάσσεται στην κλειδοθήκη του τηλεφώνου.",
+  "Inicia sesión en BrandMeister, abre SelfCare y define una contraseña de seguridad de hotspot. Escribe la misma aquí. Se guarda en el llavero de este teléfono.",
+  "Accedi a BrandMeister, apri SelfCare e imposta una password di sicurezza per l'hotspot. Scrivi la stessa qui. Resta nel portachiavi di questo telefono.",
+  "BrandMeisterにサインインしてSelfCareを開き、ホットスポットのセキュリティパスワードを設定します。同じものをここに入力します。この電話のキーチェーンに保存されます。"
+ ],
+ "Why talking needs a chip": [
+  "Γιατί η ομιλία χρειάζεται τσιπ",
+  "Por qué hablar necesita un chip",
+  "Perché per parlare serve un chip",
+  "話すのにチップが必要な理由"
+ ],
+ "BrandMeister's server list didn't load. Check the internet connection and try again.": [
+  "Η λίστα διακομιστών του BrandMeister δεν φορτώθηκε. Ελέγξτε τη σύνδεση στο διαδίκτυο και δοκιμάστε ξανά.",
+  "La lista de servidores de BrandMeister no se cargó. Revisa la conexión a internet y vuelve a intentarlo.",
+  "L'elenco dei server BrandMeister non si è caricato. Controlla la connessione a internet e riprova.",
+  "BrandMeisterのサーバー一覧を読み込めませんでした。インターネット接続を確認して、もう一度お試しください。"
+ ],
+ "DMR voice uses the AMBE coder, which is patented. The app cannot carry it, so it sends your voice to an AMBE chip you own, on your own network.": [
+  "Η φωνή DMR χρησιμοποιεί τον κωδικοποιητή AMBE, που προστατεύεται με δίπλωμα ευρεσιτεχνίας. Η εφαρμογή δεν μπορεί να τον περιέχει, οπότε στέλνει τη φωνή σας σε δικό σας τσιπ AMBE, στο δικό σας δίκτυο.",
+  "La voz DMR usa el codificador AMBE, que está patentado. La app no puede incluirlo, así que envía tu voz a un chip AMBE tuyo, en tu propia red.",
+  "La voce DMR usa il codificatore AMBE, che è brevettato. L'app non può contenerlo, quindi invia la tua voce a un chip AMBE tuo, sulla tua rete.",
+  "DMRの音声は特許のあるAMBEコーダーを使います。アプリには入れられないため、ご自身のネットワーク上にあるご自身のAMBEチップへ音声を送ります。"
+ ],
+ "The app picks the server your hotspot already uses, or one in your country.": [
+  "Η εφαρμογή επιλέγει τον διακομιστή που ήδη χρησιμοποιεί το hotspot σας ή έναν στη χώρα σας.",
+  "La app elige el servidor que ya usa tu hotspot, o uno de tu país.",
+  "L'app sceglie il server che il tuo hotspot usa già, oppure uno del tuo paese.",
+  "アプリはホットスポットが使っているサーバー、またはお住まいの国のサーバーを選びます。"
+ ],
+ "Ready. Go back and tap Connect.": [
+  "Έτοιμο. Επιστρέψτε και πατήστε Σύνδεση.",
+  "Listo. Vuelve y toca Conectar.",
+  "Pronto. Torna indietro e tocca Connetti.",
+  "準備完了。戻って接続をタップしてください。"
+ ],
+ "Talk on DMR": [
+  "Ομιλία σε DMR",
+  "Hablar en DMR",
+  "Parla in DMR",
+  "DMRで話す"
+ ],
+ "Your hotspot password": [
+  "Ο κωδικός του hotspot σας",
+  "La contraseña de tu hotspot",
+  "La password del tuo hotspot",
+  "ホットスポットのパスワード"
+ ],
+ "Choose automatically": [
+  "Αυτόματη επιλογή",
+  "Elegir automáticamente",
+  "Scegli automaticamente",
+  "自動で選ぶ"
+ ],
+ "Step-by-step help": [
+  "Βοήθεια βήμα βήμα",
+  "Ayuda paso a paso",
+  "Aiuto passo passo",
+  "手順ごとのヘルプ"
+ ],
+ "Opens BrandMeister's own Hoseline player on this talkgroup. Tap Player, then play. It needs no extra hardware, and it is for listening only.": [
+  "Ανοίγει τον Hoseline player του BrandMeister σε αυτή την ομάδα ομιλίας. Πατήστε Player και μετά αναπαραγωγή. Δεν χρειάζεται επιπλέον υλικό και είναι μόνο για ακρόαση.",
+  "Abre el reproductor Hoseline de BrandMeister en este grupo. Toca Player y luego reproducir. No necesita hardware extra y es solo para escuchar.",
+  "Apre il player Hoseline di BrandMeister su questo talkgroup. Tocca Player, poi riproduci. Non serve hardware aggiuntivo ed è solo per ascoltare.",
+  "このトークグループでBrandMeisterのHoselineプレーヤーを開きます。Playerをタップして再生します。追加のハードウェアは不要で、聞くだけです。"
+ ],
+ "Set up talking with AMBE hardware": [
+  "Ρύθμιση ομιλίας με υλικό AMBE",
+  "Configurar para hablar con hardware AMBE",
+  "Configura per parlare con hardware AMBE",
+  "AMBEハードウェアで話す設定"
+ ],
+ "A second phone": [
+  "Ένα δεύτερο τηλέφωνο",
+  "Un segundo teléfono",
+  "Un secondo telefono",
+  "もう1台の電話"
+ ],
+ "Nothing extra": [
+  "Τίποτα επιπλέον",
+  "Nada más",
+  "Niente di più",
+  "何もいらない"
+ ],
+ "On the transceiver, pick DMR (BM) and a talkgroup, then tap Listen. BrandMeister's Hoseline player opens on that talkgroup. Tap Player, then play. No extra hardware is needed.": [
+  "Στον πομποδέκτη, επιλέξτε DMR (BM) και μια ομάδα ομιλίας και πατήστε Ακρόαση. Ανοίγει ο Hoseline player του BrandMeister σε αυτή την ομάδα. Πατήστε Player και μετά αναπαραγωγή. Δεν χρειάζεται επιπλέον υλικό.",
+  "En el transceptor, elige DMR (BM) y un grupo, y toca Escuchar. Se abre el reproductor Hoseline de BrandMeister en ese grupo. Toca Player y luego reproducir. No hace falta hardware extra.",
+  "Nel ricetrasmettitore scegli DMR (BM) e un talkgroup, poi tocca Ascolta. Si apre il player Hoseline di BrandMeister su quel talkgroup. Tocca Player, poi riproduci. Non serve hardware aggiuntivo.",
+  "トランシーバーでDMR (BM)とトークグループを選び、聞くをタップします。そのトークグループでBrandMeisterのHoselineプレーヤーが開きます。Playerをタップして再生します。追加のハードウェアは不要です。"
+ ],
+ "Find my AMBE device": [
+  "Βρες τη συσκευή AMBE",
+  "Buscar mi dispositivo AMBE",
+  "Trova il mio dispositivo AMBE",
+  "AMBEデバイスを探す"
  ]
 }
