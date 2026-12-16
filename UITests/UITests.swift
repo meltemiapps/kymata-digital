@@ -157,6 +157,12 @@ final class UITests: XCTestCase {
         chip("mode-dmr").tap()
         scroll(to: element("hotspot-heard"))
         XCTAssert(element("hotspot-heard").exists)
+        XCTAssert(containing("Hotspot: Listening DMR").exists, "top card shows the hotspot")
+        XCTAssert(element("hotspot-report").exists)
+        element("link-button").tap()
+        if element("ptt-problem").waitForExistence(timeout: 3) {
+            XCTAssert(containing("talk and listen on your radio").exists, "warning explains the radio")
+        }
         shot("dmr-hotspot")
     }
 

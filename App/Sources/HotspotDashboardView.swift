@@ -57,8 +57,23 @@ struct HotspotDashboard: View {
             } else if network.dashboard == .live {
                 Text("Connected").font(.title3.weight(.semibold)).foregroundStyle(Color.ink)
             }
+            if network.dashboard == .live && network.hotspotStatus == nil && network.hotspotHeard.isEmpty {
+                Text("The hotspot answered, but the app can't read its page yet. Tap Send a report and send it to us, and we'll add your hotspot.")
+                    .font(.subheadline).foregroundStyle(Color.ink).fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("hotspot-unread")
+            }
+            ShareLink(item: report, preview: SharePreview("Kymata Digital hotspot report")) {
+                Label("Send a report", systemImage: "doc.text.magnifyingglass").font(.subheadline)
+            }
+            .accessibilityIdentifier("hotspot-report")
         }
         .frame(maxWidth: .infinity, alignment: .leading).card()
+    }
+
+    private var report: HotspotReportFile {
+        let kind = settings.values.hotspot.kind ?? .piStar
+        return HotspotReportFile(kind: kind, host: settings.values.hotspot.host,
+                                 password: kind.needsPassword ? settings.secret(.openSpotPassword) : "", app: Bundle.main.version)
     }
 
     @ViewBuilder private func facts(_ s: HotspotStatus) -> some View {
@@ -232,5 +247,16 @@ extension DashboardError {
         case .needsPassword: "Type the password you use for this openSPOT's web page."
         case .wrongPassword: "The openSPOT didn't accept that password. Type it again."
         }
+    }
+}
+
+/// Gathered only when the operator shares it, so it shows the hotspot as it is at that moment.
+struct HotspotReportFile: Transferable {
+    let kind: HotspotKind, host: String, password: String, app: String
+    static var transferRepresentation: some TransferRepresentation {
+        DataRepresentation(exportedContentType: .plainText) { r in
+            Data(await HotspotReport.make(kind: r.kind, host: r.host, password: r.password, app: r.app).utf8)
+        }
+        .suggestedFileName("Kymata hotspot report.txt")
     }
 }

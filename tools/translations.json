@@ -2176,5 +2176,41 @@
   "Lo más fácil es Libro de guardia, luego Mi hotspot, luego Buscar mi hotspot. El teléfono debe estar en la misma Wi-Fi que el hotspot. No cambia nada en el hotspot.",
   "Il modo più semplice è Log, poi Il mio hotspot, poi Trova il mio hotspot. Il telefono deve essere sulla stessa Wi-Fi dell'hotspot. Sull'hotspot non cambia nulla.",
   "いちばん簡単なのは、ログ、マイホットスポット、ホットスポットを探すの順に進む方法です。電話はホットスポットと同じWi-Fiにつないでください。ホットスポット側は何も変わりません。"
+ ],
+ "Your hotspot is connected, so talk and listen on your radio. To hear DMR on this phone too, add your own AMBE hardware in Settings.": [
+  "Το hotspot σας είναι συνδεδεμένο, οπότε μιλάτε και ακούτε από τον ασύρματό σας. Για να ακούτε DMR και σε αυτό το τηλέφωνο, προσθέστε το δικό σας υλικό AMBE στις Ρυθμίσεις.",
+  "Tu hotspot está conectado, así que habla y escucha con tu radio. Para oír DMR también en este teléfono, añade tu propio hardware AMBE en Ajustes.",
+  "Il tuo hotspot è collegato, quindi parla e ascolta con la tua radio. Per sentire il DMR anche su questo telefono, aggiungi il tuo hardware AMBE in Impostazioni.",
+  "ホットスポットが接続されているので、無線機で送受信してください。この電話でもDMRを聞くには、設定でお使いのAMBEハードウェアを追加します。"
+ ],
+ "Hotspot connected": [
+  "Hotspot συνδεδεμένο",
+  "Hotspot conectado",
+  "Hotspot collegato",
+  "ホットスポット接続中"
+ ],
+ "Hotspot: %@": [
+  "Hotspot: %@",
+  "Hotspot: %@",
+  "Hotspot: %@",
+  "ホットスポット：%@"
+ ],
+ "The hotspot answered, but the app can't read its page yet. Tap Send a report and send it to us, and we'll add your hotspot.": [
+  "Το hotspot απάντησε, αλλά η εφαρμογή δεν μπορεί ακόμη να διαβάσει τη σελίδα του. Πατήστε Αποστολή αναφοράς και στείλτε τη μας, και θα προσθέσουμε το hotspot σας.",
+  "El hotspot respondió, pero la app aún no puede leer su página. Toca Enviar un informe y envíanoslo, y añadiremos tu hotspot.",
+  "L'hotspot ha risposto, ma l'app non sa ancora leggerne la pagina. Tocca Invia un rapporto e mandacelo: aggiungeremo il tuo hotspot.",
+  "ホットスポットは応答しましたが、アプリはまだそのページを読み取れません。「レポートを送信」をタップして送ってください。対応を追加します。"
+ ],
+ "Kymata Digital hotspot report": [
+  "Αναφορά hotspot Kymata Digital",
+  "Informe de hotspot de Kymata Digital",
+  "Rapporto hotspot Kymata Digital",
+  "Kymata Digital ホットスポットレポート"
+ ],
+ "Send a report": [
+  "Αποστολή αναφοράς",
+  "Enviar un informe",
+  "Invia un rapporto",
+  "レポートを送信"
  ]
 }

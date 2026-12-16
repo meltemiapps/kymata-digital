@@ -144,3 +144,14 @@ enum DashboardSample {
         #expect(HotspotFinder.addresses(ip: ip, mask: 0xFFFF_0000).count == 254)
     }
 }
+
+@Suite struct HotspotReportTests {
+    /// Run by hand against a stand-in: KYMATA_REPORT_HOST=127.0.0.1 swift test --filter HotspotReportTests
+    @Test(.enabled(if: ProcessInfo.processInfo.environment["KYMATA_REPORT_HOST"] != nil))
+    func recordsEveryPage() async {
+        let host = ProcessInfo.processInfo.environment["KYMATA_REPORT_HOST"]!
+        let r = await HotspotReport.make(kind: .piStar, host: host, password: "", app: "test")
+        print(r.prefix(600))
+        #expect(r.contains("===== /mmdvmhost/lh.php\nHTTP 200") && r.contains("Listening DMR") && r.contains("calls"))
+    }
+}
