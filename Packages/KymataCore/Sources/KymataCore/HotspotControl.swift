@@ -59,6 +59,8 @@ public enum MQTT {
 public struct HotspotConfig: Hashable, Codable, Sendable {
     public enum Interface: String, Codable, Sendable, CaseIterable { case mqtt, udp }
     public var interface: Interface, host: String, port: UInt16, name: String, username: String
+    /// What kind of hotspot answers at `host`. Set when the app finds it; nil reads as Pi-Star.
+    public var kind: HotspotKind?
     /// Current MMDVM-Host takes commands over MQTT (port 1883). Releases before that used UDP port 7642.
     public init(interface: Interface = .mqtt, host: String = "", port: UInt16 = 1883, name: String = "host", username: String = "") {
         self.interface = interface; self.host = host; self.port = port; self.name = name; self.username = username

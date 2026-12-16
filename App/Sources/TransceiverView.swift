@@ -74,6 +74,7 @@ struct TransceiverView: View {
                 }
                 Text("Key up once to open a talkgroup. TG 4000 closes it again.")
                     .font(.footnote).foregroundStyle(Color.inkSoft).frame(maxWidth: .infinity, alignment: .leading)
+                HotspotDashboard(limit: 5).padding(.top, 8)
             }
         case .m17:
             VStack(spacing: 8) {
@@ -380,6 +381,7 @@ struct HotspotPanel: View {
                     Button("Disconnect") { network.disconnectRemote() }
                 }
             }.card()
+            HotspotDashboard(limit: 5)
             if !network.activity.isEmpty {
                 VStack(alignment: .leading, spacing: 10) {
                     SectionTitle("Hotspot activity")

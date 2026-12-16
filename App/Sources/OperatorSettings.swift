@@ -16,7 +16,7 @@ final class OperatorSettings {
         var hotspot = HotspotConfig()
         var finishedLessons: Set<String> = []
     }
-    enum Secret: String, CaseIterable { case apiToken = "brandmeister-api-token", hotspotPassword = "brandmeister-hotspot-password", remotePassword = "hotspot-remote-password" }
+    enum Secret: String, CaseIterable { case apiToken = "brandmeister-api-token", hotspotPassword = "brandmeister-hotspot-password", remotePassword = "hotspot-remote-password", openSpotPassword = "openspot-password" }
 
     var values: Values { didSet { if values != oldValue { save() } } }
     private(set) var savedSecrets: Set<Secret> = []

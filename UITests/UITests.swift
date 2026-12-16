@@ -138,6 +138,108 @@ final class UITests: XCTestCase {
         shot("ysf")
     }
 
+    func testMyHotspot() {
+        launch("-licensed")
+        open("log", "Logbook")
+        app.segmentedControls.buttons.element(boundBy: 2).tap()
+        XCTAssert(element("hotspot-find").waitForExistence(timeout: 5))
+        XCTAssert(element("hotspot-lesson-link").exists && element("hotspot-supported-link").exists)
+        element("hotspot-find").tap()
+        XCTAssert(element("found-192.168.7.60").waitForExistence(timeout: 5), "openSPOT listed")
+        shot("found-hotspots")
+        element("found-192.168.7.233").tap()
+        XCTAssert(element("hotspot-state").waitForExistence(timeout: 5))
+        XCTAssert(containing("Listening DMR").exists)
+        XCTAssert(containing("W1DEMO").exists && containing("431.550 MHz").exists)
+        shot("my-hotspot")
+        // The same panel follows the operator to the DMR screen.
+        open("radio", "Transceiver")
+        chip("mode-dmr").tap()
+        scroll(to: element("hotspot-heard"))
+        XCTAssert(element("hotspot-heard").exists)
+        shot("dmr-hotspot")
+    }
+
+    func testTypedHotspotAndSupportedList() {
+        launch()
+        open("log", "Logbook")
+        app.segmentedControls.buttons.element(boundBy: 2).tap()
+        XCTAssert(element("hotspot-supported-link").waitForExistence(timeout: 5))
+        element("hotspot-supported-link").tap()
+        XCTAssert(app.staticTexts["DV4mini"].waitForExistence(timeout: 5) && app.staticTexts["openSPOT"].exists)
+        shot("supported-hotspots")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        element("hotspot-type").tap()
+        let field = element("dashboard-address")
+        XCTAssert(field.waitForExistence(timeout: 5)); field.tap(); app.typeText("pi-star.local")
+        element("dashboard-connect").tap()
+        XCTAssert(element("hotspot-state").waitForExistence(timeout: 5))
+        element("hotspot-change").tap()
+        XCTAssert(element("hotspot-find").waitForExistence(timeout: 5))
+    }
+
+    /// Against a real or stand-in openSPOT, run by hand: TEST_RUNNER_KYMATA_OPENSPOT=host:port TEST_RUNNER_KYMATA_OPENSPOT_PASSWORD=... scripts/test.sh ...
+    func testLiveOpenSpot() throws {
+        let env = ProcessInfo.processInfo.environment
+        let host = env["KYMATA_OPENSPOT"] ?? "", password = env["KYMATA_OPENSPOT_PASSWORD"] ?? ""
+        try XCTSkipIf(host.isEmpty || password.isEmpty, "Needs an openSPOT on the network")
+        app = XCUIApplication(); app.launchArguments = []; app.launch()
+        open("log", "Logbook")
+        app.segmentedControls.buttons.element(boundBy: 2).tap()
+        if element("hotspot-change").waitForExistence(timeout: 3) { element("hotspot-change").tap() }
+        element("hotspot-type").tap()
+        let field = element("dashboard-address")
+        XCTAssert(field.waitForExistence(timeout: 5)); field.tap(); app.typeText(host); element("dashboard-connect").tap()
+        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow"]
+        if allow.waitForExistence(timeout: 5) { allow.tap() }
+        let secret = element("openspot-password")
+        XCTAssert(secret.waitForExistence(timeout: 15), "no password field")
+        XCTAssert(containing("openSPOT").exists)
+        secret.tap(); app.typeText(password + "\n")
+        XCTAssert(element("hotspot-state").waitForExistence(timeout: 20))
+        XCTAssert(containing("438.800 MHz").waitForExistence(timeout: 5))
+        XCTAssert(element("hotspot-heard").waitForExistence(timeout: 20))
+        shot("live-openspot")
+    }
+
+    func testHotspotLesson() {
+        launch()
+        open("academy", "Academy")
+        scroll(to: element("lesson-hotspot")); element("lesson-hotspot").tap()
+        for title in ["What you need", "Find it", "Or type its address", "openSPOT password", "Read the panel", "Sound stays on your radio", "If it won't connect"] {
+            XCTAssert(app.staticTexts[title].waitForExistence(timeout: 5), title)
+            element("lesson-next").tap()
+        }
+    }
+
+    /// Against a real or copied Pi-Star dashboard, run by hand: TEST_RUNNER_KYMATA_DASHBOARD=host:port scripts/test.sh ...
+    func testLiveDashboard() throws {
+        let host = ProcessInfo.processInfo.environment["KYMATA_DASHBOARD"] ?? ""
+        try XCTSkipIf(host.isEmpty, "Needs a dashboard on the network")
+        app = XCUIApplication(); app.launchArguments = []; app.launch()
+        open("log", "Logbook")
+        app.segmentedControls.buttons.element(boundBy: 2).tap()
+        // Typed, as the fallback; the scan below finds it on its own.
+        if element("hotspot-change").waitForExistence(timeout: 3) { element("hotspot-change").tap() }
+        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow"]
+        if ProcessInfo.processInfo.environment["KYMATA_DASHBOARD_SCAN"] == "1" {
+            element("hotspot-find").tap()
+            if allow.waitForExistence(timeout: 5) { allow.tap() }
+            let found = element("found-\(host)")
+            XCTAssert(found.waitForExistence(timeout: 60), "scan did not find \(host)")
+            shot("live-found"); found.tap()
+        } else {
+            element("hotspot-type").tap()
+            let field = element("dashboard-address")
+            XCTAssert(field.waitForExistence(timeout: 5)); field.tap(); app.typeText(host); element("dashboard-connect").tap()
+            if allow.waitForExistence(timeout: 5) { allow.tap() }
+        }
+        XCTAssert(element("hotspot-state").waitForExistence(timeout: 30), "no status from \(host)")
+        XCTAssert(element("hotspot-heard").waitForExistence(timeout: 10))
+        Thread.sleep(forTimeInterval: 6)
+        shot("live-dashboard")
+    }
+
     func testLesson() {
         launch()
         open("academy", "Academy")

@@ -21,6 +21,18 @@ final class NetworkModel {
     /// Counts finished TG 4000 requests, so the view can confirm each one.
     private(set) var unlinks = 0
 
+    enum Dashboard: Equatable { case off, connecting, live, failed(DashboardError) }
+    /// What the operator's own Pi-Star or WPSD hotspot reports on its web dashboard.
+    private(set) var dashboard = Dashboard.off
+    private(set) var hotspotStatus: HotspotStatus?
+    private(set) var hotspotHeard: [HotspotHeard] = []
+    @ObservationIgnored private var dashboardTask: Task<Void, Never>?
+    private(set) var isScanning = false
+    private(set) var scanProgress = 0.0
+    private(set) var found: [FoundHotspot] = []
+    @ObservationIgnored private var scanTask: Task<Void, Never>?
+    @ObservationIgnored private var dashboardWatchers = 0
+
     private(set) var remote = Remote.idle
     private(set) var remoteAccepted: Bool?
     private(set) var activity: [HotspotActivity] = []
@@ -152,4 +164,93 @@ final class NetworkModel {
         if let control { Task { await control.disconnect() } }
         control = nil; remote = .idle; remoteAccepted = nil
     }
+
+    // MARK: Own hotspot dashboard
+
+    /// Each screen that shows the hotspot calls this on appear and `unwatchDashboard` on disappear.
+    func watchDashboard() {
+        dashboardWatchers += 1
+        if dashboardTask == nil { startDashboard() }
+    }
+    func unwatchDashboard() {
+        dashboardWatchers = max(0, dashboardWatchers - 1)
+        if dashboardWatchers == 0 { dashboardTask?.cancel(); dashboardTask = nil; dashboard = .off }
+    }
+    /// Starts again from scratch, for a new address.
+    func restartDashboard() {
+        guard dashboardWatchers > 0 else { return }
+        dashboardTask?.cancel(); dashboardTask = nil; startDashboard()
+    }
+
+    private func startDashboard() {
+        let host = settings.values.hotspot.host
+        hotspotStatus = nil; hotspotHeard = []
+        guard !host.trimmingCharacters(in: .whitespaces).isEmpty else { dashboard = .off; return }
+        dashboard = .connecting
+        if offline {
+            hotspotStatus = HotspotStatus(state: "Listening DMR", tx: "431.550000 MHz", rx: "431.550000 MHz", dmrID: "2357329", colorCode: "1")
+            hotspotHeard = Self.dashboardSamples; dashboard = .live; return
+        }
+        let kind = settings.values.hotspot.kind ?? .piStar
+        let reader = Hotspots.reader(kind, host: host, password: kind.needsPassword ? settings.secret(.openSpotPassword) : "")
+        dashboardTask = Task { [weak self] in
+            while !Task.isCancelled {
+                var pause = 2.0
+                do {
+                    let page = try await reader.read()
+                    guard let self, !Task.isCancelled else { return }
+                    hotspotStatus = page.status; hotspotHeard = page.heard; dashboard = .live
+                } catch {
+                    guard let self, !Task.isCancelled else { return }
+                    // The last good picture stays on screen under the warning.
+                    dashboard = .failed(error as? DashboardError ?? .unreachable)
+                    pause = 5
+                }
+                try? await Task.sleep(for: .seconds(pause))
+            }
+        }
+    }
+
+    /// Looks for hotspots on this network. Each one appears as soon as it answers.
+    func findHotspots() {
+        scanTask?.cancel(); found = []; scanProgress = 0; isScanning = true
+        if offline {
+            found = [FoundHotspot(host: "192.168.7.233", kind: .piStar, callsign: "M7VNM"), FoundHotspot(host: "192.168.7.60", kind: .openSpot)]
+            scanProgress = 1; isScanning = false; return
+        }
+        let extra = settings.values.hotspot.host.isEmpty ? [] : [settings.values.hotspot.host]
+        scanTask = Task { [weak self] in
+            await HotspotFinder.scan(extra: extra, progress: { p in Task { @MainActor in self?.scanProgress = p } },
+                                     found: { h in Task { @MainActor in self?.found.append(h) } })
+            self?.isScanning = false
+        }
+    }
+    func stopFinding() { scanTask?.cancel(); scanTask = nil; isScanning = false }
+
+    func choose(_ hotspot: FoundHotspot) {
+        stopFinding()
+        settings.values.hotspot.kind = hotspot.kind
+        settings.values.hotspot.host = hotspot.host
+        restartDashboard()
+    }
+    /// A typed address: asks it what it is first, so an openSPOT gets its login.
+    func use(address: String) async {
+        let host = address.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !host.isEmpty else { return }
+        let kind = offline ? .piStar : await HotspotFinder.probe(host, timeout: 4)?.kind
+        settings.values.hotspot.kind = kind ?? .piStar
+        settings.values.hotspot.host = host
+        restartDashboard()
+    }
+    func forgetHotspot() {
+        settings.values.hotspot.host = ""; settings.values.hotspot.kind = nil
+        hotspotStatus = nil; hotspotHeard = []
+        restartDashboard()
+    }
+
+    private static let dashboardSamples: [HotspotHeard] = [
+        HotspotHeard(time: "00:36:41 Dec 16th", mode: "DMR TS2", callsign: "W1DEMO", target: "TG 91", source: "Net", duration: nil),
+        HotspotHeard(time: "00:35:59 Dec 16th", mode: "DMR TS2", callsign: "SV9DEMO", target: "TG 91", source: "Net", duration: 12.4, loss: "0%", ber: "0.0%"),
+        HotspotHeard(time: "00:35:10 Dec 16th", mode: "DMR TS2", callsign: "2E0DEMO", target: "TG 91", source: "RF", duration: 4.1, loss: "1%", ber: "0.3%"),
+    ]
 }

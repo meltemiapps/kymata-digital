@@ -659,12 +659,6 @@
   "Password hotspot",
   "ホットスポットのパスワード"
  ],
- "Hotspot remote (Pi-Star, WPSD)": [
-  "Τηλεχειρισμός hotspot (Pi-Star, WPSD)",
-  "Control del hotspot (Pi-Star, WPSD)",
-  "Controllo hotspot (Pi-Star, WPSD)",
-  "ホットスポットの遠隔操作（Pi-Star、WPSD）"
- ],
  "Hotspot suffix (2 digits)": [
   "Κατάληξη hotspot (2 ψηφία)",
   "Sufijo del hotspot (2 cifras)",
@@ -1583,12 +1577,6 @@
   "Nuovo tentativo a breve.",
   "まもなく再試行します。"
  ],
- "Turn on Remote Control in the hotspot's MMDVM settings. Only use this on a network you trust.": [
-  "Ενεργοποιήστε το Remote Control στις ρυθμίσεις MMDVM του hotspot. Χρησιμοποιήστε το μόνο σε δίκτυο που εμπιστεύεστε.",
-  "Activa Remote Control en la configuración MMDVM del hotspot. Úsalo solo en una red de confianza.",
-  "Attiva Remote Control nelle impostazioni MMDVM dell'hotspot. Usalo solo su una rete fidata.",
-  "ホットスポットのMMDVM設定でRemote Controlを有効にしてください。信頼できるネットワークでのみ使用してください。"
- ],
  "Two stations are finishing. Wait for the carrier to drop, leave a second, then hold the key and read: %@": [
   "Δύο σταθμοί τελειώνουν. Περιμένετε να πέσει η φέρουσα, αφήστε ένα δευτερόλεπτο, κρατήστε το πλήκτρο και διαβάστε: %@",
   "Dos estaciones están terminando. Espera a que caiga la portadora, deja un segundo, mantén la tecla y lee: %@",
@@ -1840,5 +1828,353 @@
   "Toca 73 antes de tu último cambio y el contacto se guarda al soltar.",
   "Tocca 73 prima dell'ultimo passaggio e il collegamento si salva al rilascio.",
   "最後の送信の前に73をタップすると、離したときに交信が保存されます。"
+ ],
+ "ID %@": [
+  "ID %@",
+  "ID %@",
+  "ID %@",
+  "ID %@"
+ ],
+ "Color code %@": [
+  "Χρωματικός κωδικός %@",
+  "Código de color %@",
+  "Codice colore %@",
+  "カラーコード %@"
+ ],
+ "Frequency %@": [
+  "Συχνότητα %@",
+  "Frecuencia %@",
+  "Frequenza %@",
+  "周波数 %@"
+ ],
+ "Connected": [
+  "Συνδέθηκε",
+  "Conectado",
+  "Connesso",
+  "接続済み"
+ ],
+ "Data": [
+  "Δεδομένα",
+  "Datos",
+  "Dati",
+  "データ"
+ ],
+ "From the network": [
+  "Από το δίκτυο",
+  "Desde la red",
+  "Dalla rete",
+  "ネットワークから"
+ ],
+ "From your radio": [
+  "Από τον ασύρματό σας",
+  "Desde tu radio",
+  "Dalla tua radio",
+  "あなたの無線機から"
+ ],
+ "Heard by my hotspot": [
+  "Ακούστηκαν στο hotspot μου",
+  "Oído por mi hotspot",
+  "Ascoltati dal mio hotspot",
+  "ホットスポットの受信"
+ ],
+ "My hotspot": [
+  "Το hotspot μου",
+  "Mi hotspot",
+  "Il mio hotspot",
+  "マイホットスポット"
+ ],
+ "My hotspot (Pi-Star, WPSD)": [
+  "Το hotspot μου (Pi-Star, WPSD)",
+  "Mi hotspot (Pi-Star, WPSD)",
+  "Il mio hotspot (Pi-Star, WPSD)",
+  "マイホットスポット（Pi-Star、WPSD）"
+ ],
+ "How to connect your hotspot": [
+  "Πώς να συνδέσετε το hotspot σας",
+  "Cómo conectar tu hotspot",
+  "Come collegare il tuo hotspot",
+  "ホットスポットの接続方法"
+ ],
+ "Mode switching (optional)": [
+  "Αλλαγή τρόπου (προαιρετικό)",
+  "Cambio de modo (opcional)",
+  "Cambio di modo (facoltativo)",
+  "モード切り替え（任意）"
+ ],
+ "Connect your hotspot": [
+  "Συνδέστε το hotspot σας",
+  "Conecta tu hotspot",
+  "Collega il tuo hotspot",
+  "ホットスポットを接続"
+ ],
+ "What you need": [
+  "Τι χρειάζεστε",
+  "Lo que necesitas",
+  "Cosa ti serve",
+  "必要なもの"
+ ],
+ "Read the panel": [
+  "Διαβάστε τον πίνακα",
+  "Lee el panel",
+  "Leggi il pannello",
+  "パネルの見かた"
+ ],
+ "Sound stays on your radio": [
+  "Ο ήχος μένει στον ασύρματό σας",
+  "El sonido se queda en tu radio",
+  "L'audio resta sulla tua radio",
+  "音声は無線機で"
+ ],
+ "If it won't connect": [
+  "Αν δεν συνδέεται",
+  "Si no se conecta",
+  "Se non si collega",
+  "つながらないとき"
+ ],
+ "You see what the hotspot is doing, such as Listening DMR, its frequency and color code, and each call it passes on, with the talkgroup. Talking marks a call still on air. Each call says whether it came from your radio or from the network.": [
+  "Βλέπετε τι κάνει το hotspot, π.χ. Listening DMR, τη συχνότητα και τον χρωματικό κωδικό του, και κάθε κλήση που μεταφέρει, με το talkgroup. Το Μιλάει σημαίνει ότι η κλήση είναι ακόμη στον αέρα. Κάθε κλήση δείχνει αν ήρθε από τον ασύρματό σας ή από το δίκτυο.",
+  "Ves lo que hace el hotspot, por ejemplo Listening DMR, su frecuencia y código de color, y cada llamada que pasa, con el talkgroup. Hablando marca una llamada aún en el aire. Cada llamada indica si vino de tu radio o de la red.",
+  "Vedi cosa fa l'hotspot, ad esempio Listening DMR, la sua frequenza e il codice colore, e ogni chiamata che passa, con il talkgroup. Sta parlando indica una chiamata ancora in onda. Ogni chiamata indica se arriva dalla tua radio o dalla rete.",
+  "ホットスポットの状態（例：Listening DMR）、周波数、カラーコード、中継した各通話とトークグループが表示されます。送信中は通話がまだ続いていることを示します。各通話には無線機からかネットワークからかが表示されます。"
+ ],
+ "The app shows the activity but does not play it. Listen and talk on your radio. To change talkgroup, select it on your radio and key up once.": [
+  "Η εφαρμογή δείχνει τη δραστηριότητα αλλά δεν την αναπαράγει. Ακούτε και μιλάτε από τον ασύρματό σας. Για άλλο talkgroup, επιλέξτε το στον ασύρματο και πατήστε μία φορά PTT.",
+  "La app muestra la actividad pero no la reproduce. Escucha y habla con tu radio. Para cambiar de talkgroup, elígelo en tu radio y pulsa PTT una vez.",
+  "L'app mostra l'attività ma non la riproduce. Ascolta e parla con la tua radio. Per cambiare talkgroup, sceglilo sulla radio e premi il PTT una volta.",
+  "アプリは受信状況を表示しますが、音声は再生しません。聞くのも話すのも無線機で行います。トークグループを変えるには、無線機で選んで一度PTTを押します。"
+ ],
+ "Check the phone is on the hotspot's Wi-Fi and not on mobile data, and that the address opens in Safari. If Safari works but the app doesn't, open the Settings app, then Privacy & Security, then Local Network, and turn on Kymata Digital.": [
+  "Ελέγξτε ότι το τηλέφωνο είναι στο Wi-Fi του hotspot και όχι σε δεδομένα κινητής, και ότι η διεύθυνση ανοίγει στο Safari. Αν το Safari λειτουργεί αλλά η εφαρμογή όχι, ανοίξτε τις Ρυθμίσεις, μετά Απόρρητο και ασφάλεια, μετά Τοπικό δίκτυο, και ενεργοποιήστε το Kymata Digital.",
+  "Comprueba que el teléfono está en la Wi-Fi del hotspot y no en datos móviles, y que la dirección abre en Safari. Si Safari funciona pero la app no, abre Ajustes, luego Privacidad y seguridad, luego Red local, y activa Kymata Digital.",
+  "Controlla che il telefono sia sulla Wi-Fi dell'hotspot e non sui dati cellulari, e che l'indirizzo si apra in Safari. Se Safari funziona ma l'app no, apri Impostazioni, poi Privacy e sicurezza, poi Rete locale, e attiva Kymata Digital.",
+  "電話がモバイルデータではなくホットスポットのWi-Fiにつながっているか、Safariでアドレスが開くかを確認してください。Safariでは開くのにアプリで開かない場合は、設定アプリの「プライバシーとセキュリティ」→「ローカルネットワーク」でKymata Digitalをオンにします。"
+ ],
+ "What must be true for the app to see your hotspot?": [
+  "Τι πρέπει να ισχύει για να βλέπει η εφαρμογή το hotspot σας;",
+  "¿Qué hace falta para que la app vea tu hotspot?",
+  "Cosa serve perché l'app veda il tuo hotspot?",
+  "アプリがホットスポットを見るには何が必要ですか？"
+ ],
+ "The phone is on the same Wi-Fi as the hotspot": [
+  "Το τηλέφωνο είναι στο ίδιο Wi-Fi με το hotspot",
+  "El teléfono está en la misma Wi-Fi que el hotspot",
+  "Il telefono è sulla stessa Wi-Fi dell'hotspot",
+  "電話がホットスポットと同じWi-Fiにある"
+ ],
+ "The hotspot has Remote Control turned on": [
+  "Το hotspot έχει ενεργό το Remote Control",
+  "El hotspot tiene activado Remote Control",
+  "L'hotspot ha Remote Control attivo",
+  "ホットスポットのRemote Controlがオン"
+ ],
+ "The radio is switched off": [
+  "Ο ασύρματος είναι κλειστός",
+  "La radio está apagada",
+  "La radio è spenta",
+  "無線機の電源が切れている"
+ ],
+ "Only needed to switch your hotspot between modes from the app in YSF and NXDN. It uses the hotspot address above. Turn on Remote Control in the hotspot's MMDVM settings first, and only use this on a network you trust.": [
+  "Χρειάζεται μόνο για να αλλάζετε τον τρόπο του hotspot από την εφαρμογή σε YSF και NXDN. Χρησιμοποιεί την παραπάνω διεύθυνση. Ενεργοποιήστε πρώτα το Remote Control στις ρυθμίσεις MMDVM του hotspot, και χρησιμοποιήστε το μόνο σε δίκτυο που εμπιστεύεστε.",
+  "Solo hace falta para cambiar el modo del hotspot desde la app en YSF y NXDN. Usa la dirección de arriba. Activa antes Remote Control en los ajustes MMDVM del hotspot, y úsalo solo en una red de confianza.",
+  "Serve solo per cambiare modo all'hotspot dall'app in YSF e NXDN. Usa l'indirizzo qui sopra. Attiva prima Remote Control nelle impostazioni MMDVM dell'hotspot, e usalo solo su una rete di cui ti fidi.",
+  "YSFとNXDNでアプリからホットスポットのモードを切り替える場合だけ必要です。上のアドレスを使います。先にホットスポットのMMDVM設定でRemote Controlをオンにし、信頼できるネットワークでのみ使ってください。"
+ ],
+ "Type only the address, such as 192.168.7.233 or pi-star.local.": [
+  "Πληκτρολογήστε μόνο τη διεύθυνση, π.χ. 192.168.7.233 ή pi-star.local.",
+  "Escribe solo la dirección, por ejemplo 192.168.7.233 o pi-star.local.",
+  "Scrivi solo l'indirizzo, ad esempio 192.168.7.233 o pi-star.local.",
+  "アドレスだけを入力してください（例：192.168.7.233、pi-star.local）。"
+ ],
+ "Can't reach %@. Check that this phone is on the same Wi-Fi as the hotspot, and that Local Network is on for Kymata Digital in the Settings app under Privacy & Security.": [
+  "Δεν υπάρχει σύνδεση με %@. Ελέγξτε ότι το τηλέφωνο είναι στο ίδιο Wi-Fi με το hotspot, και ότι το Τοπικό δίκτυο είναι ενεργό για το Kymata Digital στις Ρυθμίσεις, στο Απόρρητο και ασφάλεια.",
+  "No se puede llegar a %@. Comprueba que el teléfono está en la misma Wi-Fi que el hotspot y que Red local está activada para Kymata Digital en Ajustes, en Privacidad y seguridad.",
+  "Impossibile raggiungere %@. Controlla che il telefono sia sulla stessa Wi-Fi dell'hotspot e che Rete locale sia attiva per Kymata Digital in Impostazioni, sotto Privacy e sicurezza.",
+  "%@ に接続できません。電話がホットスポットと同じWi-Fiにあるか、設定アプリの「プライバシーとセキュリティ」→「ローカルネットワーク」でKymata Digitalがオンかを確認してください。"
+ ],
+ "Find it": [
+  "Βρείτε το",
+  "Encuéntralo",
+  "Trovalo",
+  "見つける"
+ ],
+ "Or type its address": [
+  "Ή πληκτρολογήστε τη διεύθυνση",
+  "O escribe su dirección",
+  "Oppure scrivi l'indirizzo",
+  "またはアドレスを入力"
+ ],
+ "See what your hotspot hears": [
+  "Δείτε τι ακούει το hotspot σας",
+  "Mira lo que oye tu hotspot",
+  "Guarda cosa ascolta il tuo hotspot",
+  "ホットスポットの受信を見る"
+ ],
+ "A Pi-Star, WPSD or openSPOT hotspot that already works with your radio, and this phone on the same Wi-Fi as the hotspot. Nothing changes on the hotspot.": [
+  "Ένα hotspot Pi-Star, WPSD ή openSPOT που ήδη λειτουργεί με τον ασύρματό σας, και αυτό το τηλέφωνο στο ίδιο Wi-Fi με το hotspot. Τίποτα δεν αλλάζει στο hotspot.",
+  "Un hotspot Pi-Star, WPSD u openSPOT que ya funcione con tu radio, y este teléfono en la misma Wi-Fi que el hotspot. No cambia nada en el hotspot.",
+  "Un hotspot Pi-Star, WPSD o openSPOT che funziona già con la tua radio, e questo telefono sulla stessa Wi-Fi dell'hotspot. Sull'hotspot non cambia nulla.",
+  "お使いの無線機で動作しているPi-Star、WPSD、openSPOTのホットスポットと、同じWi-Fiにつないだこの電話。ホットスポット側は何も変わりません。"
+ ],
+ "Open Logbook and tap My hotspot, then Find my hotspot. If iPhone asks to find devices on your local network, tap Allow. Your hotspot appears in a few seconds: tap Connect next to it.": [
+  "Ανοίξτε το Ημερολόγιο, πατήστε Το hotspot μου και μετά Βρες το hotspot μου. Αν το iPhone ζητήσει να βρει συσκευές στο τοπικό δίκτυο, επιτρέψτε το. Το hotspot σας εμφανίζεται σε λίγα δευτερόλεπτα: πατήστε Σύνδεση δίπλα του.",
+  "Abre Libro de guardia, toca Mi hotspot y luego Buscar mi hotspot. Si el iPhone pide buscar dispositivos en tu red local, toca Permitir. Tu hotspot aparece en unos segundos: toca Conectar junto a él.",
+  "Apri Log, tocca Il mio hotspot e poi Trova il mio hotspot. Se l'iPhone chiede di trovare dispositivi sulla rete locale, tocca Consenti. Il tuo hotspot compare in pochi secondi: tocca Connetti accanto.",
+  "ログを開き、マイホットスポット、ホットスポットを探すの順にタップします。ローカルネットワーク上のデバイスを探す許可を求められたら、許可をタップします。数秒でホットスポットが表示されたら、横の接続をタップします。"
+ ],
+ "If it isn't found, tap Type the address instead. Most hotspots show their address on their own screen, such as 192.168.7.233. To check it, type it into Safari on this phone: the hotspot's page should open.": [
+  "Αν δεν βρεθεί, πατήστε Πληκτρολόγηση διεύθυνσης. Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους, π.χ. 192.168.7.233. Για έλεγχο, πληκτρολογήστε τη στο Safari σε αυτό το τηλέφωνο: πρέπει να ανοίξει η σελίδα του hotspot.",
+  "Si no aparece, toca Escribir la dirección. La mayoría de los hotspots muestran su dirección en su pantalla, por ejemplo 192.168.7.233. Para comprobarla, escríbela en Safari en este teléfono: debe abrirse la página del hotspot.",
+  "Se non viene trovato, tocca Scrivi l'indirizzo. La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo, ad esempio 192.168.7.233. Per verificarlo, scrivilo in Safari su questo telefono: deve aprirsi la pagina dell'hotspot.",
+  "見つからないときは「アドレスを入力」をタップします。多くのホットスポットは画面にアドレスを表示します（例：192.168.7.233）。確かめるには、この電話のSafariに入力してください。ホットスポットのページが開けば正解です。"
+ ],
+ "An openSPOT asks for a login. Type the password you use for its web page. It is kept in this phone's keychain.": [
+  "Το openSPOT ζητά σύνδεση. Πληκτρολογήστε τον κωδικό που χρησιμοποιείτε για τη σελίδα του. Φυλάσσεται στην κλειδοθήκη του τηλεφώνου.",
+  "Un openSPOT pide iniciar sesión. Escribe la contraseña que usas en su página web. Se guarda en el llavero de este teléfono.",
+  "Un openSPOT chiede l'accesso. Scrivi la password che usi per la sua pagina web. Resta nel portachiavi di questo telefono.",
+  "openSPOTはログインが必要です。そのウェブページで使うパスワードを入力してください。この電話のキーチェーンに保存されます。"
+ ],
+ "Find my hotspot": [
+  "Βρες το hotspot μου",
+  "Buscar mi hotspot",
+  "Trova il mio hotspot",
+  "ホットスポットを探す"
+ ],
+ "Looking...": [
+  "Αναζήτηση...",
+  "Buscando...",
+  "Ricerca...",
+  "検索中..."
+ ],
+ "openSPOT password": [
+  "Κωδικός openSPOT",
+  "Contraseña del openSPOT",
+  "Password openSPOT",
+  "openSPOTのパスワード"
+ ],
+ "Type the address instead": [
+  "Πληκτρολόγηση διεύθυνσης",
+  "Escribir la dirección",
+  "Scrivi l'indirizzo",
+  "アドレスを入力"
+ ],
+ "Change": [
+  "Αλλαγή",
+  "Cambiar",
+  "Cambia",
+  "変更"
+ ],
+ "Type": [
+  "Τύπος",
+  "Tipo",
+  "Tipo",
+  "種類"
+ ],
+ "Works": [
+  "Λειτουργούν",
+  "Funcionan",
+  "Funzionano",
+  "対応"
+ ],
+ "Not supported": [
+  "Δεν υποστηρίζονται",
+  "No compatibles",
+  "Non supportati",
+  "非対応"
+ ],
+ "Which hotspots work": [
+  "Ποια hotspot λειτουργούν",
+  "Qué hotspots funcionan",
+  "Quali hotspot funzionano",
+  "対応ホットスポット"
+ ],
+ "How it works": [
+  "Πώς λειτουργεί",
+  "Cómo funciona",
+  "Come funziona",
+  "使いかた"
+ ],
+ "Read from its dashboard. Nothing to turn on.": [
+  "Διαβάζεται από τον πίνακά του. Δεν χρειάζεται να ενεργοποιήσετε τίποτα.",
+  "Se lee desde su panel. No hay que activar nada.",
+  "Letto dalla sua dashboard. Non serve attivare nulla.",
+  "ダッシュボードから読み取ります。設定の変更は不要です。"
+ ],
+ "Read through SharkRF's published interface. Needs the password you use for its web page.": [
+  "Διαβάζεται μέσω της δημοσιευμένης διεπαφής της SharkRF. Χρειάζεται τον κωδικό της σελίδας του.",
+  "Se lee mediante la interfaz publicada por SharkRF. Necesita la contraseña de su página web.",
+  "Letto tramite l'interfaccia pubblicata da SharkRF. Serve la password della sua pagina web.",
+  "SharkRFが公開しているインターフェースで読み取ります。ウェブページのパスワードが必要です。"
+ ],
+ "Run from a program on a computer. There is nothing on the network to read.": [
+  "Λειτουργεί από πρόγραμμα σε υπολογιστή. Δεν υπάρχει τίποτα στο δίκτυο για ανάγνωση.",
+  "Se maneja con un programa en un ordenador. No hay nada en la red que leer.",
+  "Si usa con un programma sul computer. Sulla rete non c'è nulla da leggere.",
+  "パソコンのプログラムで動かします。ネットワーク上に読み取れるものがありません。"
+ ],
+ "Programs on a computer or phone. Use their own screen.": [
+  "Προγράμματα σε υπολογιστή ή τηλέφωνο. Χρησιμοποιήστε τη δική τους οθόνη.",
+  "Programas en un ordenador o teléfono. Usa su propia pantalla.",
+  "Programmi su computer o telefono. Usa la loro schermata.",
+  "パソコンや電話のプログラムです。そのプログラムの画面をお使いください。"
+ ],
+ "A hotspot without a Pi-Star, WPSD or openSPOT web page can't be read yet.": [
+  "Ένα hotspot χωρίς σελίδα Pi-Star, WPSD ή openSPOT δεν μπορεί να διαβαστεί ακόμη.",
+  "Un hotspot sin página de Pi-Star, WPSD u openSPOT aún no se puede leer.",
+  "Un hotspot senza pagina Pi-Star, WPSD o openSPOT non si può ancora leggere.",
+  "Pi-Star、WPSD、openSPOTのページがないホットスポットは、まだ読み取れません。"
+ ],
+ "This includes any hotspot board running Pi-Star or WPSD, such as %@.": [
+  "Περιλαμβάνεται κάθε πλακέτα hotspot με Pi-Star ή WPSD, όπως %@.",
+  "Incluye cualquier placa de hotspot con Pi-Star o WPSD, como %@.",
+  "Comprende ogni scheda hotspot con Pi-Star o WPSD, come %@.",
+  "Pi-StarやWPSDで動く %@ などのホットスポットも含みます。"
+ ],
+ "In every case the app only reads. It never changes your hotspot, and sound stays on your radio.": [
+  "Σε κάθε περίπτωση η εφαρμογή μόνο διαβάζει. Δεν αλλάζει ποτέ το hotspot σας, και ο ήχος μένει στον ασύρματό σας.",
+  "En todos los casos la app solo lee. Nunca cambia tu hotspot y el sonido se queda en tu radio.",
+  "In ogni caso l'app legge soltanto. Non cambia mai il tuo hotspot e l'audio resta sulla tua radio.",
+  "どの場合もアプリは読み取るだけです。ホットスポットを変更することはなく、音声は無線機で聞きます。"
+ ],
+ "Type the password you use for this openSPOT's web page.": [
+  "Πληκτρολογήστε τον κωδικό της σελίδας αυτού του openSPOT.",
+  "Escribe la contraseña de la página web de este openSPOT.",
+  "Scrivi la password della pagina web di questo openSPOT.",
+  "このopenSPOTのウェブページのパスワードを入力してください。"
+ ],
+ "The openSPOT didn't accept that password. Type it again.": [
+  "Το openSPOT δεν δέχτηκε τον κωδικό. Πληκτρολογήστε τον ξανά.",
+  "El openSPOT no aceptó esa contraseña. Escríbela de nuevo.",
+  "L'openSPOT non ha accettato la password. Scrivila di nuovo.",
+  "openSPOTがパスワードを受け付けませんでした。もう一度入力してください。"
+ ],
+ "%@ answered, but it isn't a hotspot the app can read. Check the address on the hotspot's screen, or tap Change to look for it.": [
+  "Το %@ απάντησε, αλλά δεν είναι hotspot που μπορεί να διαβάσει η εφαρμογή. Ελέγξτε τη διεύθυνση στην οθόνη του hotspot ή πατήστε Αλλαγή για αναζήτηση.",
+  "%@ respondió, pero no es un hotspot que la app pueda leer. Revisa la dirección en la pantalla del hotspot o toca Cambiar para buscarlo.",
+  "%@ ha risposto, ma non è un hotspot che l'app sa leggere. Controlla l'indirizzo sullo schermo dell'hotspot o tocca Cambia per cercarlo.",
+  "%@ は応答しましたが、アプリが読み取れるホットスポットではありません。ホットスポットの画面でアドレスを確認するか、変更をタップして探してください。"
+ ],
+ "No hotspot answered. Check the phone is on the hotspot's Wi-Fi, not mobile data, or type its address below.": [
+  "Κανένα hotspot δεν απάντησε. Ελέγξτε ότι το τηλέφωνο είναι στο Wi-Fi του hotspot και όχι σε δεδομένα κινητής, ή πληκτρολογήστε τη διεύθυνσή του παρακάτω.",
+  "Ningún hotspot respondió. Comprueba que el teléfono está en la Wi-Fi del hotspot y no en datos móviles, o escribe su dirección abajo.",
+  "Nessun hotspot ha risposto. Controlla che il telefono sia sulla Wi-Fi dell'hotspot e non sui dati cellulari, oppure scrivi l'indirizzo qui sotto.",
+  "応答したホットスポットはありません。電話がモバイルデータではなくホットスポットのWi-Fiにあるか確認するか、下にアドレスを入力してください。"
+ ],
+ "Most hotspots show their address on their own screen. Your router's list of devices shows it too.": [
+  "Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους. Τη δείχνει και η λίστα συσκευών του router σας.",
+  "La mayoría de los hotspots muestran su dirección en su pantalla. También aparece en la lista de dispositivos de tu router.",
+  "La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo. Lo trovi anche nell'elenco dei dispositivi del router.",
+  "多くのホットスポットは画面にアドレスを表示します。ルーターの機器一覧にも出ます。"
+ ],
+ "See what your hotspot is hearing. Keep this phone on the same Wi-Fi as the hotspot, then tap Find my hotspot. If iPhone asks to find devices on your local network, tap Allow.": [
+  "Δείτε τι ακούει το hotspot σας. Κρατήστε το τηλέφωνο στο ίδιο Wi-Fi με το hotspot και πατήστε Βρες το hotspot μου. Αν το iPhone ζητήσει να βρει συσκευές στο τοπικό δίκτυο, επιτρέψτε το.",
+  "Mira lo que oye tu hotspot. Deja este teléfono en la misma Wi-Fi que el hotspot y toca Buscar mi hotspot. Si el iPhone pide buscar dispositivos en tu red local, toca Permitir.",
+  "Guarda cosa ascolta il tuo hotspot. Tieni il telefono sulla stessa Wi-Fi dell'hotspot e tocca Trova il mio hotspot. Se l'iPhone chiede di trovare dispositivi sulla rete locale, tocca Consenti.",
+  "ホットスポットの受信を表示します。この電話をホットスポットと同じWi-Fiにつなぎ、ホットスポットを探すをタップします。ローカルネットワーク上のデバイスを探す許可を求められたら、許可をタップします。"
+ ],
+ "The easiest way to set this is Logbook, then My hotspot, then Find my hotspot. Your phone must be on the same Wi-Fi as the hotspot. Nothing changes on the hotspot.": [
+  "Ο ευκολότερος τρόπος είναι Ημερολόγιο, μετά Το hotspot μου, μετά Βρες το hotspot μου. Το τηλέφωνο πρέπει να είναι στο ίδιο Wi-Fi με το hotspot. Τίποτα δεν αλλάζει στο hotspot.",
+  "Lo más fácil es Libro de guardia, luego Mi hotspot, luego Buscar mi hotspot. El teléfono debe estar en la misma Wi-Fi que el hotspot. No cambia nada en el hotspot.",
+  "Il modo più semplice è Log, poi Il mio hotspot, poi Trova il mio hotspot. Il telefono deve essere sulla stessa Wi-Fi dell'hotspot. Sull'hotspot non cambia nulla.",
+  "いちばん簡単なのは、ログ、マイホットスポット、ホットスポットを探すの順に進む方法です。電話はホットスポットと同じWi-Fiにつないでください。ホットスポット側は何も変わりません。"
  ]
 }

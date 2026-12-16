@@ -28,6 +28,19 @@ struct SettingsView: View {
             SwiftUI.Section { Toggle("Courtesy tones", isOn: $settings.values.courtesyTones).tint(.midAegean).accessibilityIdentifier("tones-toggle") }
                 header: { Text("Sound") } footer: { Text("Short beeps when you can speak and when an over ends. They are never transmitted.") }
 
+
+            SwiftUI.Section {
+                host("Hotspot address", $settings.values.hotspot.host, prompt: "192.168.7.233").accessibilityIdentifier("hotspot-host")
+                Picker("Type", selection: Binding(get: { settings.values.hotspot.kind ?? .piStar }, set: { settings.values.hotspot.kind = $0 })) {
+                    ForEach(HotspotKind.allCases, id: \.self) { Text(verbatim: $0.name).tag($0) }
+                }
+                if settings.values.hotspot.kind == .openSpot { SecretField("openSPOT password", secret: .openSpotPassword) }
+                if let lesson = Lesson.all.first(where: { $0.id == "hotspot" }) {
+                    NavigationLink { LessonView(lesson: lesson) } label: { Text("How to connect your hotspot") }
+                }
+            } header: { Text("My hotspot (Pi-Star, WPSD)") } footer: {
+                Text("The easiest way to set this is Logbook, then My hotspot, then Find my hotspot. Your phone must be on the same Wi-Fi as the hotspot. Nothing changes on the hotspot.")
+            }
             SwiftUI.Section {
                 SecretField("API key", secret: .apiToken)
                 TextField("Hotspot suffix (2 digits)", text: digits($settings.values.hotspotSuffix, 2), prompt: Text(verbatim: "01")).keyboardType(.numberPad)
@@ -47,14 +60,13 @@ struct SettingsView: View {
                     Text("Current (MQTT)").tag(HotspotConfig.Interface.mqtt); Text("Older (UDP)").tag(HotspotConfig.Interface.udp)
                 }
                 .onChange(of: settings.values.hotspot.interface) { _, new in settings.values.hotspot.port = new == .mqtt ? 1883 : 7642 }
-                host("Hotspot address", $settings.values.hotspot.host).accessibilityIdentifier("hotspot-host")
                 port($settings.values.hotspot.port)
                 if settings.values.hotspot.interface == .mqtt {
                     LabeledContent("MQTT name") { TextField(text: $settings.values.hotspot.name) { Text(verbatim: "host") }.multilineTextAlignment(.trailing).textInputAutocapitalization(.never).autocorrectionDisabled() }
                     LabeledContent("User name") { TextField("Optional", text: $settings.values.hotspot.username).multilineTextAlignment(.trailing).textInputAutocapitalization(.never).autocorrectionDisabled() }
                     SecretField("Password", secret: .remotePassword)
                 }
-            } header: { Text("Hotspot remote (Pi-Star, WPSD)") } footer: { Text("Turn on Remote Control in the hotspot's MMDVM settings. Only use this on a network you trust.") }
+            } header: { Text("Mode switching (optional)") } footer: { Text("Only needed to switch your hotspot between modes from the app in YSF and NXDN. It uses the hotspot address above. Turn on Remote Control in the hotspot's MMDVM settings first, and only use this on a network you trust.") }
 
             SwiftUI.Section("M17 reflector") {
                 LabeledContent("Name") { TextField(text: $settings.values.customReflector.name) { Text(verbatim: "M17-XXX") }.multilineTextAlignment(.trailing).textInputAutocapitalization(.characters).autocorrectionDisabled() }
@@ -94,8 +106,8 @@ struct SettingsView: View {
     private func digits(_ text: Binding<String>, _ count: Int) -> Binding<String> {
         Binding(get: { text.wrappedValue }, set: { text.wrappedValue = String($0.filter { $0.isASCII && $0.isNumber }.prefix(count)) })
     }
-    private func host(_ title: LocalizedStringKey, _ text: Binding<String>) -> some View {
-        TextField(title, text: Binding(get: { text.wrappedValue }, set: { text.wrappedValue = $0.trimmingCharacters(in: .whitespacesAndNewlines) }), prompt: Text(verbatim: "host"))
+    private func host(_ title: LocalizedStringKey, _ text: Binding<String>, prompt: String = "host") -> some View {
+        TextField(title, text: Binding(get: { text.wrappedValue }, set: { text.wrappedValue = $0.trimmingCharacters(in: .whitespacesAndNewlines) }), prompt: Text(verbatim: prompt))
             .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
             .named(title)
     }

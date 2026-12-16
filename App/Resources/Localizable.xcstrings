@@ -1,6 +1,35 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%@ answered, but it isn't a hotspot the app can read. Check the address on the hotspot's screen, or tap Change to look for it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το %@ απάντησε, αλλά δεν είναι hotspot που μπορεί να διαβάσει η εφαρμογή. Ελέγξτε τη διεύθυνση στην οθόνη του hotspot ή πατήστε Αλλαγή για αναζήτηση."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ respondió, pero no es un hotspot que la app pueda leer. Revisa la dirección en la pantalla del hotspot o toca Cambiar para buscarlo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ha risposto, ma non è un hotspot che l'app sa leggere. Controlla l'indirizzo sullo schermo dell'hotspot o tocca Cambia per cercarlo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ は応答しましたが、アプリが読み取れるホットスポットではありません。ホットスポットの画面でアドレスを確認するか、変更をタップして探してください。"
+          }
+        }
+      }
+    },
     "%@ left": {
       "extractionState": "manual",
       "localizations": {
@@ -291,6 +320,35 @@
         }
       }
     },
+    "A Pi-Star, WPSD or openSPOT hotspot that already works with your radio, and this phone on the same Wi-Fi as the hotspot. Nothing changes on the hotspot.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ένα hotspot Pi-Star, WPSD ή openSPOT που ήδη λειτουργεί με τον ασύρματό σας, και αυτό το τηλέφωνο στο ίδιο Wi-Fi με το hotspot. Τίποτα δεν αλλάζει στο hotspot."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un hotspot Pi-Star, WPSD u openSPOT que ya funcione con tu radio, y este teléfono en la misma Wi-Fi que el hotspot. No cambia nada en el hotspot."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un hotspot Pi-Star, WPSD o openSPOT che funziona già con la tua radio, e questo telefono sulla stessa Wi-Fi dell'hotspot. Sull'hotspot non cambia nulla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お使いの無線機で動作しているPi-Star、WPSD、openSPOTのホットスポットと、同じWi-Fiにつないだこの電話。ホットスポット側は何も変わりません。"
+          }
+        }
+      }
+    },
     "A color code from 0 to 15 keeps nearby repeaters apart. Your radio must use the same one as the repeater or hotspot, or it stays silent.": {
       "extractionState": "manual",
       "localizations": {
@@ -316,6 +374,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "0から15のカラーコードで近くのレピーターを区別します。無線機はレピーターやホットスポットと同じ番号にします。違うと何も聞こえません。"
+          }
+        }
+      }
+    },
+    "A hotspot without a Pi-Star, WPSD or openSPOT web page can't be read yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ένα hotspot χωρίς σελίδα Pi-Star, WPSD ή openSPOT δεν μπορεί να διαβαστεί ακόμη."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un hotspot sin página de Pi-Star, WPSD u openSPOT aún no se puede leer."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un hotspot senza pagina Pi-Star, WPSD o openSPOT non si può ancora leggere."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pi-Star、WPSD、openSPOTのページがないホットスポットは、まだ読み取れません。"
           }
         }
       }
@@ -900,6 +987,35 @@
         }
       }
     },
+    "An openSPOT asks for a login. Type the password you use for its web page. It is kept in this phone's keychain.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το openSPOT ζητά σύνδεση. Πληκτρολογήστε τον κωδικό που χρησιμοποιείτε για τη σελίδα του. Φυλάσσεται στην κλειδοθήκη του τηλεφώνου."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un openSPOT pide iniciar sesión. Escribe la contraseña que usas en su página web. Se guarda en el llavero de este teléfono."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un openSPOT chiede l'accesso. Scrivi la password che usi per la sua pagina web. Resta nel portachiavi di questo telefono."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "openSPOTはログインが必要です。そのウェブページで使うパスワードを入力してください。この電話のキーチェーンに保存されます。"
+          }
+        }
+      }
+    },
     "Answer with a report": {
       "extractionState": "manual",
       "localizations": {
@@ -1422,6 +1538,35 @@
         }
       }
     },
+    "Can't reach %@. Check that this phone is on the same Wi-Fi as the hotspot, and that Local Network is on for Kymata Digital in the Settings app under Privacy & Security.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν υπάρχει σύνδεση με %@. Ελέγξτε ότι το τηλέφωνο είναι στο ίδιο Wi-Fi με το hotspot, και ότι το Τοπικό δίκτυο είναι ενεργό για το Kymata Digital στις Ρυθμίσεις, στο Απόρρητο και ασφάλεια."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede llegar a %@. Comprueba que el teléfono está en la misma Wi-Fi que el hotspot y que Red local está activada para Kymata Digital en Ajustes, en Privacidad y seguridad."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile raggiungere %@. Controlla che il telefono sia sulla stessa Wi-Fi dell'hotspot e che Rete locale sia attiva per Kymata Digital in Impostazioni, sotto Privacy e sicurezza."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ に接続できません。電話がホットスポットと同じWi-Fiにあるか、設定アプリの「プライバシーとセキュリティ」→「ローカルネットワーク」でKymata Digitalがオンかを確認してください。"
+          }
+        }
+      }
+    },
     "Cancel": {
       "extractionState": "manual",
       "localizations": {
@@ -1476,6 +1621,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "送信が終わりました。1秒待って..."
+          }
+        }
+      }
+    },
+    "Change": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αλλαγή"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambia"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変更"
           }
         }
       }
@@ -1538,6 +1712,35 @@
         }
       }
     },
+    "Check the phone is on the hotspot's Wi-Fi and not on mobile data, and that the address opens in Safari. If Safari works but the app doesn't, open the Settings app, then Privacy & Security, then Local Network, and turn on Kymata Digital.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ελέγξτε ότι το τηλέφωνο είναι στο Wi-Fi του hotspot και όχι σε δεδομένα κινητής, και ότι η διεύθυνση ανοίγει στο Safari. Αν το Safari λειτουργεί αλλά η εφαρμογή όχι, ανοίξτε τις Ρυθμίσεις, μετά Απόρρητο και ασφάλεια, μετά Τοπικό δίκτυο, και ενεργοποιήστε το Kymata Digital."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprueba que el teléfono está en la Wi-Fi del hotspot y no en datos móviles, y que la dirección abre en Safari. Si Safari funciona pero la app no, abre Ajustes, luego Privacidad y seguridad, luego Red local, y activa Kymata Digital."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controlla che il telefono sia sulla Wi-Fi dell'hotspot e non sui dati cellulari, e che l'indirizzo si apra in Safari. Se Safari funziona ma l'app no, apri Impostazioni, poi Privacy e sicurezza, poi Rete locale, e attiva Kymata Digital."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "電話がモバイルデータではなくホットスポットのWi-Fiにつながっているか、Safariでアドレスが開くかを確認してください。Safariでは開くのにアプリで開かない場合は、設定アプリの「プライバシーとセキュリティ」→「ローカルネットワーク」でKymata Digitalをオンにします。"
+          }
+        }
+      }
+    },
     "Choose TG 235": {
       "extractionState": "manual",
       "localizations": {
@@ -1563,6 +1766,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "TG 235を選ぶ"
+          }
+        }
+      }
+    },
+    "Color code %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρωματικός κωδικός %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código de color %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codice colore %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カラーコード %@"
           }
         }
       }
@@ -1679,6 +1911,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "先に接続してから、長押しして話してください。"
+          }
+        }
+      }
+    },
+    "Connect your hotspot": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνδέστε το hotspot σας"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta tu hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collega il tuo hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットを接続"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνδέθηκε"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connesso"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続済み"
           }
         }
       }
@@ -2201,6 +2491,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "DMRは12.5 kHzのチャンネルをTS1とTS2の2つのタイムスロットに分け、30ミリ秒ごとに交互に使います。1台のレピーターで2組が同時に交信できます。簡易なホットスポットは1スロットだけ使います。"
+          }
+        }
+      }
+    },
+    "Data": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεδομένα"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dati"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データ"
           }
         }
       }
@@ -2814,6 +3133,64 @@
         }
       }
     },
+    "Find it": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βρείτε το"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encuéntralo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trovalo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "見つける"
+          }
+        }
+      }
+    },
+    "Find my hotspot": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βρες το hotspot μου"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar mi hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trova il mio hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットを探す"
+          }
+        }
+      }
+    },
     "Finish": {
       "extractionState": "manual",
       "localizations": {
@@ -2897,6 +3274,93 @@
           "stringUnit": {
             "state": "translated",
             "value": "4つの項目"
+          }
+        }
+      }
+    },
+    "Frequency %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συχνότητα %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frecuencia %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequenza %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "周波数 %@"
+          }
+        }
+      }
+    },
+    "From the network": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Από το δίκτυο"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde la red"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dalla rete"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネットワークから"
+          }
+        }
+      }
+    },
+    "From your radio": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Από τον ασύρματό σας"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde tu radio"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dalla tua radio"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あなたの無線機から"
           }
         }
       }
@@ -3013,6 +3477,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "自分の声を聞き返せます。このデバイスの外には何も送信しないので、免許は不要です。"
+          }
+        }
+      }
+    },
+    "Heard by my hotspot": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ακούστηκαν στο hotspot μου"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oído por mi hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascoltati dal mio hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットの受信"
           }
         }
       }
@@ -3191,35 +3684,6 @@
         }
       }
     },
-    "Hotspot remote (Pi-Star, WPSD)": {
-      "extractionState": "manual",
-      "localizations": {
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Τηλεχειρισμός hotspot (Pi-Star, WPSD)"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Control del hotspot (Pi-Star, WPSD)"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Controllo hotspot (Pi-Star, WPSD)"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ホットスポットの遠隔操作（Pi-Star、WPSD）"
-          }
-        }
-      }
-    },
     "Hotspot suffix (2 digits)": {
       "extractionState": "manual",
       "localizations": {
@@ -3245,6 +3709,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "ホットスポットの接尾番号（2桁）"
+          }
+        }
+      }
+    },
+    "How it works": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πώς λειτουργεί"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo funciona"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come funziona"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使いかた"
+          }
+        }
+      }
+    },
+    "How to connect your hotspot": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πώς να συνδέσετε το hotspot σας"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo conectar tu hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come collegare il tuo hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットの接続方法"
           }
         }
       }
@@ -3278,6 +3800,35 @@
         }
       }
     },
+    "ID %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID %@"
+          }
+        }
+      }
+    },
     "Icom and Kenwood created NXDN. It fits a voice channel into 6.25 kHz, half the width of a DMR channel, with one conversation per channel.": {
       "extractionState": "manual",
       "localizations": {
@@ -3303,6 +3854,93 @@
           "stringUnit": {
             "state": "translated",
             "value": "NXDNはアイコムとケンウッドが開発しました。音声チャンネルをDMRの半分の6.25 kHzに収め、1チャンネルで1つの交信を行います。"
+          }
+        }
+      }
+    },
+    "If it isn't found, tap Type the address instead. Most hotspots show their address on their own screen, such as 192.168.7.233. To check it, type it into Safari on this phone: the hotspot's page should open.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αν δεν βρεθεί, πατήστε Πληκτρολόγηση διεύθυνσης. Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους, π.χ. 192.168.7.233. Για έλεγχο, πληκτρολογήστε τη στο Safari σε αυτό το τηλέφωνο: πρέπει να ανοίξει η σελίδα του hotspot."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si no aparece, toca Escribir la dirección. La mayoría de los hotspots muestran su dirección en su pantalla, por ejemplo 192.168.7.233. Para comprobarla, escríbela en Safari en este teléfono: debe abrirse la página del hotspot."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se non viene trovato, tocca Scrivi l'indirizzo. La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo, ad esempio 192.168.7.233. Per verificarlo, scrivilo in Safari su questo telefono: deve aprirsi la pagina dell'hotspot."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "見つからないときは「アドレスを入力」をタップします。多くのホットスポットは画面にアドレスを表示します（例：192.168.7.233）。確かめるには、この電話のSafariに入力してください。ホットスポットのページが開けば正解です。"
+          }
+        }
+      }
+    },
+    "If it won't connect": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αν δεν συνδέεται"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si no se conecta"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se non si collega"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "つながらないとき"
+          }
+        }
+      }
+    },
+    "In every case the app only reads. It never changes your hotspot, and sound stays on your radio.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σε κάθε περίπτωση η εφαρμογή μόνο διαβάζει. Δεν αλλάζει ποτέ το hotspot σας, και ο ήχος μένει στον ασύρματό σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En todos los casos la app solo lee. Nunca cambia tu hotspot y el sonido se queda en tu radio."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In ogni caso l'app legge soltanto. Non cambia mai il tuo hotspot e l'audio resta sulla tua radio."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どの場合もアプリは読み取るだけです。ホットスポットを変更することはなく、音声は無線機で聞きます。"
           }
         }
       }
@@ -4119,6 +4757,35 @@
         }
       }
     },
+    "Looking...": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναζήτηση..."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando..."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ricerca..."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索中..."
+          }
+        }
+      }
+    },
     "M17 and Codec2": {
       "extractionState": "manual",
       "localizations": {
@@ -4351,6 +5018,35 @@
         }
       }
     },
+    "Mode switching (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αλλαγή τρόπου (προαιρετικό)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambio de modo (opcional)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambio di modo (facoltativo)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モード切り替え（任意）"
+          }
+        }
+      }
+    },
     "Module": {
       "extractionState": "manual",
       "localizations": {
@@ -4376,6 +5072,93 @@
           "stringUnit": {
             "state": "translated",
             "value": "モジュール"
+          }
+        }
+      }
+    },
+    "Most hotspots show their address on their own screen. Your router's list of devices shows it too.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους. Τη δείχνει και η λίστα συσκευών του router σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mayoría de los hotspots muestran su dirección en su pantalla. También aparece en la lista de dispositivos de tu router."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo. Lo trovi anche nell'elenco dei dispositivi del router."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多くのホットスポットは画面にアドレスを表示します。ルーターの機器一覧にも出ます。"
+          }
+        }
+      }
+    },
+    "My hotspot": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το hotspot μου"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il mio hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイホットスポット"
+          }
+        }
+      }
+    },
+    "My hotspot (Pi-Star, WPSD)": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το hotspot μου (Pi-Star, WPSD)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi hotspot (Pi-Star, WPSD)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il mio hotspot (Pi-Star, WPSD)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイホットスポット（Pi-Star、WPSD）"
           }
         }
       }
@@ -4670,6 +5453,35 @@
         }
       }
     },
+    "No hotspot answered. Check the phone is on the hotspot's Wi-Fi, not mobile data, or type its address below.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κανένα hotspot δεν απάντησε. Ελέγξτε ότι το τηλέφωνο είναι στο Wi-Fi του hotspot και όχι σε δεδομένα κινητής, ή πληκτρολογήστε τη διεύθυνσή του παρακάτω."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún hotspot respondió. Comprueba que el teléfono está en la Wi-Fi del hotspot y no en datos móviles, o escribe su dirección abajo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun hotspot ha risposto. Controlla che il telefono sia sulla Wi-Fi dell'hotspot e non sui dati cellulari, oppure scrivi l'indirizzo qui sotto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "応答したホットスポットはありません。電話がモバイルデータではなくホットスポットのWi-Fiにあるか確認するか、下にアドレスを入力してください。"
+          }
+        }
+      }
+    },
     "None": {
       "extractionState": "manual",
       "localizations": {
@@ -4786,6 +5598,35 @@
         }
       }
     },
+    "Not supported": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν υποστηρίζονται"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No compatibles"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non supportati"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非対応"
+          }
+        }
+      }
+    },
     "Notes": {
       "extractionState": "manual",
       "localizations": {
@@ -4869,6 +5710,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "旧方式（UDP）"
+          }
+        }
+      }
+    },
+    "Only needed to switch your hotspot between modes from the app in YSF and NXDN. It uses the hotspot address above. Turn on Remote Control in the hotspot's MMDVM settings first, and only use this on a network you trust.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρειάζεται μόνο για να αλλάζετε τον τρόπο του hotspot από την εφαρμογή σε YSF και NXDN. Χρησιμοποιεί την παραπάνω διεύθυνση. Ενεργοποιήστε πρώτα το Remote Control στις ρυθμίσεις MMDVM του hotspot, και χρησιμοποιήστε το μόνο σε δίκτυο που εμπιστεύεστε."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo hace falta para cambiar el modo del hotspot desde la app en YSF y NXDN. Usa la dirección de arriba. Activa antes Remote Control en los ajustes MMDVM del hotspot, y úsalo solo en una red de confianza."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serve solo per cambiare modo all'hotspot dall'app in YSF e NXDN. Usa l'indirizzo qui sopra. Attiva prima Remote Control nelle impostazioni MMDVM dell'hotspot, e usalo solo su una rete di cui ti fidi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YSFとNXDNでアプリからホットスポットのモードを切り替える場合だけ必要です。上のアドレスを使います。先にホットスポットのMMDVM設定でRemote Controlをオンにし、信頼できるネットワークでのみ使ってください。"
+          }
+        }
+      }
+    },
+    "Open Logbook and tap My hotspot, then Find my hotspot. If iPhone asks to find devices on your local network, tap Allow. Your hotspot appears in a few seconds: tap Connect next to it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίξτε το Ημερολόγιο, πατήστε Το hotspot μου και μετά Βρες το hotspot μου. Αν το iPhone ζητήσει να βρει συσκευές στο τοπικό δίκτυο, επιτρέψτε το. Το hotspot σας εμφανίζεται σε λίγα δευτερόλεπτα: πατήστε Σύνδεση δίπλα του."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre Libro de guardia, toca Mi hotspot y luego Buscar mi hotspot. Si el iPhone pide buscar dispositivos en tu red local, toca Permitir. Tu hotspot aparece en unos segundos: toca Conectar junto a él."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Log, tocca Il mio hotspot e poi Trova il mio hotspot. Se l'iPhone chiede di trovare dispositivi sulla rete locale, tocca Consenti. Il tuo hotspot compare in pochi secondi: tocca Connetti accanto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログを開き、マイホットスポット、ホットスポットを探すの順にタップします。ローカルネットワーク上のデバイスを探す許可を求められたら、許可をタップします。数秒でホットスポットが表示されたら、横の接続をタップします。"
           }
         }
       }
@@ -5014,6 +5913,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "任意"
+          }
+        }
+      }
+    },
+    "Or type its address": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ή πληκτρολογήστε τη διεύθυνση"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O escribe su dirección"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppure scrivi l'indirizzo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "またはアドレスを入力"
           }
         }
       }
@@ -5308,6 +6236,35 @@
         }
       }
     },
+    "Programs on a computer or phone. Use their own screen.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προγράμματα σε υπολογιστή ή τηλέφωνο. Χρησιμοποιήστε τη δική τους οθόνη."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Programas en un ordenador o teléfono. Usa su propia pantalla."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Programmi su computer o telefono. Usa la loro schermata."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パソコンや電話のプログラムです。そのプログラムの画面をお使いください。"
+          }
+        }
+      }
+    },
     "Quiet for now": {
       "extractionState": "manual",
       "localizations": {
@@ -5391,6 +6348,93 @@
           "stringUnit": {
             "state": "translated",
             "value": "M17はアマチュア無線家がオープン規格として設計しました。音声コーデックのCodec2もオープンなので、このアプリだけでM17の交信ができます。"
+          }
+        }
+      }
+    },
+    "Read from its dashboard. Nothing to turn on.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαβάζεται από τον πίνακά του. Δεν χρειάζεται να ενεργοποιήσετε τίποτα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se lee desde su panel. No hay que activar nada."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letto dalla sua dashboard. Non serve attivare nulla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダッシュボードから読み取ります。設定の変更は不要です。"
+          }
+        }
+      }
+    },
+    "Read the panel": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαβάστε τον πίνακα"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee el panel"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi il pannello"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パネルの見かた"
+          }
+        }
+      }
+    },
+    "Read through SharkRF's published interface. Needs the password you use for its web page.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαβάζεται μέσω της δημοσιευμένης διεπαφής της SharkRF. Χρειάζεται τον κωδικό της σελίδας του."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se lee mediante la interfaz publicada por SharkRF. Necesita la contraseña de su página web."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letto tramite l'interfaccia pubblicata da SharkRF. Serve la password della sua pagina web."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SharkRFが公開しているインターフェースで読み取ります。ウェブページのパスワードが必要です。"
           }
         }
       }
@@ -5627,6 +6671,35 @@
         }
       }
     },
+    "Run from a program on a computer. There is nothing on the network to read.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λειτουργεί από πρόγραμμα σε υπολογιστή. Δεν υπάρχει τίποτα στο δίκτυο για ανάγνωση."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se maneja con un programa en un ordenador. No hay nada en la red que leer."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si usa con un programma sul computer. Sulla rete non c'è nulla da leggere."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パソコンのプログラムで動かします。ネットワーク上に読み取れるものがありません。"
+          }
+        }
+      }
+    },
     "Save": {
       "extractionState": "manual",
       "localizations": {
@@ -5768,6 +6841,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "検索"
+          }
+        }
+      }
+    },
+    "See what your hotspot hears": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δείτε τι ακούει το hotspot σας"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira lo que oye tu hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guarda cosa ascolta il tuo hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットの受信を見る"
+          }
+        }
+      }
+    },
+    "See what your hotspot is hearing. Keep this phone on the same Wi-Fi as the hotspot, then tap Find my hotspot. If iPhone asks to find devices on your local network, tap Allow.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δείτε τι ακούει το hotspot σας. Κρατήστε το τηλέφωνο στο ίδιο Wi-Fi με το hotspot και πατήστε Βρες το hotspot μου. Αν το iPhone ζητήσει να βρει συσκευές στο τοπικό δίκτυο, επιτρέψτε το."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira lo que oye tu hotspot. Deja este teléfono en la misma Wi-Fi que el hotspot y toca Buscar mi hotspot. Si el iPhone pide buscar dispositivos en tu red local, toca Permitir."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guarda cosa ascolta il tuo hotspot. Tieni il telefono sulla stessa Wi-Fi dell'hotspot e tocca Trova il mio hotspot. Se l'iPhone chiede di trovare dispositivi sulla rete locale, tocca Consenti."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットの受信を表示します。この電話をホットスポットと同じWi-Fiにつなぎ、ホットスポットを探すをタップします。ローカルネットワーク上のデバイスを探す許可を求められたら、許可をタップします。"
           }
         }
       }
@@ -6203,6 +7334,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "サウンド"
+          }
+        }
+      }
+    },
+    "Sound stays on your radio": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο ήχος μένει στον ασύρματό σας"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El sonido se queda en tu radio"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'audio resta sulla tua radio"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声は無線機で"
           }
         }
       }
@@ -6990,6 +8150,35 @@
         }
       }
     },
+    "The app shows the activity but does not play it. Listen and talk on your radio. To change talkgroup, select it on your radio and key up once.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή δείχνει τη δραστηριότητα αλλά δεν την αναπαράγει. Ακούτε και μιλάτε από τον ασύρματό σας. Για άλλο talkgroup, επιλέξτε το στον ασύρματο και πατήστε μία φορά PTT."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app muestra la actividad pero no la reproduce. Escucha y habla con tu radio. Para cambiar de talkgroup, elígelo en tu radio y pulsa PTT una vez."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app mostra l'attività ma non la riproduce. Ascolta e parla con la tua radio. Per cambiare talkgroup, sceglilo sulla radio e premi il PTT una volta."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリは受信状況を表示しますが、音声は再生しません。聞くのも話すのも無線機で行います。トークグループを変えるには、無線機で選んで一度PTTを押します。"
+          }
+        }
+      }
+    },
     "The app stops transmitting after 180 seconds. Aim for under a minute, so others get their turn.": {
       "extractionState": "manual",
       "localizations": {
@@ -7019,6 +8208,35 @@
         }
       }
     },
+    "The easiest way to set this is Logbook, then My hotspot, then Find my hotspot. Your phone must be on the same Wi-Fi as the hotspot. Nothing changes on the hotspot.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο ευκολότερος τρόπος είναι Ημερολόγιο, μετά Το hotspot μου, μετά Βρες το hotspot μου. Το τηλέφωνο πρέπει να είναι στο ίδιο Wi-Fi με το hotspot. Τίποτα δεν αλλάζει στο hotspot."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo más fácil es Libro de guardia, luego Mi hotspot, luego Buscar mi hotspot. El teléfono debe estar en la misma Wi-Fi que el hotspot. No cambia nada en el hotspot."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il modo più semplice è Log, poi Il mio hotspot, poi Trova il mio hotspot. Il telefono deve essere sulla stessa Wi-Fi dell'hotspot. Sull'hotspot non cambia nulla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いちばん簡単なのは、ログ、マイホットスポット、ホットスポットを探すの順に進む方法です。電話はホットスポットと同じWi-Fiにつないでください。ホットスポット側は何も変わりません。"
+          }
+        }
+      }
+    },
     "The hotspot accepted the change.": {
       "extractionState": "manual",
       "localizations": {
@@ -7044,6 +8262,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "ホットスポットが変更を受け付けました。"
+          }
+        }
+      }
+    },
+    "The hotspot has Remote Control turned on": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το hotspot έχει ενεργό το Remote Control"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El hotspot tiene activado Remote Control"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'hotspot ha Remote Control attivo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットのRemote Controlがオン"
           }
         }
       }
@@ -7193,6 +8440,35 @@
         }
       }
     },
+    "The openSPOT didn't accept that password. Type it again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το openSPOT δεν δέχτηκε τον κωδικό. Πληκτρολογήστε τον ξανά."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El openSPOT no aceptó esa contraseña. Escríbela de nuevo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'openSPOT non ha accettato la password. Scrivila di nuovo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "openSPOTがパスワードを受け付けませんでした。もう一度入力してください。"
+          }
+        }
+      }
+    },
     "The other end closed the connection.": {
       "extractionState": "manual",
       "localizations": {
@@ -7280,6 +8556,64 @@
         }
       }
     },
+    "The phone is on the same Wi-Fi as the hotspot": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το τηλέφωνο είναι στο ίδιο Wi-Fi με το hotspot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El teléfono está en la misma Wi-Fi que el hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il telefono è sulla stessa Wi-Fi dell'hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "電話がホットスポットと同じWi-Fiにある"
+          }
+        }
+      }
+    },
+    "The radio is switched off": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο ασύρματος είναι κλειστός"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La radio está apagada"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La radio è spenta"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無線機の電源が切れている"
+          }
+        }
+      }
+    },
     "This app is independent. DMR, D-STAR, YSF, NXDN, AMBE, BrandMeister, MMDVM, Pi-Star, ThumbDV and DVMEGA are names or trademarks of their owners, used only to say what the app works with.": {
       "extractionState": "manual",
       "localizations": {
@@ -7334,6 +8668,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "この操作は取り消せません。ログを残したい場合は先に書き出してください。"
+          }
+        }
+      }
+    },
+    "This includes any hotspot board running Pi-Star or WPSD, such as %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Περιλαμβάνεται κάθε πλακέτα hotspot με Pi-Star ή WPSD, όπως %@."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluye cualquier placa de hotspot con Pi-Star o WPSD, como %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprende ogni scheda hotspot con Pi-Star o WPSD, come %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pi-StarやWPSDで動く %@ などのホットスポットも含みます。"
           }
         }
       }
@@ -7744,35 +9107,6 @@
         }
       }
     },
-    "Turn on Remote Control in the hotspot's MMDVM settings. Only use this on a network you trust.": {
-      "extractionState": "manual",
-      "localizations": {
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ενεργοποιήστε το Remote Control στις ρυθμίσεις MMDVM του hotspot. Χρησιμοποιήστε το μόνο σε δίκτυο που εμπιστεύεστε."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Activa Remote Control en la configuración MMDVM del hotspot. Úsalo solo en una red de confianza."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Attiva Remote Control nelle impostazioni MMDVM dell'hotspot. Usalo solo su una rete fidata."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ホットスポットのMMDVM設定でRemote Controlを有効にしてください。信頼できるネットワークでのみ使用してください。"
-          }
-        }
-      }
-    },
     "Two stations are finishing. Wait for the carrier to drop, leave a second, then hold the key and read: %@": {
       "extractionState": "manual",
       "localizations": {
@@ -7831,6 +9165,35 @@
         }
       }
     },
+    "Type": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τύπος"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "種類"
+          }
+        }
+      }
+    },
     "Type a callsign or word": {
       "extractionState": "manual",
       "localizations": {
@@ -7856,6 +9219,93 @@
           "stringUnit": {
             "state": "translated",
             "value": "コールサインや単語を入力"
+          }
+        }
+      }
+    },
+    "Type only the address, such as 192.168.7.233 or pi-star.local.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληκτρολογήστε μόνο τη διεύθυνση, π.χ. 192.168.7.233 ή pi-star.local."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe solo la dirección, por ejemplo 192.168.7.233 o pi-star.local."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi solo l'indirizzo, ad esempio 192.168.7.233 o pi-star.local."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アドレスだけを入力してください（例：192.168.7.233、pi-star.local）。"
+          }
+        }
+      }
+    },
+    "Type the address instead": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληκτρολόγηση διεύθυνσης"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir la dirección"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi l'indirizzo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アドレスを入力"
+          }
+        }
+      }
+    },
+    "Type the password you use for this openSPOT's web page.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληκτρολογήστε τον κωδικό της σελίδας αυτού του openSPOT."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe la contraseña de la página web de este openSPOT."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi la password della pagina web di questo openSPOT."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このopenSPOTのウェブページのパスワードを入力してください。"
           }
         }
       }
@@ -8266,6 +9716,64 @@
         }
       }
     },
+    "What must be true for the app to see your hotspot?": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τι πρέπει να ισχύει για να βλέπει η εφαρμογή το hotspot σας;"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Qué hace falta para que la app vea tu hotspot?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cosa serve perché l'app veda il tuo hotspot?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリがホットスポットを見るには何が必要ですか？"
+          }
+        }
+      }
+    },
+    "What you need": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τι χρειάζεστε"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo que necesitas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cosa ti serve"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "必要なもの"
+          }
+        }
+      }
+    },
     "When someone answers, say their callsign then yours. On digital voice a clear signal is simply \"five and nine\". Add your name and town, then hand back.": {
       "extractionState": "manual",
       "localizations": {
@@ -8382,6 +9890,35 @@
         }
       }
     },
+    "Which hotspots work": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ποια hotspot λειτουργούν"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué hotspots funcionan"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quali hotspot funzionano"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対応ホットスポット"
+          }
+        }
+      }
+    },
     "Which talkgroup disconnects your hotspot?": {
       "extractionState": "manual",
       "localizations": {
@@ -8494,6 +10031,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "このアプリでは"
+          }
+        }
+      }
+    },
+    "Works": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λειτουργούν"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funcionan"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funzionano"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対応"
           }
         }
       }
@@ -8639,6 +10205,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "よく聞き、間を空け、レポートを送り、73で締め、トークグループを閉じました。免許があれば、もう実際の交信ができます。"
+          }
+        }
+      }
+    },
+    "You see what the hotspot is doing, such as Listening DMR, its frequency and color code, and each call it passes on, with the talkgroup. Talking marks a call still on air. Each call says whether it came from your radio or from the network.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βλέπετε τι κάνει το hotspot, π.χ. Listening DMR, τη συχνότητα και τον χρωματικό κωδικό του, και κάθε κλήση που μεταφέρει, με το talkgroup. Το Μιλάει σημαίνει ότι η κλήση είναι ακόμη στον αέρα. Κάθε κλήση δείχνει αν ήρθε από τον ασύρματό σας ή από το δίκτυο."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ves lo que hace el hotspot, por ejemplo Listening DMR, su frecuencia y código de color, y cada llamada que pasa, con el talkgroup. Hablando marca una llamada aún en el aire. Cada llamada indica si vino de tu radio o de la red."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi cosa fa l'hotspot, ad esempio Listening DMR, la sua frequenza e il codice colore, e ogni chiamata che passa, con il talkgroup. Sta parlando indica una chiamata ancora in onda. Ogni chiamata indica se arriva dalla tua radio o dalla rete."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットの状態（例：Listening DMR）、周波数、カラーコード、中継した各通話とトークグループが表示されます。送信中は通話がまだ続いていることを示します。各通話には無線機からかネットワークからかが表示されます。"
           }
         }
       }
@@ -8900,6 +10495,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "データ収集ゼロのプライバシー宣言"
+          }
+        }
+      }
+    },
+    "openSPOT password": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κωδικός openSPOT"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contraseña del openSPOT"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password openSPOT"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "openSPOTのパスワード"
           }
         }
       }
