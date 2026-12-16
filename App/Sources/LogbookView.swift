@@ -4,7 +4,7 @@ import SwiftData
 import SwiftUI
 
 struct LogbookView: View {
-    enum Page: Hashable { case log, heard }
+    enum Page: Hashable { case log, heard, hotspot }
     @Environment(OperatorSettings.self) private var settings
     @Query(sort: \QSO.start, order: .reverse) private var contacts: [QSO]
     @Environment(\.modelContext) private var context
@@ -17,15 +17,25 @@ struct LogbookView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Picker("View", selection: $page) { Text("Logbook").tag(Page.log); Text("Last heard").tag(Page.heard) }
+            Picker("View", selection: $page) { Text("Logbook").tag(Page.log); Text("Last heard").tag(Page.heard); Text("My hotspot").tag(Page.hotspot) }
                 .pickerStyle(.segmented).padding(.horizontal, 20).padding(.vertical, 8).frame(maxWidth: 520)
                 .accessibilityIdentifier("log-page")
-            if page == .log { log } else { HeardList() }
+            switch page {
+            case .log: log
+            case .heard: HeardList()
+            case .hotspot:
+                ScrollView { HotspotDashboard(limit: 20).padding(20).frame(maxWidth: 720).frame(maxWidth: .infinity) }
+                    .scrollDismissesKeyboard(.interactively)
+            }
         }
         .screen()
-        .navigationTitle(page == .log ? "Logbook" : "Last heard")
+        .navigationTitle(title)
         .navigationBarTitleDisplayMode(.inline)
         .sheet(item: $editing) { ContactEditor(qso: $0) }
+    }
+
+    private var title: LocalizedStringKey {
+        switch page { case .log: "Logbook"; case .heard: "Last heard"; case .hotspot: "My hotspot" }
     }
 
     private var log: some View {
