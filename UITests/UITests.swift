@@ -166,6 +166,21 @@ final class UITests: XCTestCase {
         shot("dmr-hotspot")
     }
 
+    func testListenAndAMBESetup() {
+        launch("-licensed")
+        chip("mode-dmr").tap()
+        scroll(to: element("listen-hoseline"))
+        XCTAssert(element("listen-hoseline").exists && containing("Listen to TG 91").exists)
+        element("ambe-setup").tap()
+        XCTAssert(element("ambe-find").waitForExistence(timeout: 5))
+        element("ambe-find").tap()
+        XCTAssert(element("ambe-use-192.168.7.40").waitForExistence(timeout: 5)); element("ambe-use-192.168.7.40").tap()
+        XCTAssert(element("ambe-current").waitForExistence(timeout: 3))
+        element("master-auto").tap()
+        XCTAssert(element("master-current").waitForExistence(timeout: 5))
+        shot("ambe-setup")
+    }
+
     func testTypedHotspotAndSupportedList() {
         launch()
         open("log", "Logbook")

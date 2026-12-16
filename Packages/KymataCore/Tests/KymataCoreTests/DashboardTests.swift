@@ -230,3 +230,26 @@ enum RealPiStar {
         #expect(PiStarDashboard.parseLastHeard(RealPiStar.lastHeard.split(separator: "\n").filter { !$0.contains("G4ABC") }.joined(separator: "\n")).isEmpty)
     }
 }
+
+@Suite struct AMBESetupTests {
+    @Test func asksTheChipItsName() {
+        #expect(AMBEPacket.productID == [0x61, 0x00, 0x01, 0x00, 0x30])
+        let reply: [UInt8] = [0x61, 0x00, 0x0B, 0x00, 0x30] + Array("AMBE3000R".utf8) + [0]
+        #expect(AMBEPacket.productName(reply) == "AMBE3000R")
+        #expect(AMBEPacket.productName([0x61, 0x00, 0x01, 0x00, 0x39]) == nil)
+    }
+    @Test func picksTheHotspotsOwnMasterFirst() throws {
+        let list = try JSONDecoder().decode([BrandMeisterMaster].self, from: Data("""
+        [{"id":2022,"country":"GR","address":"185.4.134.95"},{"id":2341,"country":"GB","address":"81.150.10.62"},{"id":2342,"country":"GB","address":"10.0.0.2"}]
+        """.utf8))
+        #expect(BrandMeisterMaster.pick(from: list, hotspotMaster: "BM 2341 United Ki..", region: "GR")?.id == 2341)
+        #expect(BrandMeisterMaster.pick(from: list, hotspotMaster: nil, region: "gb")?.id == 2341)
+        #expect(BrandMeisterMaster.pick(from: list, hotspotMaster: nil, region: "JP") == nil)
+    }
+    /// Run by hand against AMBEserver or a stand-in: KYMATA_AMBE_HOST=127.0.0.1 swift test --filter AMBESetupTests
+    @Test(.enabled(if: ProcessInfo.processInfo.environment["KYMATA_AMBE_HOST"] != nil))
+    func findsAChip() async {
+        let r = await AMBEFinder.probe(ProcessInfo.processInfo.environment["KYMATA_AMBE_HOST"]!)
+        #expect(r?.product.hasPrefix("AMBE") == true)
+    }
+}

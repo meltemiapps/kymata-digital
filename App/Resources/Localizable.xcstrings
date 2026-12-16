@@ -117,6 +117,35 @@
         }
       }
     },
+    "1. AMBE device": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Συσκευή AMBE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Dispositivo AMBE"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Dispositivo AMBE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. AMBEデバイス"
+          }
+        }
+      }
+    },
     "1. Call": {
       "extractionState": "manual",
       "localizations": {
@@ -175,6 +204,64 @@
         }
       }
     },
+    "2. BrandMeister server": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Διακομιστής BrandMeister"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Servidor de BrandMeister"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Server BrandMeister"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. BrandMeisterサーバー"
+          }
+        }
+      }
+    },
+    "3. Hotspot ID": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. ID hotspot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. ID del hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. ID dell'hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. ホットスポットID"
+          }
+        }
+      }
+    },
     "3. Sign off": {
       "extractionState": "manual",
       "localizations": {
@@ -200,6 +287,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "3. 終了"
+          }
+        }
+      }
+    },
+    "4. Hotspot password": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4. Κωδικός hotspot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4. Contraseña del hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4. Password dell'hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4. ホットスポットのパスワード"
           }
         }
       }
@@ -349,6 +465,64 @@
         }
       }
     },
+    "A ThumbDV, DVstick 30 or DV3000 plugged into a computer on your Wi-Fi that runs AMBEserver, usually on port 2460.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ένα ThumbDV, DVstick 30 ή DV3000 συνδεδεμένο σε υπολογιστή στο Wi-Fi σας που τρέχει AMBEserver, συνήθως στη θύρα 2460."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un ThumbDV, DVstick 30 o DV3000 conectado a un ordenador de tu Wi-Fi que ejecute AMBEserver, normalmente en el puerto 2460."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un ThumbDV, DVstick 30 o DV3000 collegato a un computer sulla tua Wi-Fi che esegue AMBEserver, di solito sulla porta 2460."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi上のパソコンに挿したThumbDV、DVstick 30、DV3000。そのパソコンでAMBEserverを動かします（通常はポート2460）。"
+          }
+        }
+      }
+    },
+    "A ThumbDV, DVstick 30 or DV3000, plugged into a computer on your Wi-Fi, such as a Raspberry Pi. That computer runs AMBEserver, usually on UDP port 2460. A hotspot board such as a DV-Mega has no AMBE chip.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ένα ThumbDV, DVstick 30 ή DV3000, συνδεδεμένο σε υπολογιστή στο Wi-Fi σας, όπως ένα Raspberry Pi. Ο υπολογιστής τρέχει AMBEserver, συνήθως στη θύρα UDP 2460. Μια πλακέτα hotspot όπως το DV-Mega δεν έχει τσιπ AMBE."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un ThumbDV, DVstick 30 o DV3000 conectado a un ordenador de tu Wi-Fi, como una Raspberry Pi. Ese ordenador ejecuta AMBEserver, normalmente en el puerto UDP 2460. Una placa de hotspot como DV-Mega no tiene chip AMBE."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un ThumbDV, DVstick 30 o DV3000 collegato a un computer sulla tua Wi-Fi, come un Raspberry Pi. Quel computer esegue AMBEserver, di solito sulla porta UDP 2460. Una scheda hotspot come il DV-Mega non ha un chip AMBE."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi上のパソコン（Raspberry Piなど）に挿したThumbDV、DVstick 30、DV3000。そのパソコンでAMBEserverを動かします（通常はUDPポート2460）。DV-Megaのようなホットスポット基板にはAMBEチップがありません。"
+          }
+        }
+      }
+    },
     "A color code from 0 to 15 keeps nearby repeaters apart. Your radio must use the same one as the repeater or hotspot, or it stays silent.": {
       "extractionState": "manual",
       "localizations": {
@@ -436,6 +610,35 @@
         }
       }
     },
+    "A second phone": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ένα δεύτερο τηλέφωνο"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un segundo teléfono"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un secondo telefono"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう1台の電話"
+          }
+        }
+      }
+    },
     "A talkgroup is a numbered room. TG 91 is worldwide, TG 235 is the UK and TG 202 is Greece. Keying up on a hotspot opens that talkgroup for you, and TG 4000 closes it.": {
       "extractionState": "manual",
       "localizations": {
@@ -490,6 +693,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "AMBEハードウェア（ThumbDV、DVMEGA）"
+          }
+        }
+      }
+    },
+    "AMBE hardware settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρυθμίσεις υλικού AMBE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes del hardware AMBE"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni hardware AMBE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AMBEハードウェアの設定"
           }
         }
       }
@@ -1277,6 +1509,35 @@
         }
       }
     },
+    "BrandMeister's server list didn't load. Check the internet connection and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η λίστα διακομιστών του BrandMeister δεν φορτώθηκε. Ελέγξτε τη σύνδεση στο διαδίκτυο και δοκιμάστε ξανά."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lista de servidores de BrandMeister no se cargó. Revisa la conexión a internet y vuelve a intentarlo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'elenco dei server BrandMeister non si è caricato. Controlla la connessione a internet e riprova."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BrandMeisterのサーバー一覧を読み込めませんでした。インターネット接続を確認して、もう一度お試しください。"
+          }
+        }
+      }
+    },
     "C4FM voice": {
       "extractionState": "manual",
       "localizations": {
@@ -1770,6 +2031,35 @@
         }
       }
     },
+    "Choose automatically": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτόματη επιλογή"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir automáticamente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli automaticamente"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動で選ぶ"
+          }
+        }
+      }
+    },
     "Color code %@": {
       "extractionState": "manual",
       "localizations": {
@@ -1882,6 +2172,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "接続"
+          }
+        }
+      }
+    },
+    "Connect and talk": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σύνδεση και ομιλία"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta y habla"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collegati e parla"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続して話す"
           }
         }
       }
@@ -2491,6 +2810,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "DMRは12.5 kHzのチャンネルをTS1とTS2の2つのタイムスロットに分け、30ミリ秒ごとに交互に使います。1台のレピーターで2組が同時に交信できます。簡易なホットスポットは1スロットだけ使います。"
+          }
+        }
+      }
+    },
+    "DMR voice uses the AMBE coder, which is patented. The app cannot carry it, so it sends your voice to an AMBE chip you own, on your own network.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η φωνή DMR χρησιμοποιεί τον κωδικοποιητή AMBE, που προστατεύεται με δίπλωμα ευρεσιτεχνίας. Η εφαρμογή δεν μπορεί να τον περιέχει, οπότε στέλνει τη φωνή σας σε δικό σας τσιπ AMBE, στο δικό σας δίκτυο."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La voz DMR usa el codificador AMBE, que está patentado. La app no puede incluirlo, así que envía tu voz a un chip AMBE tuyo, en tu propia red."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La voce DMR usa il codificatore AMBE, che è brevettato. L'app non può contenerlo, quindi invia la tua voce a un chip AMBE tuo, sulla tua rete."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DMRの音声は特許のあるAMBEコーダーを使います。アプリには入れられないため、ご自身のネットワーク上にあるご自身のAMBEチップへ音声を送ります。"
           }
         }
       }
@@ -3162,6 +3510,35 @@
         }
       }
     },
+    "Find my AMBE device": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βρες τη συσκευή AMBE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar mi dispositivo AMBE"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trova il mio dispositivo AMBE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AMBEデバイスを探す"
+          }
+        }
+      }
+    },
     "Find my hotspot": {
       "extractionState": "manual",
       "localizations": {
@@ -3216,6 +3593,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "終了"
+          }
+        }
+      }
+    },
+    "Finish the steps above.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ολοκληρώστε τα παραπάνω βήματα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completa los pasos de arriba."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completa i passaggi qui sopra."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上の手順を済ませてください。"
           }
         }
       }
@@ -3394,6 +3800,35 @@
         }
       }
     },
+    "Go back to the transceiver, tap Connect, then hold to talk. You hear the talkgroup on this phone through your chip.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιστρέψτε στον πομποδέκτη, πατήστε Σύνδεση και κρατήστε πατημένο για ομιλία. Ακούτε την ομάδα ομιλίας σε αυτό το τηλέφωνο μέσω του τσιπ σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuelve al transceptor, toca Conectar y mantén pulsado para hablar. Oyes el grupo en este teléfono a través de tu chip."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Torna al ricetrasmettitore, tocca Connetti e tieni premuto per parlare. Senti il talkgroup su questo telefono tramite il tuo chip."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トランシーバーに戻って接続をタップし、押したまま話します。トークグループの音声はチップを通してこの電話で聞こえます。"
+          }
+        }
+      }
+    },
     "Greece": {
       "extractionState": "manual",
       "localizations": {
@@ -3535,6 +3970,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "押して話す"
+          }
+        }
+      }
+    },
+    "Hoseline, or your own AMBE chip": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoseline ή το δικό σας τσιπ AMBE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoseline o tu propio chip AMBE"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoseline o il tuo chip AMBE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoselineまたはご自身のAMBEチップ"
           }
         }
       }
@@ -4003,6 +4467,35 @@
         }
       }
     },
+    "If no device is found, check AMBEserver is running and type its address. If BrandMeister refuses the login, check the password and that the 2 digits differ from your Pi-Star's. The app warns if the chip does not answer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αν δεν βρεθεί συσκευή, ελέγξτε ότι τρέχει το AMBEserver και πληκτρολογήστε τη διεύθυνσή του. Αν το BrandMeister αρνηθεί τη σύνδεση, ελέγξτε τον κωδικό και ότι τα 2 ψηφία διαφέρουν από του Pi-Star σας. Η εφαρμογή ειδοποιεί αν το τσιπ δεν απαντά."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si no aparece ningún dispositivo, comprueba que AMBEserver está en marcha y escribe su dirección. Si BrandMeister rechaza el acceso, revisa la contraseña y que los 2 dígitos sean distintos de los de tu Pi-Star. La app avisa si el chip no responde."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se non viene trovato alcun dispositivo, controlla che AMBEserver sia in funzione e scrivi il suo indirizzo. Se BrandMeister rifiuta l'accesso, controlla la password e che le 2 cifre siano diverse da quelle del tuo Pi-Star. L'app avvisa se il chip non risponde."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デバイスが見つからないときは、AMBEserverが動いているか確認し、アドレスを入力します。BrandMeisterにログインを拒否されたら、パスワードと、2桁がPi-Starと違うかを確認します。チップが応答しないとアプリが知らせます。"
+          }
+        }
+      }
+    },
     "In every case the app only reads. It never changes your hotspot, and sound stays on your radio.": {
       "extractionState": "manual",
       "localizations": {
@@ -4115,6 +4608,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "音声コーデックのCodec2がオープンだから"
+          }
+        }
+      }
+    },
+    "Just listening": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μόνο ακρόαση"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo escuchar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo ascolto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聞くだけ"
           }
         }
       }
@@ -4612,6 +5134,35 @@
         }
       }
     },
+    "Let the app set it up": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αφήστε την εφαρμογή να το ρυθμίσει"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deja que la app lo configure"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lascia che sia l'app a configurarlo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリに設定を任せる"
+          }
+        }
+      }
+    },
     "Licence": {
       "extractionState": "manual",
       "localizations": {
@@ -4670,6 +5221,35 @@
         }
       }
     },
+    "Listen and talk on DMR": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ακρόαση και ομιλία σε DMR"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escucha y habla en DMR"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascolta e parla in DMR"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DMRで聞いて話す"
+          }
+        }
+      }
+    },
     "Listen first": {
       "extractionState": "manual",
       "localizations": {
@@ -4695,6 +5275,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "まず聞く"
+          }
+        }
+      }
+    },
+    "Listen on this phone": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ακρόαση σε αυτό το τηλέφωνο"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchar en este teléfono"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascolta su questo telefono"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この電話で聞く"
+          }
+        }
+      }
+    },
+    "Listen to TG %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ακρόαση TG %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchar TG %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascolta TG %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TG %@ を聞く"
           }
         }
       }
@@ -5482,6 +6120,35 @@
         }
       }
     },
+    "No AMBE device answered. Check that AMBEserver is running and that this phone is on the same Wi-Fi, or type its address below.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Καμία συσκευή AMBE δεν απάντησε. Ελέγξτε ότι τρέχει το AMBEserver και ότι το τηλέφωνο είναι στο ίδιο Wi-Fi, ή πληκτρολογήστε τη διεύθυνση παρακάτω."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún dispositivo AMBE respondió. Comprueba que AMBEserver está en marcha y que este teléfono está en la misma Wi-Fi, o escribe su dirección abajo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun dispositivo AMBE ha risposto. Controlla che AMBEserver sia in funzione e che il telefono sia sulla stessa Wi-Fi, oppure scrivi l'indirizzo qui sotto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "応答したAMBEデバイスはありません。AMBEserverが動いているか、この電話が同じWi-Fiにあるか確認するか、下にアドレスを入力してください。"
+          }
+        }
+      }
+    },
     "No DMR ID": {
       "extractionState": "manual",
       "localizations": {
@@ -5801,6 +6468,35 @@
         }
       }
     },
+    "Nothing extra": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τίποτα επιπλέον"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nada más"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niente di più"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "何もいらない"
+          }
+        }
+      }
+    },
     "ON AIR • SPEAK NOW": {
       "extractionState": "manual",
       "localizations": {
@@ -5859,6 +6555,35 @@
         }
       }
     },
+    "On the transceiver, pick DMR (BM) and a talkgroup, then tap Listen. BrandMeister's Hoseline player opens on that talkgroup. Tap Player, then play. No extra hardware is needed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Στον πομποδέκτη, επιλέξτε DMR (BM) και μια ομάδα ομιλίας και πατήστε Ακρόαση. Ανοίγει ο Hoseline player του BrandMeister σε αυτή την ομάδα. Πατήστε Player και μετά αναπαραγωγή. Δεν χρειάζεται επιπλέον υλικό."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el transceptor, elige DMR (BM) y un grupo, y toca Escuchar. Se abre el reproductor Hoseline de BrandMeister en ese grupo. Toca Player y luego reproducir. No hace falta hardware extra."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nel ricetrasmettitore scegli DMR (BM) e un talkgroup, poi tocca Ascolta. Si apre il player Hoseline di BrandMeister su quel talkgroup. Tocca Player, poi riproduci. Non serve hardware aggiuntivo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トランシーバーでDMR (BM)とトークグループを選び、聞くをタップします。そのトークグループでBrandMeisterのHoselineプレーヤーが開きます。Playerをタップして再生します。追加のハードウェアは不要です。"
+          }
+        }
+      }
+    },
     "Only needed to switch your hotspot between modes from the app in YSF and NXDN. It uses the hotspot address above. Turn on Remote Control in the hotspot's MMDVM settings first, and only use this on a network you trust.": {
       "extractionState": "manual",
       "localizations": {
@@ -5884,6 +6609,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "YSFとNXDNでアプリからホットスポットのモードを切り替える場合だけ必要です。上のアドレスを使います。先にホットスポットのMMDVM設定でRemote Controlをオンにし、信頼できるネットワークでのみ使ってください。"
+          }
+        }
+      }
+    },
+    "Open BrandMeister": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άνοιγμα BrandMeister"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir BrandMeister"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri BrandMeister"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BrandMeisterを開く"
           }
         }
       }
@@ -6000,6 +6754,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "オープンソースライセンス（GPLv3）"
+          }
+        }
+      }
+    },
+    "Opens BrandMeister's own Hoseline player on this talkgroup. Tap Player, then play. It needs no extra hardware, and it is for listening only.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίγει τον Hoseline player του BrandMeister σε αυτή την ομάδα ομιλίας. Πατήστε Player και μετά αναπαραγωγή. Δεν χρειάζεται επιπλέον υλικό και είναι μόνο για ακρόαση."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre el reproductor Hoseline de BrandMeister en este grupo. Toca Player y luego reproducir. No necesita hardware extra y es solo para escuchar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apre il player Hoseline di BrandMeister su questo talkgroup. Tocca Player, poi riproduci. Non serve hardware aggiuntivo ed è solo per ascoltare."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このトークグループでBrandMeisterのHoselineプレーヤーを開きます。Playerをタップして再生します。追加のハードウェアは不要で、聞くだけです。"
           }
         }
       }
@@ -6613,6 +7396,35 @@
         }
       }
     },
+    "Ready. Go back and tap Connect.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έτοιμο. Επιστρέψτε και πατήστε Σύνδεση."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo. Vuelve y toca Conectar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto. Torna indietro e tocca Connetti."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "準備完了。戻って接続をタップしてください。"
+          }
+        }
+      }
+    },
     "Receiving %@": {
       "extractionState": "manual",
       "localizations": {
@@ -7222,6 +8034,35 @@
         }
       }
     },
+    "Set up talking with AMBE hardware": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρύθμιση ομιλίας με υλικό AMBE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar para hablar con hardware AMBE"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura per parlare con hardware AMBE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AMBEハードウェアで話す設定"
+          }
+        }
+      }
+    },
     "Setting the volume": {
       "extractionState": "manual",
       "localizations": {
@@ -7334,6 +8175,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "話せるようになったときと送信が終わったときに短い音が鳴ります。この音は送信されません。"
+          }
+        }
+      }
+    },
+    "Sign in at brandmeister.network, open SelfCare and set a hotspot security password. Type the same password in the app. This is the only thing you type.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνδεθείτε στο brandmeister.network, ανοίξτε το SelfCare και ορίστε κωδικό ασφαλείας hotspot. Πληκτρολογήστε τον ίδιο κωδικό στην εφαρμογή. Μόνο αυτό χρειάζεται να πληκτρολογήσετε."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión en brandmeister.network, abre SelfCare y define una contraseña de seguridad de hotspot. Escribe la misma en la app. Es lo único que tienes que escribir."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi a brandmeister.network, apri SelfCare e imposta una password di sicurezza per l'hotspot. Scrivi la stessa nell'app. È l'unica cosa da scrivere."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brandmeister.networkにサインインしてSelfCareを開き、ホットスポットのセキュリティパスワードを設定します。同じパスワードをアプリに入力します。入力が必要なのはこれだけです。"
+          }
+        }
+      }
+    },
+    "Sign in to BrandMeister, open SelfCare and set a hotspot security password. Type the same one here. It is kept in this phone's keychain.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνδεθείτε στο BrandMeister, ανοίξτε το SelfCare και ορίστε κωδικό ασφαλείας hotspot. Πληκτρολογήστε τον ίδιο εδώ. Φυλάσσεται στην κλειδοθήκη του τηλεφώνου."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión en BrandMeister, abre SelfCare y define una contraseña de seguridad de hotspot. Escribe la misma aquí. Se guarda en el llavero de este teléfono."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi a BrandMeister, apri SelfCare e imposta una password di sicurezza per l'hotspot. Scrivi la stessa qui. Resta nel portachiavi di questo telefono."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BrandMeisterにサインインしてSelfCareを開き、ホットスポットのセキュリティパスワードを設定します。同じものをここに入力します。この電話のキーチェーンに保存されます。"
           }
         }
       }
@@ -7773,6 +8672,35 @@
         }
       }
     },
+    "Step-by-step help": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βοήθεια βήμα βήμα"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayuda paso a paso"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aiuto passo passo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手順ごとのヘルプ"
+          }
+        }
+      }
+    },
     "Support": {
       "extractionState": "manual",
       "localizations": {
@@ -8034,6 +8962,35 @@
         }
       }
     },
+    "Talk on DMR": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ομιλία σε DMR"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hablar en DMR"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parla in DMR"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DMRで話す"
+          }
+        }
+      }
+    },
     "Talkgroup": {
       "extractionState": "manual",
       "localizations": {
@@ -8237,6 +9194,35 @@
         }
       }
     },
+    "Tap Set up talking with AMBE hardware under the talkgroups. Tap Find my AMBE device, then Use. Tap Choose automatically for the BrandMeister server. The hotspot ID gets 01 after your DMR ID.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πατήστε Ρύθμιση ομιλίας με υλικό AMBE κάτω από τις ομάδες ομιλίας. Πατήστε Βρες τη συσκευή AMBE και μετά Χρήση. Πατήστε Αυτόματη επιλογή για τον διακομιστή BrandMeister. Το ID του hotspot παίρνει 01 μετά το DMR ID σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca Configurar para hablar con hardware AMBE, bajo los grupos. Toca Buscar mi dispositivo AMBE y luego Usar. Toca Elegir automáticamente para el servidor de BrandMeister. El ID del hotspot lleva 01 tras tu ID DMR."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocca Configura per parlare con hardware AMBE, sotto i talkgroup. Tocca Trova il mio dispositivo AMBE e poi Usa. Tocca Scegli automaticamente per il server BrandMeister. L'ID dell'hotspot riceve 01 dopo il tuo ID DMR."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークグループの下の「AMBEハードウェアで話す設定」をタップします。「AMBEデバイスを探す」、続いて「使う」をタップします。BrandMeisterサーバーは「自動で選ぶ」をタップします。ホットスポットIDはDMR IDの後に01が付きます。"
+          }
+        }
+      }
+    },
     "That address is not usable. Check the host name and port in Settings.": {
       "extractionState": "manual",
       "localizations": {
@@ -8349,6 +9335,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAN（0〜63）はカラーコードと同じ役割で、レピーターに合わせます。誰に届くかはDMRと同じくトークグループで決まります。"
+          }
+        }
+      }
+    },
+    "The app joins BrandMeister as a hotspot of its own. Two digits after your DMR ID keep it apart from your Pi-Star. 01 is a good choice if your hotspot uses none.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή συνδέεται στο BrandMeister ως δικό της hotspot. Δύο ψηφία μετά το DMR ID σας την ξεχωρίζουν από το Pi-Star σας. Το 01 είναι καλή επιλογή αν το hotspot σας δεν χρησιμοποιεί κανένα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app se une a BrandMeister como un hotspot propio. Dos dígitos tras tu ID DMR la separan de tu Pi-Star. 01 es buena opción si tu hotspot no usa ninguno."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app si collega a BrandMeister come un hotspot a sé. Due cifre dopo il tuo ID DMR la distinguono dal tuo Pi-Star. 01 va bene se il tuo hotspot non ne usa."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリは独立したホットスポットとしてBrandMeisterに接続します。DMR IDの後の2桁でPi-Starと区別します。ホットスポットが使っていなければ01がおすすめです。"
+          }
+        }
+      }
+    },
+    "The app picks the server your hotspot already uses, or one in your country.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή επιλέγει τον διακομιστή που ήδη χρησιμοποιεί το hotspot σας ή έναν στη χώρα σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app elige el servidor que ya usa tu hotspot, o uno de tu país."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app sceglie il server che il tuo hotspot usa già, oppure uno del tuo paese."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリはホットスポットが使っているサーバー、またはお住まいの国のサーバーを選びます。"
           }
         }
       }
@@ -9078,6 +10122,35 @@
         }
       }
     },
+    "To talk as well as listen, the app needs your own AMBE chip, such as a ThumbDV or DVstick 30, on your Wi-Fi.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Για να μιλάτε και όχι μόνο να ακούτε, η εφαρμογή χρειάζεται το δικό σας τσιπ AMBE, όπως ThumbDV ή DVstick 30, στο Wi-Fi σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para hablar además de escuchar, la app necesita tu propio chip AMBE, como un ThumbDV o un DVstick 30, en tu Wi-Fi."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per parlare oltre che ascoltare, l'app ha bisogno del tuo chip AMBE, come un ThumbDV o un DVstick 30, sulla tua Wi-Fi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聞くだけでなく話すには、ThumbDVやDVstick 30など、Wi-Fi上にあるご自身のAMBEチップが必要です。"
+          }
+        }
+      }
+    },
     "Too many requests. Wait a minute and try again.": {
       "extractionState": "manual",
       "localizations": {
@@ -9571,6 +10644,35 @@
         }
       }
     },
+    "Use": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρήση"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使う"
+          }
+        }
+      }
+    },
     "Use Echo test in the transceiver to hear how you sound. It stays on this device, so you can practise before you are licensed.": {
       "extractionState": "manual",
       "localizations": {
@@ -9857,6 +10959,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "CQを出す前に何をしますか？"
+          }
+        }
+      }
+    },
+    "What do you need to talk on DMR from the app?": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τι χρειάζεστε για να μιλήσετε σε DMR από την εφαρμογή;"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Qué necesitas para hablar en DMR desde la app?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cosa serve per parlare in DMR dall'app?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリからDMRで話すには何が必要ですか？"
           }
         }
       }
@@ -10205,6 +11336,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "送信の間に1秒空けるのはなぜですか？"
+          }
+        }
+      }
+    },
+    "Why talking needs a chip": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Γιατί η ομιλία χρειάζεται τσιπ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por qué hablar necesita un chip"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perché per parlare serve un chip"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話すのにチップが必要な理由"
           }
         }
       }
@@ -10698,6 +11858,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "ホットスポットが接続されているので、無線機で送受信してください。この電話でもDMRを聞くには、設定でお使いのAMBEハードウェアを追加します。"
+          }
+        }
+      }
+    },
+    "Your hotspot password": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο κωδικός του hotspot σας"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La contraseña de tu hotspot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La password del tuo hotspot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホットスポットのパスワード"
+          }
+        }
+      }
+    },
+    "Your own AMBE chip on your network": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το δικό σας τσιπ AMBE στο δίκτυό σας"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu propio chip AMBE en tu red"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo chip AMBE sulla tua rete"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネットワーク上のご自身のAMBEチップ"
           }
         }
       }
