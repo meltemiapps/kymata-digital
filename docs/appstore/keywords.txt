@@ -1,0 +1,1 @@
+ham radio,amateur,DMR,M17,D-STAR,YSF,NXDN,hotspot,talkgroup,callsign,CQ,73,Codec2,transceiver

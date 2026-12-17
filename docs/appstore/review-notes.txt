@@ -1,0 +1,30 @@
+SCREEN RECORDING
+Attached. Recorded on a physical iPhone running the latest iOS with this build, starting from launch.
+
+1. PURPOSE AND AUDIENCE
+Kymata Digital is a free, open-source (GNU GPLv3) digital voice app for licensed amateur (ham) radio operators and people learning for their licence. It offers M17 voice with the open Codec2 coder, listening to DMR talkgroups, a read-only view of the user's own hotspot, lessons on making a first call, and a contact logbook. Listening, lessons and practice need no licence. Transmitting is locked until the user enters a callsign and confirms they hold an amateur radio licence.
+
+2. HOW TO TEST
+No account or sign-in is needed.
+1. Academy: open "Your first CQ call" and step through it. Try the phonetic converter and Practice contact.
+2. Transceiver > M17 (Codec2) > Echo test > Connect. Hold "Hold to talk" and speak: your voice plays back. This stays on the device and needs no licence (allow the microphone when asked).
+3. Transceiver > DMR (BM) > TG 91 > "Listen to TG 91": BrandMeister's Hoseline player opens in an in-app Safari view. Tap Player, then play.
+4. Logbook > Last heard: live BrandMeister activity.
+5. Logbook > My hotspot > Find my hotspot: searches the local network for the user's own Pi-Star, WPSD or openSPOT hotspot. Without one, "No hotspot answered" is shown; "Which hotspots work" lists the supported devices.
+6. Settings: callsign, DMR ID, licence confirmation and source code link.
+Optional features that need the user's own radio hardware: DMR and D-STAR transmission require the user's own AMBE hardware (ThumbDV, DVstick 30 or DV3000 running AMBEserver on their network) and a BrandMeister hotspot password. The app explains this and works fully without it. The AMBE coder is patented, so the app contains no AMBE software; it only sends audio to hardware the user owns.
+
+3. EXTERNAL SERVICES
+- BrandMeister public API (api.brandmeister.network) for last-heard activity and the server list; the user's own optional API key manages their own hotspot.
+- BrandMeister Hoseline web player (hose.brandmeister.network), opened in SFSafariViewController.
+- Amateur radio networks the user chooses: M17 and D-STAR reflectors, BrandMeister DMR servers.
+- Devices on the user's own local network: their hotspot's web page and AMBEserver.
+No analytics, advertising, crash reporting, AI or payment services. No servers of our own. Apple frameworks: SwiftUI, SwiftData, AVFoundation, Network, Security (Keychain), SafariServices.
+
+4. REGIONAL DIFFERENCES
+None. The app works the same in every region offered. China mainland is excluded.
+
+5. REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not applicable. Amateur radio transmission is the licensed user's responsibility, which the app enforces with a licence confirmation before transmitting. BrandMeister, Pi-Star, WPSD and openSPOT are named only to describe compatibility; the app is not affiliated with them.
+
+No accounts, no In-App Purchases, no paid features and no user-generated content shared with other users.

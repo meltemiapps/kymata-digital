@@ -189,7 +189,7 @@ final class UITests: XCTestCase {
         element("hotspot-supported-link").tap()
         XCTAssert(app.staticTexts["DV4mini"].waitForExistence(timeout: 5) && app.staticTexts["openSPOT"].exists)
         shot("supported-hotspots")
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.navigationBars.buttons["BackButton"].tap()
         element("hotspot-type").tap()
         let field = element("dashboard-address")
         XCTAssert(field.waitForExistence(timeout: 5)); field.tap(); app.typeText("pi-star.local")
