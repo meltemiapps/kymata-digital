@@ -1,0 +1,30 @@
+Kymata Digital brings digital voice amateur radio to iPhone and iPad, with lessons that take you from your first CQ call to signing off with 73. It is free, open source and private.
+
+TALK ON M17 WITH NOTHING EXTRA
+M17 and its open Codec2 voice coder run inside the app. Pick a reflector and module, connect, and hold to talk. Echo test plays your voice back so you can hear how you sound, even before you are licensed.
+
+LISTEN TO DMR TALKGROUPS
+Choose a BrandMeister talkgroup such as TG 91 Worldwide, TG 235 UK or TG 202 Greece and tap Listen to open BrandMeister's Hoseline player on it. Follow the live last-heard list for any talkgroup.
+
+YOUR HOTSPOT ON YOUR PHONE
+Find my hotspot looks for a Pi-Star, WPSD or openSPOT hotspot on your Wi-Fi and shows what it hears: its state, frequency, colour code and every call with its talkgroup. It only reads, so nothing changes on your hotspot. Switch a hotspot between YSF and NXDN from the app too.
+
+OPTIONAL: DMR AND D-STAR VOICE WITH YOUR OWN AMBE CHIP
+DMR and D-STAR voice uses the patented AMBE coder, which this app does not contain. If you own a ThumbDV, DVstick 30 or DV3000 running AMBEserver on your network, the app finds it, picks your BrandMeister server and lets you talk. Everything else works without one.
+
+LEARN AS YOU GO
+The Academy covers your first CQ call, signing off with 73, talkgroups, time slots and colour codes, M17, D-STAR, YSF, NXDN and connecting a hotspot. A NATO phonetic converter spells your callsign, a script generator writes your first call, and a practice contact lets you rehearse.
+
+LOGBOOK
+Contacts are logged when you sign off with 73. Search them and export an ADIF file for your logging software.
+
+LICENCE GATE
+Listening, lessons and practice are open to everyone. Transmitting needs your callsign and your confirmation that you hold an amateur radio licence.
+
+DESIGNED FOR APPLE DEVICES
+Liquid Glass controls in Aegean blue, a two-column layout on iPad, Dark Mode, Dynamic Type and VoiceOver. In English, Greek, Spanish, Italian and Japanese.
+
+PRIVATE AND OPEN
+No account, no analytics, no adverts and no tracking. Your settings and logbook stay on your device, and passwords stay in the keychain. Kymata Digital is free software under the GNU GPL version 3, with the source on GitHub.
+
+Kymata Digital is not affiliated with BrandMeister, Pi-Star, WPSD, SharkRF or DVSI.
