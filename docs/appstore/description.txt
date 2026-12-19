@@ -7,7 +7,7 @@ LISTEN TO DMR TALKGROUPS
 Choose a BrandMeister talkgroup such as TG 91 Worldwide, TG 235 UK or TG 202 Greece and tap Listen to open BrandMeister's Hoseline player on it. Follow the live last-heard list for any talkgroup.
 
 YOUR HOTSPOT ON YOUR PHONE
-Find my hotspot looks for a Pi-Star, WPSD or openSPOT hotspot on your Wi-Fi and shows what it hears: its state, frequency, colour code and every call with its talkgroup. It only reads, so nothing changes on your hotspot. Switch a hotspot between YSF and NXDN from the app too.
+Find my hotspot looks for a Pi-Star, WPSD or openSPOT hotspot on your Wi-Fi and shows what it hears: its state, frequency, colour code and every call with its talkgroup. This view only reads. If you choose to turn on mode switching in Settings, the app can also switch your hotspot to YSF or NXDN; you then talk on your own radio.
 
 OPTIONAL: DMR AND D-STAR VOICE WITH YOUR OWN AMBE CHIP
 DMR and D-STAR voice uses the patented AMBE coder, which this app does not contain. If you own a ThumbDV, DVstick 30 or DV3000 running AMBEserver on your network, the app finds it, picks your BrandMeister server and lets you talk. Everything else works without one.

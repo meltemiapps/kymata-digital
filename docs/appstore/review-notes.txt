@@ -12,7 +12,7 @@ No account or sign-in is needed.
 4. Logbook > Last heard: live BrandMeister activity.
 5. Logbook > My hotspot > Find my hotspot: searches the local network for the user's own Pi-Star, WPSD or openSPOT hotspot. Without one, "No hotspot answered" is shown; "Which hotspots work" lists the supported devices.
 6. Settings: callsign, DMR ID, licence confirmation and source code link.
-Optional features that need the user's own radio hardware: DMR and D-STAR transmission require the user's own AMBE hardware (ThumbDV, DVstick 30 or DV3000 running AMBEserver on their network) and a BrandMeister hotspot password. The app explains this and works fully without it. The AMBE coder is patented, so the app contains no AMBE software; it only sends audio to hardware the user owns.
+Optional features that need the user's own radio hardware: DMR and D-STAR transmission require the user's own AMBE hardware (ThumbDV, DVstick 30 or DV3000 running AMBEserver on their network) and a BrandMeister hotspot password. Switching a hotspot to YSF or NXDN is also optional, off by default, and needs the user's own hotspot; the app carries no YSF or NXDN audio. The app explains this and works without any of it. The AMBE coder is patented, so the app contains no AMBE software; it only sends audio to hardware the user owns.
 
 3. EXTERNAL SERVICES
 - BrandMeister public API (api.brandmeister.network) for last-heard activity and the server list; the user's own optional API key manages their own hotspot.
