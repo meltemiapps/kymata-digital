@@ -1,5 +1,9 @@
 # Kymata Digital
 
+<a href="https://apps.apple.com/app/id6846518423"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+
+Website: [meltemiapps.co.uk/kymata-digital](https://meltemiapps.co.uk/kymata-digital/)
+
 Digital voice for licensed radio amateurs, on iPhone and iPad. Listening and the lessons work for everyone. Transmitting needs a callsign and an amateur radio licence.
 
 | Mode | What the app does |
