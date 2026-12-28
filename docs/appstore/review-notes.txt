@@ -1,5 +1,5 @@
 SCREEN RECORDING
-Attached. Recorded on a physical iPhone running the latest iOS with version 1.0 (build 8), starting from launch. Version 1.0.1 changes no features: it replaces the developer's own callsign, DMR ID and hotspot details in the sample data and screenshots with fictional ones.
+A screen recording made on a physical iPhone with the latest iOS, starting from launch, was attached to the review of version 1.0 (build 8). Version 1.0.1 changes no features or flows: it only replaces the developer's own callsign, DMR ID and hotspot details in the sample data and screenshots with fictional ones.
 
 1. PURPOSE AND AUDIENCE
 Kymata Digital is a free, open-source (GNU GPLv3) digital voice app for licensed amateur (ham) radio operators and people learning for their licence. It offers M17 voice with the open Codec2 coder, listening to DMR talkgroups, a read-only view of the user's own hotspot, lessons on making a first call, and a contact logbook. Listening, lessons and practice need no licence. Transmitting is locked until the user enters a callsign and confirms they hold an amateur radio licence.
