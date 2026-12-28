@@ -215,7 +215,7 @@ final class NetworkModel {
     func findHotspots() {
         scanTask?.cancel(); found = []; scanProgress = 0; isScanning = true
         if offline {
-            found = [FoundHotspot(host: "192.168.1.233", kind: .piStar, callsign: "M0DEMO"), FoundHotspot(host: "192.168.1.60", kind: .openSpot)]
+            found = [FoundHotspot(host: "192.168.1.50", kind: .piStar, callsign: "M0DEMO"), FoundHotspot(host: "192.168.1.60", kind: .openSpot)]
             scanProgress = 1; isScanning = false; return
         }
         let extra = settings.values.hotspot.host.isEmpty ? [] : [settings.values.hotspot.host]

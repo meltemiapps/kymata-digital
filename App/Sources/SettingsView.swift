@@ -30,7 +30,7 @@ struct SettingsView: View {
 
 
             SwiftUI.Section {
-                host("Hotspot address", $settings.values.hotspot.host, prompt: "192.168.1.233").accessibilityIdentifier("hotspot-host")
+                host("Hotspot address", $settings.values.hotspot.host, prompt: "192.168.1.50").accessibilityIdentifier("hotspot-host")
                 Picker("Type", selection: Binding(get: { settings.values.hotspot.kind ?? .piStar }, set: { settings.values.hotspot.kind = $0 })) {
                     ForEach(HotspotKind.allCases, id: \.self) { Text(verbatim: $0.name).tag($0) }
                 }

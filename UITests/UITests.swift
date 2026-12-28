@@ -147,7 +147,7 @@ final class UITests: XCTestCase {
         element("hotspot-find").tap()
         XCTAssert(element("found-192.168.1.60").waitForExistence(timeout: 5), "openSPOT listed")
         shot("found-hotspots")
-        element("found-192.168.1.233").tap()
+        element("found-192.168.1.50").tap()
         XCTAssert(element("hotspot-state").waitForExistence(timeout: 5))
         XCTAssert(containing("Listening DMR").exists)
         XCTAssert(containing("W1DEMO").exists && containing("438.800 MHz").exists)

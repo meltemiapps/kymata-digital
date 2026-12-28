@@ -169,7 +169,7 @@ struct HotspotAddressCard: View {
             if typing {
                 VStack(alignment: .leading, spacing: 8) {
                     HStack {
-                        TextField("Hotspot address", text: $address, prompt: Text(verbatim: "192.168.1.233"))
+                        TextField("Hotspot address", text: $address, prompt: Text(verbatim: "192.168.1.50"))
                             .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
                             .submitLabel(.done).onSubmit(save)
                             .padding(10).background(Color.canvas, in: .rect(cornerRadius: 12))
@@ -243,7 +243,7 @@ struct SupportedHotspotsView: View {
 extension DashboardError {
     func message(_ host: String) -> LocalizedStringResource {
         switch self {
-        case .badAddress: "Type only the address, such as 192.168.1.233 or pi-star.local."
+        case .badAddress: "Type only the address, such as 192.168.1.50 or pi-star.local."
         case .unreachable: "Can't reach \(host). Check that this phone is on the same Wi-Fi as the hotspot, and that Local Network is on for Kymata Digital in the Settings app under Privacy & Security."
         case .notADashboard: "\(host) answered, but it isn't a hotspot the app can read. Check the address on the hotspot's screen, or tap Change to look for it."
         case .needsPassword: "Type the password you use for this openSPOT's web page."

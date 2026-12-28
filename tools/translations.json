@@ -1979,11 +1979,11 @@
   "Serve solo per cambiare modo all'hotspot dall'app in YSF e NXDN. Usa l'indirizzo qui sopra. Attiva prima Remote Control nelle impostazioni MMDVM dell'hotspot, e usalo solo su una rete di cui ti fidi.",
   "YSFとNXDNでアプリからホットスポットのモードを切り替える場合だけ必要です。上のアドレスを使います。先にホットスポットのMMDVM設定でRemote Controlをオンにし、信頼できるネットワークでのみ使ってください。"
  ],
- "Type only the address, such as 192.168.1.233 or pi-star.local.": [
-  "Πληκτρολογήστε μόνο τη διεύθυνση, π.χ. 192.168.1.233 ή pi-star.local.",
-  "Escribe solo la dirección, por ejemplo 192.168.1.233 o pi-star.local.",
-  "Scrivi solo l'indirizzo, ad esempio 192.168.1.233 o pi-star.local.",
-  "アドレスだけを入力してください（例：192.168.1.233、pi-star.local）。"
+ "Type only the address, such as 192.168.1.50 or pi-star.local.": [
+  "Πληκτρολογήστε μόνο τη διεύθυνση, π.χ. 192.168.1.50 ή pi-star.local.",
+  "Escribe solo la dirección, por ejemplo 192.168.1.50 o pi-star.local.",
+  "Scrivi solo l'indirizzo, ad esempio 192.168.1.50 o pi-star.local.",
+  "アドレスだけを入力してください（例：192.168.1.50、pi-star.local）。"
  ],
  "Can't reach %@. Check that this phone is on the same Wi-Fi as the hotspot, and that Local Network is on for Kymata Digital in the Settings app under Privacy & Security.": [
   "Δεν υπάρχει σύνδεση με %@. Ελέγξτε ότι το τηλέφωνο είναι στο ίδιο Wi-Fi με το hotspot, και ότι το Τοπικό δίκτυο είναι ενεργό για το Kymata Digital στις Ρυθμίσεις, στο Απόρρητο και ασφάλεια.",
@@ -2021,11 +2021,11 @@
   "Apri Log, tocca Il mio hotspot e poi Trova il mio hotspot. Se l'iPhone chiede di trovare dispositivi sulla rete locale, tocca Consenti. Il tuo hotspot compare in pochi secondi: tocca Connetti accanto.",
   "ログを開き、マイホットスポット、ホットスポットを探すの順にタップします。ローカルネットワーク上のデバイスを探す許可を求められたら、許可をタップします。数秒でホットスポットが表示されたら、横の接続をタップします。"
  ],
- "If it isn't found, tap Type the address instead. Most hotspots show their address on their own screen, such as 192.168.1.233. To check it, type it into Safari on this phone: the hotspot's page should open.": [
-  "Αν δεν βρεθεί, πατήστε Πληκτρολόγηση διεύθυνσης. Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους, π.χ. 192.168.1.233. Για έλεγχο, πληκτρολογήστε τη στο Safari σε αυτό το τηλέφωνο: πρέπει να ανοίξει η σελίδα του hotspot.",
-  "Si no aparece, toca Escribir la dirección. La mayoría de los hotspots muestran su dirección en su pantalla, por ejemplo 192.168.1.233. Para comprobarla, escríbela en Safari en este teléfono: debe abrirse la página del hotspot.",
-  "Se non viene trovato, tocca Scrivi l'indirizzo. La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo, ad esempio 192.168.1.233. Per verificarlo, scrivilo in Safari su questo telefono: deve aprirsi la pagina dell'hotspot.",
-  "見つからないときは「アドレスを入力」をタップします。多くのホットスポットは画面にアドレスを表示します（例：192.168.1.233）。確かめるには、この電話のSafariに入力してください。ホットスポットのページが開けば正解です。"
+ "If it isn't found, tap Type the address instead. Most hotspots show their address on their own screen, such as 192.168.1.50. To check it, type it into Safari on this phone: the hotspot's page should open.": [
+  "Αν δεν βρεθεί, πατήστε Πληκτρολόγηση διεύθυνσης. Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους, π.χ. 192.168.1.50. Για έλεγχο, πληκτρολογήστε τη στο Safari σε αυτό το τηλέφωνο: πρέπει να ανοίξει η σελίδα του hotspot.",
+  "Si no aparece, toca Escribir la dirección. La mayoría de los hotspots muestran su dirección en su pantalla, por ejemplo 192.168.1.50. Para comprobarla, escríbela en Safari en este teléfono: debe abrirse la página del hotspot.",
+  "Se non viene trovato, tocca Scrivi l'indirizzo. La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo, ad esempio 192.168.1.50. Per verificarlo, scrivilo in Safari su questo telefono: deve aprirsi la pagina dell'hotspot.",
+  "見つからないときは「アドレスを入力」をタップします。多くのホットスポットは画面にアドレスを表示します（例：192.168.1.50）。確かめるには、この電話のSafariに入力してください。ホットスポットのページが開けば正解です。"
  ],
  "An openSPOT asks for a login. Type the password you use for its web page. It is kept in this phone's keychain.": [
   "Το openSPOT ζητά σύνδεση. Πληκτρολογήστε τον κωδικό που χρησιμοποιείτε για τη σελίδα του. Φυλάσσεται στην κλειδοθήκη του τηλεφώνου.",

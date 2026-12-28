@@ -101,7 +101,7 @@ enum DashboardSample {
         #expect(PiStarDashboard.parseStatus("<html>Not found</html>") == nil)
     }
     @Test func acceptsTheAddressAsPeopleTypeIt() {
-        #expect(PiStarDashboard.lastHeardURL("192.168.1.233")?.absoluteString == "http://192.168.1.233/mmdvmhost/lh.php")
+        #expect(PiStarDashboard.lastHeardURL("192.168.1.50")?.absoluteString == "http://192.168.1.50/mmdvmhost/lh.php")
         #expect(PiStarDashboard.statusURL(" http://pi-star.local/ ")?.absoluteString == "http://pi-star.local/mmdvmhost/repeaterinfo.php")
         #expect(PiStarDashboard.lastHeardURL("pi-star:8080")?.absoluteString == "http://pi-star:8080/mmdvmhost/lh.php")
         #expect(PiStarDashboard.lastHeardURL("") == nil)

@@ -4409,31 +4409,31 @@
         }
       }
     },
-    "If it isn't found, tap Type the address instead. Most hotspots show their address on their own screen, such as 192.168.1.233. To check it, type it into Safari on this phone: the hotspot's page should open.": {
+    "If it isn't found, tap Type the address instead. Most hotspots show their address on their own screen, such as 192.168.1.50. To check it, type it into Safari on this phone: the hotspot's page should open.": {
       "extractionState": "manual",
       "localizations": {
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Αν δεν βρεθεί, πατήστε Πληκτρολόγηση διεύθυνσης. Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους, π.χ. 192.168.1.233. Για έλεγχο, πληκτρολογήστε τη στο Safari σε αυτό το τηλέφωνο: πρέπει να ανοίξει η σελίδα του hotspot."
+            "value": "Αν δεν βρεθεί, πατήστε Πληκτρολόγηση διεύθυνσης. Τα περισσότερα hotspot δείχνουν τη διεύθυνσή τους στην οθόνη τους, π.χ. 192.168.1.50. Για έλεγχο, πληκτρολογήστε τη στο Safari σε αυτό το τηλέφωνο: πρέπει να ανοίξει η σελίδα του hotspot."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si no aparece, toca Escribir la dirección. La mayoría de los hotspots muestran su dirección en su pantalla, por ejemplo 192.168.1.233. Para comprobarla, escríbela en Safari en este teléfono: debe abrirse la página del hotspot."
+            "value": "Si no aparece, toca Escribir la dirección. La mayoría de los hotspots muestran su dirección en su pantalla, por ejemplo 192.168.1.50. Para comprobarla, escríbela en Safari en este teléfono: debe abrirse la página del hotspot."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se non viene trovato, tocca Scrivi l'indirizzo. La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo, ad esempio 192.168.1.233. Per verificarlo, scrivilo in Safari su questo telefono: deve aprirsi la pagina dell'hotspot."
+            "value": "Se non viene trovato, tocca Scrivi l'indirizzo. La maggior parte degli hotspot mostra l'indirizzo sul proprio schermo, ad esempio 192.168.1.50. Per verificarlo, scrivilo in Safari su questo telefono: deve aprirsi la pagina dell'hotspot."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "見つからないときは「アドレスを入力」をタップします。多くのホットスポットは画面にアドレスを表示します（例：192.168.1.233）。確かめるには、この電話のSafariに入力してください。ホットスポットのページが開けば正解です。"
+            "value": "見つからないときは「アドレスを入力」をタップします。多くのホットスポットは画面にアドレスを表示します（例：192.168.1.50）。確かめるには、この電話のSafariに入力してください。ホットスポットのページが開けば正解です。"
           }
         }
       }
@@ -10528,31 +10528,31 @@
         }
       }
     },
-    "Type only the address, such as 192.168.1.233 or pi-star.local.": {
+    "Type only the address, such as 192.168.1.50 or pi-star.local.": {
       "extractionState": "manual",
       "localizations": {
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Πληκτρολογήστε μόνο τη διεύθυνση, π.χ. 192.168.1.233 ή pi-star.local."
+            "value": "Πληκτρολογήστε μόνο τη διεύθυνση, π.χ. 192.168.1.50 ή pi-star.local."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribe solo la dirección, por ejemplo 192.168.1.233 o pi-star.local."
+            "value": "Escribe solo la dirección, por ejemplo 192.168.1.50 o pi-star.local."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scrivi solo l'indirizzo, ad esempio 192.168.1.233 o pi-star.local."
+            "value": "Scrivi solo l'indirizzo, ad esempio 192.168.1.50 o pi-star.local."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アドレスだけを入力してください（例：192.168.1.233、pi-star.local）。"
+            "value": "アドレスだけを入力してください（例：192.168.1.50、pi-star.local）。"
           }
         }
       }
