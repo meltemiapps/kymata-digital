@@ -8,6 +8,7 @@ struct SettingsView: View {
     @Environment(RadioModel.self) private var radio
     @Environment(NetworkModel.self) private var network
     @Environment(\.modelContext) private var context
+    @Environment(\.openStationMenu) private var openStationMenu
     @State private var callsignLooksWrong = false
     @State private var confirmsErase = false
 
@@ -79,6 +80,12 @@ struct SettingsView: View {
                 port($settings.values.dstarHost.port)
                 Picker("Module", selection: $settings.values.dstarModule) { ForEach((65...90).map { String(UnicodeScalar($0)) }, id: \.self) { Text(verbatim: $0) } }
             }
+
+            SwiftUI.Section {
+                NavigationLink("Terms of use") { TermsView() }.accessibilityIdentifier("terms-link")
+                Button("Report or block a station") { openStationMenu(.typed) }.accessibilityIdentifier("report-station")
+                NavigationLink("Blocked stations") { BlockedView() }.accessibilityIdentifier("blocked-link")
+            } header: { Text("Safety on the air") } footer: { Text("Blocking works on this device only. It does not remove anyone from a radio network.") }
 
             SwiftUI.Section("Privacy and licence") {
                 NavigationLink("Zero Data Collection Privacy Manifesto") { PrivacyView() }.accessibilityIdentifier("privacy-link")
@@ -184,6 +191,7 @@ struct PrivacyView: View {
         ("antenna.radiowaves.left.and.right", "When you connect, the app talks straight to the reflector, BrandMeister server or hotspot you chose. They see your internet address, and your callsign or DMR ID when you identify yourself."),
         ("waveform", "Amateur radio is public. Anyone may hear, log or record what you transmit, and networks publish who was heard."),
         ("mic.fill", "The microphone is on only while you hold the talk key. Nothing is recorded."),
+        ("flag.fill", "If you report a station, your own email app sends the report to Meltemi Apps. We see what you write and your email address, and use them only to deal with the report."),
         ("trash.fill", "Erase everything at any time from Settings. Deleting the app removes your settings and logbook too."),
     ]
     var body: some View {

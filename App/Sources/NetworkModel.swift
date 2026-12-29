@@ -46,6 +46,7 @@ final class NetworkModel {
     init(settings: OperatorSettings, offline: Bool) { self.settings = settings; self.offline = offline }
 
     func callsign(for id: Int) -> String? { callsigns[id] }
+    func dmrID(for call: String) -> Int? { callsigns.first { $0.value == call }?.key }
 
     // MARK: Last heard
 

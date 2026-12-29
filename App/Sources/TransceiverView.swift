@@ -34,6 +34,7 @@ struct TransceiverView: View {
         ScrollView {
             VStack(spacing: 18) {
                 RadioDisplay()
+                HeardStationButton()
                 ChipRow {
                     ForEach(RadioMode.allCases) { mode in
                         GlassChip(isOn: settings.values.mode == mode) { radio.select(mode: mode) } label: { Text(verbatim: mode.pillTitle) }
@@ -165,7 +166,7 @@ struct RadioDisplay: View {
         case .timedOut: return "TIME OUT • RELEASE THE KEY"
         case .idle: break
         }
-        if let i = radio.incoming { return "Receiving \(i.call)" }
+        if let i = radio.incoming { return i.isBlocked ? "A blocked station is talking" : "Receiving \(i.call)" }
         if radio.linkState == .idle, network.dashboard == .live, let status = network.hotspotStatus {
             return status.isIdle ? "Hotspot: Ready" : "Hotspot: \(status.state)"
         }
@@ -183,9 +184,24 @@ struct RadioDisplay: View {
     private var detail: Text {
         if radio.ptt.state == .onAir { return Text("\(Duration.seconds(radio.remaining.rounded()).formatted(.time(pattern: .minuteSecond))) left") }
         if case .failed(let e) = radio.linkState { return Text(e.message) }
-        if let i = radio.incoming { return Text(verbatim: i.target) }
+        if let i = radio.incoming { return i.isBlocked ? Text("Its sound is off. Wait until it finishes before you talk.") : Text(verbatim: i.target) }
         if let heard = radio.lastHeard, radio.isLinked { return Text("Last heard: \(heard.call)") }
         return radio.isEcho ? Text("Echo test") : Text(verbatim: radio.channelName)
+    }
+}
+
+/// Who is talking, or who talked last, with a way to report or block them.
+struct HeardStationButton: View {
+    @Environment(RadioModel.self) private var radio
+    @Environment(OperatorSettings.self) private var settings
+    @Environment(\.openStationMenu) private var open
+    var body: some View {
+        if let s = radio.incoming ?? radio.lastHeard, !s.isBlocked, !radio.isEcho {
+            Button { open(Station(call: s.call, dmrID: s.sourceID, channel: "\(settings.values.mode.shortName) \(radio.channelName)")) } label: {
+                Label("Report or block \(s.call)", systemImage: "flag").font(.subheadline.weight(.semibold)).frame(maxWidth: .infinity, minHeight: 36)
+            }
+            .buttonStyle(.glass).accessibilityIdentifier("station-menu")
+        }
     }
 }
 
@@ -393,11 +409,15 @@ struct HotspotPanel: View {
                 }
             }.card()
             HotspotDashboard(limit: 5)
-            if !network.activity.isEmpty {
+            let activity = network.activity.filter { !settings.isBlocked($0.source, id: nil) }
+            if !activity.isEmpty {
                 VStack(alignment: .leading, spacing: 10) {
                     SectionTitle("Hotspot activity")
-                    ForEach(Array(network.activity.prefix(8).enumerated()), id: \.offset) { _, a in
-                        HStack { Text(verbatim: a.source).fontWeight(.semibold); Spacer(); Text(verbatim: "\(a.mode) \(a.destination)").foregroundStyle(Color.inkSoft) }
+                    ForEach(Array(activity.prefix(8).enumerated()), id: \.offset) { _, a in
+                        HStack {
+                            Text(verbatim: a.source).fontWeight(.semibold); Spacer(); Text(verbatim: "\(a.mode) \(a.destination)").foregroundStyle(Color.inkSoft)
+                            StationMenuButton(station: Station(call: a.source, dmrID: nil, channel: "\(a.mode) \(a.destination)"))
+                        }
                     }
                 }.card()
             }

@@ -10,7 +10,7 @@ final class RadioModel {
     enum LinkState: Equatable { case idle, linking, linked(String), failed(LinkError) }
     enum Problem: Equatable { case gate(PTTStateMachine.Denial), microphone, setup(Setup) }
     enum Setup: Equatable { case vocoder, network, reflector, hotspot }
-    struct Incoming: Equatable { var call: String, sourceID: Int?, target: String }
+    struct Incoming: Equatable { var call: String, sourceID: Int?, target: String, isBlocked = false }
     struct Contact: Equatable { var call: String, dmrID: Int?, start: Date }
 
     private(set) var linkState = LinkState.idle
@@ -26,6 +26,8 @@ final class RadioModel {
     var problem: Problem?
     /// Set when an over signed with 73 ends. The view saves it and clears it.
     var finishedContact: QSO?
+    /// Set when a live network is asked for before the terms are accepted. The view shows them and clears it.
+    var termsNeeded = false
 
     static let bars = 48
     private let settings: OperatorSettings, network: NetworkModel, audio: any AudioIO, loopbackOnly: Bool
@@ -34,6 +36,8 @@ final class RadioModel {
     @ObservationIgnored private var ticker: Task<Void, Never>?
     @ObservationIgnored private var pump: Task<Void, Never>?
     @ObservationIgnored private var keyIsDown = false
+    /// Stays set after a blocked over ends, because a voice chip can deliver its last sound late.
+    @ObservationIgnored private var muted = false
     @ObservationIgnored private var received = Peak()
     @ObservationIgnored private var sent = Peak()
 
@@ -121,8 +125,23 @@ final class RadioModel {
         }
     }
 
+    /// The echo channel stays on the device, so it needs no terms.
+    private func mayUseNetwork() -> Bool {
+        let ok = isEcho || settings.termsAccepted
+        if !ok { termsNeeded = true }
+        return ok
+    }
+
+    func block(_ s: BlockedStation) {
+        var s = s
+        if s.dmrID == nil { s.dmrID = network.dmrID(for: s.call) }
+        settings.block(s)
+        if var i = incoming, settings.isBlocked(i.call, id: i.sourceID) { muted = true; i.isBlocked = true; incoming = i; rxLevels = .init(repeating: 0, count: Self.bars) }
+        if let h = lastHeard, settings.isBlocked(h.call, id: h.sourceID) { lastHeard = nil }
+    }
+
     func connect() {
-        guard link == nil, let link = makeLink() else { return }
+        guard link == nil, mayUseNetwork(), let link = makeLink() else { return }
         self.link = link
         problem = nil; linkState = .linking
         audio.start()
@@ -147,15 +166,17 @@ final class RadioModel {
             disconnect(); linkState = .failed(error); Haptics.failure()
         case .receiving(let call, let id, let target):
             let name = call.isEmpty ? id.flatMap { network.callsign(for: $0) } ?? id.map { "ID \($0)" } ?? "?" : call
-            incoming = Incoming(call: name, sourceID: id, target: target)
-            lastHeard = incoming
-            audio.beginReceive()
+            // A blocked station still holds the channel, so the key stays locked until it finishes.
+            muted = settings.isBlocked(name, id: id)
+            incoming = Incoming(call: name, sourceID: id, target: target, isBlocked: muted)
+            if !muted { lastHeard = incoming; audio.beginReceive() }
         case .audio(let pcm):
+            guard !muted else { return }
             audio.play(pcm)
             if let bar = received.add(Self.level(pcm)) { push(bar, to: \.rxLevels) }
         case .receiveEnded:
             incoming = nil
-            if settings.values.courtesyTones { audio.tone(.over) }
+            if settings.values.courtesyTones && !muted { audio.tone(.over) }
             rxLevels = .init(repeating: 0, count: Self.bars)
         }
     }
@@ -165,6 +186,7 @@ final class RadioModel {
     func pressKey() {
         guard !keyIsDown else { return }
         keyIsDown = true; problem = nil
+        guard mayUseNetwork() else { return }
         if let denial = gate.denial { problem = .gate(denial); Haptics.failure(); return }
         Task {
             guard await audio.requestMicrophone() else { problem = .microphone; Haptics.failure(); return }

@@ -2482,5 +2482,245 @@
   "Buscar mi dispositivo AMBE",
   "Trova il mio dispositivo AMBE",
   "AMBEデバイスを探す"
+ ],
+ "Report or block %@": [
+  "Αναφορά ή αποκλεισμός %@",
+  "Denunciar o bloquear %@",
+  "Segnala o blocca %@",
+  "%@を報告またはブロック"
+ ],
+ "Harm to a child": [
+  "Βλάβη σε παιδί",
+  "Daño a un menor",
+  "Danno a un minore",
+  "子どもへの危害"
+ ],
+ "Never jam a channel, use a false callsign, send false distress calls, or broadcast music or advertising. Network operators and licensing authorities can act against people who do.": [
+  "Μην παρεμβάλλετε ποτέ ένα κανάλι, μη χρησιμοποιείτε ψευδές διακριτικό, μη στέλνετε ψευδείς κλήσεις κινδύνου και μη μεταδίδετε μουσική ή διαφημίσεις. Οι διαχειριστές των δικτύων και οι αρμόδιες αρχές μπορούν να λάβουν μέτρα.",
+  "No interfieras nunca un canal, no uses un indicativo falso, no envíes llamadas de socorro falsas ni emitas música o publicidad. Los operadores de la red y las autoridades pueden actuar contra quien lo haga.",
+  "Non disturbare mai un canale, non usare un nominativo falso, non inviare false chiamate di soccorso e non trasmettere musica o pubblicità. I gestori delle reti e le autorità possono intervenire contro chi lo fa.",
+  "妨害、偽のコールサインの使用、虚偽の遭難通信、音楽や広告の放送は決してしないでください。ネットワークの運営者や免許当局が措置を取ることがあります。"
+ ],
+ "This station sent no callsign or ID, so the app cannot block it.": [
+  "Αυτός ο σταθμός δεν έστειλε διακριτικό ή ID, οπότε η εφαρμογή δεν μπορεί να τον αποκλείσει.",
+  "Esta estación no envió indicativo ni ID, así que la aplicación no puede bloquearla.",
+  "Questa stazione non ha inviato nominativo né ID, quindi l'app non può bloccarla.",
+  "この局はコールサインもIDも送っていないため、ブロックできません。"
+ ],
+ "Callsign or DMR ID": [
+  "Διακριτικό ή DMR ID",
+  "Indicativo o DMR ID",
+  "Nominativo o DMR ID",
+  "コールサインまたはDMR ID"
+ ],
+ "Transmit only if you hold an amateur radio licence. Use your own callsign and follow the rules of your country and of the network.": [
+  "Εκπέμψτε μόνο αν έχετε άδεια ραδιοερασιτέχνη. Χρησιμοποιήστε το δικό σας διακριτικό και τηρήστε τους κανόνες της χώρας σας και του δικτύου.",
+  "Transmite solo si tienes licencia de radioaficionado. Usa tu propio indicativo y respeta las normas de tu país y de la red.",
+  "Trasmetti solo se hai una licenza di radioamatore. Usa il tuo nominativo e rispetta le regole del tuo Paese e della rete.",
+  "アマチュア無線の免許がある場合にのみ送信してください。自分のコールサインを使い、国とネットワークの規則を守ってください。"
+ ],
+ "OK": [
+  "OK",
+  "OK",
+  "OK",
+  "OK"
+ ],
+ "You can block any station. The app then turns its sound off and hides it on this device. It can still hear you, and other people still hear it.": [
+  "Μπορείτε να αποκλείσετε οποιονδήποτε σταθμό. Η εφαρμογή κλείνει τότε τον ήχο του και τον κρύβει σε αυτή τη συσκευή. Εκείνος μπορεί ακόμη να σας ακούει και οι άλλοι τον ακούνε ακόμη.",
+  "Puedes bloquear cualquier estación. La aplicación apaga su sonido y la oculta en este dispositivo. Aún puede oírte, y los demás aún la oyen.",
+  "Puoi bloccare qualsiasi stazione. L'app disattiva il suo audio e la nasconde su questo dispositivo. Può ancora sentirti e gli altri la sentono ancora.",
+  "どの局でもブロックできます。この端末では音声が消え、表示されなくなります。相手にはあなたの声が引き続き聞こえ、他の人には相手の声が引き続き聞こえます。"
+ ],
+ "Unblock %@": [
+  "Άρση αποκλεισμού %@",
+  "Desbloquear %@",
+  "Sblocca %@",
+  "%@のブロックを解除"
+ ],
+ "Threats, harassment or hate": [
+  "Απειλές, παρενόχληση ή μίσος",
+  "Amenazas, acoso u odio",
+  "Minacce, molestie o odio",
+  "脅迫・嫌がらせ・憎悪表現"
+ ],
+ "Block": [
+  "Αποκλεισμός",
+  "Bloquear",
+  "Blocca",
+  "ブロック"
+ ],
+ "The app turns the sound of a blocked station off and hides it from the lists. If it changes its callsign, you will hear it again. BrandMeister's Hoseline page plays everyone.": [
+  "Η εφαρμογή κλείνει τον ήχο ενός αποκλεισμένου σταθμού και τον κρύβει από τις λίστες. Αν αλλάξει διακριτικό, θα τον ακούσετε ξανά. Η σελίδα Hoseline του BrandMeister παίζει όλους τους σταθμούς.",
+  "La aplicación apaga el sonido de una estación bloqueada y la oculta de las listas. Si cambia de indicativo, volverás a oírla. La página Hoseline de BrandMeister reproduce a todos.",
+  "L'app disattiva l'audio di una stazione bloccata e la nasconde dagli elenchi. Se cambia nominativo, la sentirai di nuovo. La pagina Hoseline di BrandMeister riproduce tutti.",
+  "ブロックした局の音声は消え、一覧にも表示されません。相手がコールサインを変えると、また聞こえます。BrandMeisterのHoselineページではすべての局が再生されます。"
+ ],
+ "You speak in public. Anyone on the network may hear, log or record you. Meltemi Apps does not run these networks and does not check what people say on them.": [
+  "Μιλάτε δημόσια. Όποιος είναι στο δίκτυο μπορεί να σας ακούσει, να σας καταγράψει ή να σας ηχογραφήσει. Η Meltemi Apps δεν διαχειρίζεται αυτά τα δίκτυα και δεν ελέγχει όσα λέγονται σε αυτά.",
+  "Hablas en público. Cualquiera en la red puede oírte, registrarte o grabarte. Meltemi Apps no gestiona estas redes ni revisa lo que se dice en ellas.",
+  "Parli in pubblico. Chiunque sulla rete può ascoltarti, annotare i tuoi dati o registrarti. Meltemi Apps non gestisce queste reti e non controlla ciò che vi si dice.",
+  "交信は公開されます。ネットワーク上の誰もが聞き、記録し、録音できます。Meltemi Appsはこれらのネットワークを運営しておらず、発言の内容を確認していません。"
+ ],
+ "Blocking works on this device only. It does not remove anyone from a radio network.": [
+  "Ο αποκλεισμός ισχύει μόνο σε αυτή τη συσκευή. Δεν αφαιρεί κανέναν από το ραδιοδίκτυο.",
+  "El bloqueo solo funciona en este dispositivo. No expulsa a nadie de una red de radio.",
+  "Il blocco vale solo su questo dispositivo. Non rimuove nessuno da una rete radio.",
+  "ブロックはこの端末だけで有効です。無線ネットワークから誰かを除外するものではありません。"
+ ],
+ "Your email app opens with the report filled in. You can change it before you send it to Meltemi Apps.": [
+  "Ανοίγει η εφαρμογή email σας με έτοιμη την αναφορά. Μπορείτε να την αλλάξετε πριν τη στείλετε στη Meltemi Apps.",
+  "Se abre tu aplicación de correo con la denuncia ya escrita. Puedes cambiarla antes de enviarla a Meltemi Apps.",
+  "Si apre la tua app di posta con la segnalazione già compilata. Puoi modificarla prima di inviarla a Meltemi Apps.",
+  "報告が入力された状態でメールアプリが開きます。Meltemi Appsに送る前に変更できます。"
+ ],
+ "No email app": [
+  "Δεν υπάρχει εφαρμογή email",
+  "No hay aplicación de correo",
+  "Nessuna app di posta",
+  "メールアプリがありません"
+ ],
+ "Never transmit threats, harassment or hate, sexual content or swearing, anything that harms or exploits children, calls to violence, crime or self-harm, or other people's private details.": [
+  "Μην εκπέμπετε ποτέ απειλές, παρενόχληση ή μίσος, σεξουαλικό περιεχόμενο ή βρισιές, οτιδήποτε βλάπτει ή εκμεταλλεύεται παιδιά, παρότρυνση σε βία, έγκλημα ή αυτοτραυματισμό, ή προσωπικά στοιχεία άλλων.",
+  "No transmitas nunca amenazas, acoso u odio, contenido sexual o palabrotas, nada que dañe o explote a menores, llamadas a la violencia, al delito o a la autolesión, ni datos privados de otras personas.",
+  "Non trasmettere mai minacce, molestie o odio, contenuti sessuali o volgarità, nulla che danneggi o sfrutti i minori, inviti alla violenza, al crimine o all'autolesionismo, né dati privati di altre persone.",
+  "脅迫、嫌がらせ、憎悪表現、性的な内容、下品な言葉、子どもを傷つけたり搾取したりする内容、暴力・犯罪・自傷の呼びかけ、他人の個人情報を決して送信しないでください。"
+ ],
+ "Unblock": [
+  "Άρση αποκλεισμού",
+  "Desbloquear",
+  "Sblocca",
+  "ブロックを解除"
+ ],
+ "Sexual content or swearing": [
+  "Σεξουαλικό περιεχόμενο ή βρισιές",
+  "Contenido sexual o palabrotas",
+  "Contenuti sessuali o volgarità",
+  "性的な内容・下品な言葉"
+ ],
+ "Block this station": [
+  "Αποκλεισμός αυτού του σταθμού",
+  "Bloquear esta estación",
+  "Blocca questa stazione",
+  "この局をブロック"
+ ],
+ "Report or block a station": [
+  "Αναφορά ή αποκλεισμός σταθμού",
+  "Denunciar o bloquear una estación",
+  "Segnala o blocca una stazione",
+  "局を報告またはブロック"
+ ],
+ "A blocked station is talking": [
+  "Μιλά αποκλεισμένος σταθμός",
+  "Habla una estación bloqueada",
+  "Sta parlando una stazione bloccata",
+  "ブロック中の局が送信しています"
+ ],
+ "Blocked stations": [
+  "Αποκλεισμένοι σταθμοί",
+  "Estaciones bloqueadas",
+  "Stazioni bloccate",
+  "ブロック中の局"
+ ],
+ "Please read and accept these terms before you use a live radio network.": [
+  "Διαβάστε και αποδεχτείτε αυτούς τους όρους πριν χρησιμοποιήσετε ένα ζωντανό ραδιοδίκτυο.",
+  "Lee y acepta estas condiciones antes de usar una red de radio en directo.",
+  "Leggi e accetta queste condizioni prima di usare una rete radio dal vivo.",
+  "実際の無線ネットワークを使う前に、この規約を読んで同意してください。"
+ ],
+ "If you report a station, your own email app sends the report to Meltemi Apps. We see what you write and your email address, and use them only to deal with the report.": [
+  "Αν αναφέρετε έναν σταθμό, η αναφορά στέλνεται στη Meltemi Apps από τη δική σας εφαρμογή email. Βλέπουμε όσα γράφετε και τη διεύθυνση email σας, και τα χρησιμοποιούμε μόνο για την αναφορά.",
+  "Si denuncias una estación, tu propia aplicación de correo envía la denuncia a Meltemi Apps. Vemos lo que escribes y tu dirección de correo, y los usamos solo para tratar la denuncia.",
+  "Se segnali una stazione, la tua app di posta invia la segnalazione a Meltemi Apps. Vediamo ciò che scrivi e il tuo indirizzo email, e li usiamo solo per gestire la segnalazione.",
+  "局を報告すると、お使いのメールアプリからMeltemi Appsに報告が送られます。当方には報告の内容とメールアドレスが届き、報告への対応にのみ使用します。"
+ ],
+ "False callsign": [
+  "Ψευδές διακριτικό",
+  "Indicativo falso",
+  "Nominativo falso",
+  "偽のコールサイン"
+ ],
+ "Something else": [
+  "Κάτι άλλο",
+  "Otro motivo",
+  "Altro",
+  "その他"
+ ],
+ "Send the report to %@ from any email app.": [
+  "Στείλτε την αναφορά στο %@ από οποιαδήποτε εφαρμογή email.",
+  "Envía la denuncia a %@ desde cualquier aplicación de correo.",
+  "Invia la segnalazione a %@ da qualsiasi app di posta.",
+  "任意のメールアプリから%@に報告を送ってください。"
+ ],
+ "Block %@": [
+  "Αποκλεισμός %@",
+  "Bloquear %@",
+  "Blocca %@",
+  "%@をブロック"
+ ],
+ "You can report any station to Meltemi Apps. We read reports and may pass them to the people who run the network. We cannot remove anyone from a network ourselves.": [
+  "Μπορείτε να αναφέρετε οποιονδήποτε σταθμό στη Meltemi Apps. Διαβάζουμε τις αναφορές και ίσως τις προωθήσουμε στους διαχειριστές του δικτύου. Δεν μπορούμε να αφαιρέσουμε εμείς κάποιον από ένα δίκτυο.",
+  "Puedes denunciar cualquier estación a Meltemi Apps. Leemos las denuncias y podemos enviarlas a quienes gestionan la red. Nosotros no podemos expulsar a nadie de una red.",
+  "Puoi segnalare qualsiasi stazione a Meltemi Apps. Leggiamo le segnalazioni e possiamo inoltrarle a chi gestisce la rete. Noi non possiamo rimuovere nessuno da una rete.",
+  "どの局でもMeltemi Appsに報告できます。報告は当方が読み、ネットワークの運営者に伝えることがあります。当方がネットワークから局を除外することはできません。"
+ ],
+ "Accept": [
+  "Αποδοχή",
+  "Aceptar",
+  "Accetta",
+  "同意する"
+ ],
+ "Reason": [
+  "Λόγος",
+  "Motivo",
+  "Motivo",
+  "理由"
+ ],
+ "Its sound is off. Wait until it finishes before you talk.": [
+  "Ο ήχος του είναι κλειστός. Περιμένετε να τελειώσει πριν μιλήσετε.",
+  "Su sonido está apagado. Espera a que termine antes de hablar.",
+  "Il suo audio è disattivato. Aspetta che finisca prima di parlare.",
+  "音声は消しています。送信が終わるまでお待ちください。"
+ ],
+ "Copy the report": [
+  "Αντιγραφή αναφοράς",
+  "Copiar la denuncia",
+  "Copia la segnalazione",
+  "報告をコピー"
+ ],
+ "Jamming, music or advertising": [
+  "Παρεμβολές, μουσική ή διαφημίσεις",
+  "Interferencias, música o publicidad",
+  "Disturbi, musica o pubblicità",
+  "妨害・音楽・広告"
+ ],
+ "These terms are about how you use live networks. They take nothing away from your rights under the GPLv3 licence.": [
+  "Αυτοί οι όροι αφορούν τη χρήση των ζωντανών δικτύων. Δεν περιορίζουν τα δικαιώματά σας από την άδεια GPLv3.",
+  "Estas condiciones tratan de cómo usas las redes en directo. No te quitan ningún derecho de la licencia GPLv3.",
+  "Queste condizioni riguardano l'uso delle reti dal vivo. Non tolgono nulla ai tuoi diritti previsti dalla licenza GPLv3.",
+  "この規約は、実際のネットワークの使い方に関するものです。GPLv3ライセンスによる権利を制限するものではありません。"
+ ],
+ "Write the report": [
+  "Σύνταξη αναφοράς",
+  "Escribir la denuncia",
+  "Scrivi la segnalazione",
+  "報告を書く"
+ ],
+ "Terms of use": [
+  "Όροι χρήσης",
+  "Condiciones de uso",
+  "Condizioni d'uso",
+  "利用規約"
+ ],
+ "Safety on the air": [
+  "Ασφάλεια στον αέρα",
+  "Seguridad en el aire",
+  "Sicurezza in aria",
+  "交信の安全"
+ ],
+ "Report": [
+  "Αναφορά",
+  "Denunciar",
+  "Segnala",
+  "報告"
  ]
 }

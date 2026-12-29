@@ -14,6 +14,24 @@ import Testing
     }
 }
 
+@Suite struct BlockedStationTests {
+    @Test func matchesTheHomeCallsign() {
+        let b = BlockedStation.of("M0DEMO D", id: nil)
+        #expect(b.call == "M0DEMO")
+        for c in ["M0DEMO", "m0demo", "M0DEMO-9", "M0DEMO   B", "SV8/M0DEMO/P", "M0DEMO/M"] { #expect(b.matches(c, id: nil), "\(c)") }
+        for c in ["M0DEMP", "M0DEM", "2M0DEMO", "", "?", "ID 2341234"] { #expect(!b.matches(c, id: nil), "\(c)") }
+    }
+    @Test func matchesByID() {
+        let both = BlockedStation.of("SV9DEMO", id: 2_021_234)
+        #expect(both.matches("ID 2021234", id: 2_021_234) && both.matches("SV9DEMO", id: nil) && both.matches("SV9DEMO", id: 2_021_235))
+        #expect(!both.matches("?", id: nil))
+        #expect(BlockedStation.typed(" 2341234 ") == BlockedStation(call: "", dmrID: 2_341_234))
+        #expect(BlockedStation.of("ID 2341234", id: 2_341_234).title == "ID 2341234")
+        for t in ["", "12", "hello", "?"] { #expect(BlockedStation.typed(t).isEmpty, "\(t)") }
+        #expect(!BlockedStation.of("?", id: nil).matches("?", id: nil))
+    }
+}
+
 @Suite struct PhoneticsTests {
     @Test func spellsCallsign() { #expect(Phonetics.spell("m0abc") == "Mike Zero Alfa Bravo Charlie") }
     @Test func spellsPortable() { #expect(Phonetics.spell("SV8X/P") == "Sierra Victor Eight X-ray Stroke Papa") }

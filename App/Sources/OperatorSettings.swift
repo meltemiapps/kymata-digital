@@ -19,13 +19,19 @@ final class OperatorSettings {
     enum Secret: String, CaseIterable { case apiToken = "brandmeister-api-token", hotspotPassword = "brandmeister-hotspot-password", remotePassword = "hotspot-remote-password", openSpotPassword = "openspot-password" }
 
     var values: Values { didSet { if values != oldValue { save() } } }
+    /// Kept apart from Values so settings saved by older versions still load.
+    struct Safety: Codable, Equatable { var acceptedTerms = 0, blocked: [BlockedStation] = [] }
+    var safety: Safety { didSet { if safety != oldValue { defaults.set(try? JSONEncoder().encode(safety), forKey: Self.safetyKey) } } }
     private(set) var savedSecrets: Set<Secret> = []
     private let defaults: UserDefaults, keychain: KeychainStore
-    private static let key = "operator"
+    private static let key = "operator", safetyKey = "safety"
+    /// Goes up when the terms change in a way that needs a new yes.
+    static let terms = 1
 
     init(defaults: UserDefaults, keychain: KeychainStore) {
         self.defaults = defaults; self.keychain = keychain
         values = defaults.data(forKey: Self.key).flatMap { try? JSONDecoder().decode(Values.self, from: $0) } ?? Values()
+        safety = defaults.data(forKey: Self.safetyKey).flatMap { try? JSONDecoder().decode(Safety.self, from: $0) } ?? Safety()
         // iOS keeps keychain items when an app is deleted, so a fresh install clears what an old one left.
         if !defaults.bool(forKey: "installed") {
             for s in Secret.allCases { try? keychain.delete(s.rawValue) }
@@ -42,8 +48,8 @@ final class OperatorSettings {
     }
     func eraseAll() {
         for s in Secret.allCases { try? keychain.delete(s.rawValue) }
-        savedSecrets = []; values = Values()
-        defaults.removeObject(forKey: Self.key)
+        savedSecrets = []; values = Values(); safety = Safety()
+        defaults.removeObject(forKey: Self.key); defaults.removeObject(forKey: Self.safetyKey)
     }
 
     var dmrID: Int? { Int(values.dmrID).flatMap { DMRID.isValid($0) ? $0 : nil } }
@@ -53,9 +59,19 @@ final class OperatorSettings {
     var scriptCallsign: String { callsignIsValid ? values.callsign : "N0CALL" }
     var talkgroups: [Talkgroup] { Talkgroup.presets + values.customTalkgroups }
 
+    var termsAccepted: Bool { safety.acceptedTerms >= Self.terms }
+    func acceptTerms() { safety.acceptedTerms = Self.terms }
+    func isBlocked(_ name: String, id: Int?) -> Bool { safety.blocked.contains { $0.matches(name, id: id) } }
+    func block(_ s: BlockedStation) {
+        guard !s.isEmpty else { return }
+        safety.blocked = safety.blocked.filter { $0.call != s.call || $0.dmrID != s.dmrID } + [s]
+    }
+    func unblock(_ s: BlockedStation) { safety.blocked.removeAll { $0 == s } }
+
     static let testDefaults = UserDefaults(suiteName: "kymata.uitest") ?? .standard
     static func prepareForTesting(_ arguments: [String]) {
         testDefaults.removePersistentDomain(forName: "kymata.uitest")
+        if !arguments.contains("-terms") { testDefaults.set(try? JSONEncoder().encode(Safety(acceptedTerms: terms)), forKey: safetyKey) }
         guard arguments.contains("-licensed") else { return }
         var v = Values()
         v.callsign = "SV9DEMO"; v.dmrID = "2021234"; v.licenceConfirmed = true

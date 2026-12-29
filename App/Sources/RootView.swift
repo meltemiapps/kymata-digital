@@ -26,6 +26,7 @@ struct RootView: View {
     @Environment(RadioModel.self) private var radio
     @State private var section = Section.radio
     @State private var loggedCall: String?
+    @State private var station: Station?
 
     var body: some View {
         Group {
@@ -70,6 +71,9 @@ struct RootView: View {
             }
         }
         .animation(.snappy, value: loggedCall)
+        .environment(\.openStationMenu) { station = $0 }
+        .sheet(item: $station) { StationSheet(station: $0) }
+        .sheet(isPresented: Binding(get: { radio.termsNeeded }, set: { radio.termsNeeded = $0 })) { TermsSheet() }
         // The key must never stay down when the operator cannot see it.
         .onChange(of: phase) { _, new in if new != .active { radio.releaseKey() } }
     }

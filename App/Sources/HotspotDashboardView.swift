@@ -15,7 +15,7 @@ struct HotspotDashboard: View {
                 HotspotAddressCard()
             } else {
                 statusCard
-                if !network.hotspotHeard.isEmpty { heardCard }
+                if !heard.isEmpty { heardCard }
             }
         }
         .onAppear { network.watchDashboard() }
@@ -90,12 +90,13 @@ struct HotspotDashboard: View {
         return String(format: "%.3f MHz", v)
     }
 
+    private var heard: [HotspotHeard] { network.hotspotHeard.filter { !settings.isBlocked($0.callsign, id: nil) } }
     private var heardCard: some View {
         VStack(alignment: .leading, spacing: 12) {
             SectionTitle("Heard by my hotspot")
-            ForEach(network.hotspotHeard.prefix(limit)) { h in
+            ForEach(heard.prefix(limit)) { h in
                 HotspotHeardRow(heard: h)
-                if h.id != network.hotspotHeard.prefix(limit).last?.id { Divider() }
+                if h.id != heard.prefix(limit).last?.id { Divider() }
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading).card()
@@ -106,6 +107,7 @@ struct HotspotDashboard: View {
 struct HotspotHeardRow: View {
     let heard: HotspotHeard
     var body: some View {
+        HStack(spacing: 6) {
         HStack(alignment: .firstTextBaseline, spacing: 12) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(verbatim: heard.callsign).font(.body.weight(.semibold)).foregroundStyle(Color.ink)
@@ -124,6 +126,8 @@ struct HotspotHeardRow: View {
             }
         }
         .accessibilityElement(children: .combine)
+            StationMenuButton(station: Station(call: heard.callsign, dmrID: nil, channel: "\(heard.mode) \(heard.target)"))
+        }
     }
 }
 

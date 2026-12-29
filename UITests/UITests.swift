@@ -166,6 +166,40 @@ final class UITests: XCTestCase {
         shot("dmr-hotspot")
     }
 
+    func testTermsBeforeLiveNetwork() {
+        launch("-terms")
+        chip("reflector-M17-M17").tap()
+        element("link-button").tap()
+        XCTAssert(element("terms-accept").waitForExistence(timeout: 5), "terms come before a live network")
+        shot("terms")
+        element("terms-accept").tap()
+        XCTAssert(app.staticTexts["Listening"].waitForExistence(timeout: 5))
+    }
+
+    func testReportAndBlock() {
+        launch("-licensed")
+        open("log", "Logbook")
+        app.segmentedControls.buttons.element(boundBy: 2).tap()
+        element("hotspot-find").tap()
+        XCTAssert(element("found-192.168.1.50").waitForExistence(timeout: 5)); element("found-192.168.1.50").tap()
+        // The card names itself for the other tests, so its buttons are found by label.
+        let menu = app.buttons["Report or block W1DEMO"]
+        XCTAssert(menu.waitForExistence(timeout: 5)); menu.tap()
+        XCTAssert(element("report-send").waitForExistence(timeout: 5) && element("block").exists)
+        shot("station-sheet")
+        element("block").tap()
+        XCTAssert(element("unblock").waitForExistence(timeout: 3))
+        element("station-done").tap()
+        XCTAssert(app.buttons["Report or block SV9DEMO"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["Report or block W1DEMO"].exists, "a blocked station is hidden")
+        open("settings", "Settings")
+        let link = element("blocked-link"); scroll(to: link); link.tap()
+        XCTAssert(element("unblock-W1DEMO").waitForExistence(timeout: 5))
+        shot("blocked")
+        element("unblock-W1DEMO").tap()
+        XCTAssertFalse(element("unblock-W1DEMO").exists)
+    }
+
     func testListenAndAMBESetup() {
         launch("-licensed")
         chip("mode-dmr").tap()

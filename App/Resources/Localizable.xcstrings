@@ -523,6 +523,35 @@
         }
       }
     },
+    "A blocked station is talking": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μιλά αποκλεισμένος σταθμός"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habla una estación bloqueada"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sta parlando una stazione bloccata"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロック中の局が送信しています"
+          }
+        }
+      }
+    },
     "A color code from 0 to 15 keeps nearby repeaters apart. Your radio must use the same one as the repeater or hotspot, or it stays silent.": {
       "extractionState": "manual",
       "localizations": {
@@ -809,6 +838,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "アカデミー"
+          }
+        }
+      }
+    },
+    "Accept": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποδοχή"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aceptar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accetta"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同意する"
           }
         }
       }
@@ -1364,6 +1422,151 @@
         }
       }
     },
+    "Block": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποκλεισμός"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocca"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロック"
+          }
+        }
+      }
+    },
+    "Block %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποκλεισμός %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocca %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@をブロック"
+          }
+        }
+      }
+    },
+    "Block this station": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποκλεισμός αυτού του σταθμού"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear esta estación"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocca questa stazione"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この局をブロック"
+          }
+        }
+      }
+    },
+    "Blocked stations": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποκλεισμένοι σταθμοί"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estaciones bloqueadas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stazioni bloccate"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロック中の局"
+          }
+        }
+      }
+    },
+    "Blocking works on this device only. It does not remove anyone from a radio network.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο αποκλεισμός ισχύει μόνο σε αυτή τη συσκευή. Δεν αφαιρεί κανέναν από το ραδιοδίκτυο."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El bloqueo solo funciona en este dispositivo. No expulsa a nadie de una red de radio."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il blocco vale solo su questo dispositivo. Non rimuove nessuno da una rete radio."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロックはこの端末だけで有効です。無線ネットワークから誰かを除外するものではありません。"
+          }
+        }
+      }
+    },
     "BrandMeister cannot be reached. Check your internet connection.": {
       "extractionState": "manual",
       "localizations": {
@@ -1737,6 +1940,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "コールサイン"
+          }
+        }
+      }
+    },
+    "Callsign or DMR ID": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διακριτικό ή DMR ID"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicativo o DMR ID"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nominativo o DMR ID"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コールサインまたはDMR ID"
           }
         }
       }
@@ -2404,6 +2636,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "交信完了。73！"
+          }
+        }
+      }
+    },
+    "Copy the report": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αντιγραφή αναφοράς"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar la denuncia"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia la segnalazione"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "報告をコピー"
           }
         }
       }
@@ -3452,6 +3713,35 @@
         }
       }
     },
+    "False callsign": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ψευδές διακριτικό"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicativo falso"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nominativo falso"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偽のコールサイン"
+          }
+        }
+      }
+    },
     "Filter": {
       "extractionState": "manual",
       "localizations": {
@@ -3883,6 +4173,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハードウェア"
+          }
+        }
+      }
+    },
+    "Harm to a child": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βλάβη σε παιδί"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daño a un menor"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Danno a un minore"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "子どもへの危害"
           }
         }
       }
@@ -4496,6 +4815,35 @@
         }
       }
     },
+    "If you report a station, your own email app sends the report to Meltemi Apps. We see what you write and your email address, and use them only to deal with the report.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αν αναφέρετε έναν σταθμό, η αναφορά στέλνεται στη Meltemi Apps από τη δική σας εφαρμογή email. Βλέπουμε όσα γράφετε και τη διεύθυνση email σας, και τα χρησιμοποιούμε μόνο για την αναφορά."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si denuncias una estación, tu propia aplicación de correo envía la denuncia a Meltemi Apps. Vemos lo que escribes y tu dirección de correo, y los usamos solo para tratar la denuncia."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se segnali una stazione, la tua app di posta invia la segnalazione a Meltemi Apps. Vediamo ciò che scrivi e il tuo indirizzo email, e li usiamo solo per gestire la segnalazione."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局を報告すると、お使いのメールアプリからMeltemi Appsに報告が送られます。当方には報告の内容とメールアドレスが届き、報告への対応にのみ使用します。"
+          }
+        }
+      }
+    },
     "In every case the app only reads. It never changes your hotspot, and sound stays on your radio.": {
       "extractionState": "manual",
       "localizations": {
@@ -4583,6 +4931,35 @@
         }
       }
     },
+    "Its sound is off. Wait until it finishes before you talk.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο ήχος του είναι κλειστός. Περιμένετε να τελειώσει πριν μιλήσετε."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Su sonido está apagado. Espera a que termine antes de hablar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il suo audio è disattivato. Aspetta che finisca prima di parlare."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声は消しています。送信が終わるまでお待ちください。"
+          }
+        }
+      }
+    },
     "Its voice coder, Codec2, is open": {
       "extractionState": "manual",
       "localizations": {
@@ -4608,6 +4985,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "音声コーデックのCodec2がオープンだから"
+          }
+        }
+      }
+    },
+    "Jamming, music or advertising": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Παρεμβολές, μουσική ή διαφημίσεις"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interferencias, música o publicidad"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disturbi, musica o pubblicità"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "妨害・音楽・広告"
           }
         }
       }
@@ -6062,6 +6468,64 @@
         }
       }
     },
+    "Never jam a channel, use a false callsign, send false distress calls, or broadcast music or advertising. Network operators and licensing authorities can act against people who do.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μην παρεμβάλλετε ποτέ ένα κανάλι, μη χρησιμοποιείτε ψευδές διακριτικό, μη στέλνετε ψευδείς κλήσεις κινδύνου και μη μεταδίδετε μουσική ή διαφημίσεις. Οι διαχειριστές των δικτύων και οι αρμόδιες αρχές μπορούν να λάβουν μέτρα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No interfieras nunca un canal, no uses un indicativo falso, no envíes llamadas de socorro falsas ni emitas música o publicidad. Los operadores de la red y las autoridades pueden actuar contra quien lo haga."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non disturbare mai un canale, non usare un nominativo falso, non inviare false chiamate di soccorso e non trasmettere musica o pubblicità. I gestori delle reti e le autorità possono intervenire contro chi lo fa."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "妨害、偽のコールサインの使用、虚偽の遭難通信、音楽や広告の放送は決してしないでください。ネットワークの運営者や免許当局が措置を取ることがあります。"
+          }
+        }
+      }
+    },
+    "Never transmit threats, harassment or hate, sexual content or swearing, anything that harms or exploits children, calls to violence, crime or self-harm, or other people's private details.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μην εκπέμπετε ποτέ απειλές, παρενόχληση ή μίσος, σεξουαλικό περιεχόμενο ή βρισιές, οτιδήποτε βλάπτει ή εκμεταλλεύεται παιδιά, παρότρυνση σε βία, έγκλημα ή αυτοτραυματισμό, ή προσωπικά στοιχεία άλλων."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No transmitas nunca amenazas, acoso u odio, contenido sexual o palabrotas, nada que dañe o explote a menores, llamadas a la violencia, al delito o a la autolesión, ni datos privados de otras personas."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non trasmettere mai minacce, molestie o odio, contenuti sessuali o volgarità, nulla che danneggi o sfrutti i minori, inviti alla violenza, al crimine o all'autolesionismo, né dati privati di altre persone."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脅迫、嫌がらせ、憎悪表現、性的な内容、下品な言葉、子どもを傷つけたり搾取したりする内容、暴力・犯罪・自傷の呼びかけ、他人の個人情報を決して送信しないでください。"
+          }
+        }
+      }
+    },
     "New contact": {
       "extractionState": "manual",
       "localizations": {
@@ -6261,6 +6725,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "まだ交信がありません"
+          }
+        }
+      }
+    },
+    "No email app": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν υπάρχει εφαρμογή email"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay aplicación de correo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna app di posta"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メールアプリがありません"
           }
         }
       }
@@ -6493,6 +6986,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "何もいらない"
+          }
+        }
+      }
+    },
+    "OK": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         }
       }
@@ -7019,6 +7541,35 @@
         }
       }
     },
+    "Please read and accept these terms before you use a live radio network.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαβάστε και αποδεχτείτε αυτούς τους όρους πριν χρησιμοποιήσετε ένα ζωντανό ραδιοδίκτυο."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee y acepta estas condiciones antes de usar una red de radio en directo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi e accetta queste condizioni prima di usare una rete radio dal vivo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実際の無線ネットワークを使う前に、この規約を読んで同意してください。"
+          }
+        }
+      }
+    },
     "Port": {
       "extractionState": "manual",
       "localizations": {
@@ -7425,6 +7976,35 @@
         }
       }
     },
+    "Reason": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λόγος"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motivo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motivo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "理由"
+          }
+        }
+      }
+    },
     "Receiving %@": {
       "extractionState": "manual",
       "localizations": {
@@ -7570,6 +8150,93 @@
         }
       }
     },
+    "Report": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναφορά"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denunciar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segnala"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "報告"
+          }
+        }
+      }
+    },
+    "Report or block %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναφορά ή αποκλεισμός %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denunciar o bloquear %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segnala o blocca %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@を報告またはブロック"
+          }
+        }
+      }
+    },
+    "Report or block a station": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναφορά ή αποκλεισμός σταθμού"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denunciar o bloquear una estación"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segnala o blocca una stazione"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局を報告またはブロック"
+          }
+        }
+      }
+    },
     "Report received": {
       "extractionState": "manual",
       "localizations": {
@@ -7682,6 +8349,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "パソコンのプログラムで動かします。ネットワーク上に読み取れるものがありません。"
+          }
+        }
+      }
+    },
+    "Safety on the air": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ασφάλεια στον αέρα"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguridad en el aire"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sicurezza in aria"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交信の安全"
           }
         }
       }
@@ -7976,6 +8672,35 @@
         }
       }
     },
+    "Send the report to %@ from any email app.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Στείλτε την αναφορά στο %@ από οποιαδήποτε εφαρμογή email."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envía la denuncia a %@ desde cualquier aplicación de correo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invia la segnalazione a %@ da qualsiasi app di posta."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任意のメールアプリから%@に報告を送ってください。"
+          }
+        }
+      }
+    },
     "Server": {
       "extractionState": "manual",
       "localizations": {
@@ -8117,6 +8842,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "設定"
+          }
+        }
+      }
+    },
+    "Sexual content or swearing": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σεξουαλικό περιεχόμενο ή βρισιές"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contenido sexual o palabrotas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contenuti sessuali o volgarità"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "性的な内容・下品な言葉"
           }
         }
       }
@@ -8407,6 +9161,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "ほかの局が話しています。終わるまでお待ちください。"
+          }
+        }
+      }
+    },
+    "Something else": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κάτι άλλο"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otro motivo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altro"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その他"
           }
         }
       }
@@ -9223,6 +10006,35 @@
         }
       }
     },
+    "Terms of use": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όροι χρήσης"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condiciones de uso"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condizioni d'uso"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用規約"
+          }
+        }
+      }
+    },
     "That address is not usable. Check the host name and port in Settings.": {
       "extractionState": "manual",
       "localizations": {
@@ -9451,6 +10263,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "180秒で送信は自動的に止まります。ほかの局にも順番が回るよう、1分以内を目安にしましょう。"
+          }
+        }
+      }
+    },
+    "The app turns the sound of a blocked station off and hides it from the lists. If it changes its callsign, you will hear it again. BrandMeister's Hoseline page plays everyone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή κλείνει τον ήχο ενός αποκλεισμένου σταθμού και τον κρύβει από τις λίστες. Αν αλλάξει διακριτικό, θα τον ακούσετε ξανά. Η σελίδα Hoseline του BrandMeister παίζει όλους τους σταθμούς."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La aplicación apaga el sonido de una estación bloqueada y la oculta de las listas. Si cambia de indicativo, volverás a oírla. La página Hoseline de BrandMeister reproduce a todos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app disattiva l'audio di una stazione bloccata e la nasconde dagli elenchi. Se cambia nominativo, la sentirai di nuovo. La pagina Hoseline di BrandMeister riproduce tutti."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロックした局の音声は消え、一覧にも表示されません。相手がコールサインを変えると、また聞こえます。BrandMeisterのHoselineページではすべての局が再生されます。"
           }
         }
       }
@@ -9890,6 +10731,35 @@
         }
       }
     },
+    "These terms are about how you use live networks. They take nothing away from your rights under the GPLv3 licence.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτοί οι όροι αφορούν τη χρήση των ζωντανών δικτύων. Δεν περιορίζουν τα δικαιώματά σας από την άδεια GPLv3."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estas condiciones tratan de cómo usas las redes en directo. No te quitan ningún derecho de la licencia GPLv3."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Queste condizioni riguardano l'uso delle reti dal vivo. Non tolgono nulla ai tuoi diritti previsti dalla licenza GPLv3."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この規約は、実際のネットワークの使い方に関するものです。GPLv3ライセンスによる権利を制限するものではありません。"
+          }
+        }
+      }
+    },
     "This app is independent. DMR, D-STAR, YSF, NXDN, AMBE, BrandMeister, MMDVM, Pi-Star, ThumbDV and DVMEGA are names or trademarks of their owners, used only to say what the app works with.": {
       "extractionState": "manual",
       "localizations": {
@@ -10031,6 +10901,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "このモードにはお手持ちのAMBEハードウェアが必要です。設定でアドレスを追加してください。"
+          }
+        }
+      }
+    },
+    "This station sent no callsign or ID, so the app cannot block it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτός ο σταθμός δεν έστειλε διακριτικό ή ID, οπότε η εφαρμογή δεν μπορεί να τον αποκλείσει."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta estación no envió indicativo ni ID, así que la aplicación no puede bloquearla."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa stazione non ha inviato nominativo né ID, quindi l'app non può bloccarla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この局はコールサインもIDも送っていないため、ブロックできません。"
+          }
+        }
+      }
+    },
+    "Threats, harassment or hate": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απειλές, παρενόχληση ή μίσος"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amenazas, acoso u odio"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minacce, molestie o odio"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脅迫・嫌がらせ・憎悪表現"
           }
         }
       }
@@ -10234,6 +11162,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "トランシーバー"
+          }
+        }
+      }
+    },
+    "Transmit only if you hold an amateur radio licence. Use your own callsign and follow the rules of your country and of the network.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εκπέμψτε μόνο αν έχετε άδεια ραδιοερασιτέχνη. Χρησιμοποιήστε το δικό σας διακριτικό και τηρήστε τους κανόνες της χώρας σας και του δικτύου."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transmite solo si tienes licencia de radioaficionado. Usa tu propio indicativo y respeta las normas de tu país y de la red."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasmetti solo se hai una licenza di radioamatore. Usa il tuo nominativo e rispetta le regole del tuo Paese e della rete."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アマチュア無線の免許がある場合にのみ送信してください。自分のコールサインを使い、国とネットワークの規則を守ってください。"
           }
         }
       }
@@ -10640,6 +11597,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "英国全域"
+          }
+        }
+      }
+    },
+    "Unblock": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άρση αποκλεισμού"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sblocca"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロックを解除"
+          }
+        }
+      }
+    },
+    "Unblock %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άρση αποκλεισμού %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sblocca %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@のブロックを解除"
           }
         }
       }
@@ -11485,6 +12500,35 @@
         }
       }
     },
+    "Write the report": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σύνταξη αναφοράς"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir la denuncia"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi la segnalazione"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "報告を書く"
+          }
+        }
+      }
+    },
     "YSF": {
       "extractionState": "manual",
       "localizations": {
@@ -11539,6 +12583,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "YSFはYaesu System Fusionのことで、C4FM変調を使います。無線機がデジタルとFMを自動で切り替えるので、始めやすいモードです。"
+          }
+        }
+      }
+    },
+    "You can block any station. The app then turns its sound off and hides it on this device. It can still hear you, and other people still hear it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μπορείτε να αποκλείσετε οποιονδήποτε σταθμό. Η εφαρμογή κλείνει τότε τον ήχο του και τον κρύβει σε αυτή τη συσκευή. Εκείνος μπορεί ακόμη να σας ακούει και οι άλλοι τον ακούνε ακόμη."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes bloquear cualquier estación. La aplicación apaga su sonido y la oculta en este dispositivo. Aún puede oírte, y los demás aún la oyen."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puoi bloccare qualsiasi stazione. L'app disattiva il suo audio e la nasconde su questo dispositivo. Può ancora sentirti e gli altri la sentono ancora."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どの局でもブロックできます。この端末では音声が消え、表示されなくなります。相手にはあなたの声が引き続き聞こえ、他の人には相手の声が引き続き聞こえます。"
+          }
+        }
+      }
+    },
+    "You can report any station to Meltemi Apps. We read reports and may pass them to the people who run the network. We cannot remove anyone from a network ourselves.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μπορείτε να αναφέρετε οποιονδήποτε σταθμό στη Meltemi Apps. Διαβάζουμε τις αναφορές και ίσως τις προωθήσουμε στους διαχειριστές του δικτύου. Δεν μπορούμε να αφαιρέσουμε εμείς κάποιον από ένα δίκτυο."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes denunciar cualquier estación a Meltemi Apps. Leemos las denuncias y podemos enviarlas a quienes gestionan la red. Nosotros no podemos expulsar a nadie de una red."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puoi segnalare qualsiasi stazione a Meltemi Apps. Leggiamo le segnalazioni e possiamo inoltrarle a chi gestisce la rete. Noi non possiamo rimuovere nessuno da una rete."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どの局でもMeltemi Appsに報告できます。報告は当方が読み、ネットワークの運営者に伝えることがあります。当方がネットワークから局を除外することはできません。"
           }
         }
       }
@@ -11626,6 +12728,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "ホットスポットの状態（例：Listening DMR）、周波数、カラーコード、中継した各通話とトークグループが表示されます。送信中は通話がまだ続いていることを示します。各通話には無線機からかネットワークからかが表示されます。"
+          }
+        }
+      }
+    },
+    "You speak in public. Anyone on the network may hear, log or record you. Meltemi Apps does not run these networks and does not check what people say on them.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μιλάτε δημόσια. Όποιος είναι στο δίκτυο μπορεί να σας ακούσει, να σας καταγράψει ή να σας ηχογραφήσει. Η Meltemi Apps δεν διαχειρίζεται αυτά τα δίκτυα και δεν ελέγχει όσα λέγονται σε αυτά."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hablas en público. Cualquiera en la red puede oírte, registrarte o grabarte. Meltemi Apps no gestiona estas redes ni revisa lo que se dice en ellas."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parli in pubblico. Chiunque sulla rete può ascoltarti, annotare i tuoi dati o registrarti. Meltemi Apps non gestisce queste reti e non controlla ciò che vi si dice."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交信は公開されます。ネットワーク上の誰もが聞き、記録し、録音できます。Meltemi Appsはこれらのネットワークを運営しておらず、発言の内容を確認していません。"
           }
         }
       }
@@ -11771,6 +12902,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "コールサイン、ID、設定、ログはこのデバイスに保存されます。キーとパスワードはキーチェーンに保存されます。"
+          }
+        }
+      }
+    },
+    "Your email app opens with the report filled in. You can change it before you send it to Meltemi Apps.": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίγει η εφαρμογή email σας με έτοιμη την αναφορά. Μπορείτε να την αλλάξετε πριν τη στείλετε στη Meltemi Apps."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se abre tu aplicación de correo con la denuncia ya escrita. Puedes cambiarla antes de enviarla a Meltemi Apps."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si apre la tua app di posta con la segnalazione già compilata. Puoi modificarla prima di inviarla a Meltemi Apps."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "報告が入力された状態でメールアプリが開きます。Meltemi Appsに送る前に変更できます。"
           }
         }
       }

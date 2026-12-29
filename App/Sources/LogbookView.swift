@@ -142,6 +142,7 @@ struct ContactEditor: View {
 struct HeardList: View {
     @Environment(NetworkModel.self) private var network
     @Environment(OperatorSettings.self) private var settings
+    private var visible: [HeardCall] { network.calls.filter { !settings.isBlocked($0.callsign, id: $0.sourceID) } }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -151,9 +152,9 @@ struct HeardList: View {
                     GlassChip(isOn: network.feedTalkgroup == tg.id) { network.startFeed(talkgroup: tg.id) } label: { Text(verbatim: "TG \(tg.id)") }
                 }
             }.padding(.horizontal, 20)
-            List(network.calls) { HeardRow(call: $0).listRowBackground(Color.surface) }
+            List(visible) { HeardRow(call: $0).listRowBackground(Color.surface) }
                 .scrollContentBackground(.hidden)
-                .overlay { FeedPlaceholder() }
+                .overlay { FeedPlaceholder(isEmpty: visible.isEmpty) }
         }
         .onAppear { network.startFeed(talkgroup: network.feedTalkgroup) }
         .onDisappear { network.stopFeed() }
@@ -165,11 +166,12 @@ struct HeardList: View {
 struct HeardColumn: View {
     @Environment(NetworkModel.self) private var network
     @Environment(OperatorSettings.self) private var settings
+    private var visible: [HeardCall] { network.calls.filter { !settings.isBlocked($0.callsign, id: $0.sourceID) } }
     var body: some View {
         VStack(spacing: 10) {
             SectionTitle("Last heard on TG \(String(settings.values.talkgroup))").padding(.horizontal, 20).padding(.top, 20)
-            List(network.calls) { HeardRow(call: $0).listRowBackground(Color.surface) }
-                .scrollContentBackground(.hidden).overlay { FeedPlaceholder() }
+            List(visible) { HeardRow(call: $0).listRowBackground(Color.surface) }
+                .scrollContentBackground(.hidden).overlay { FeedPlaceholder(isEmpty: visible.isEmpty) }
         }
         .onAppear { network.startFeed(talkgroup: settings.values.talkgroup) }
         .onDisappear { network.stopFeed() }
@@ -177,9 +179,10 @@ struct HeardColumn: View {
 }
 
 struct FeedPlaceholder: View {
+    let isEmpty: Bool
     @Environment(NetworkModel.self) private var network
     var body: some View {
-        if network.calls.isEmpty {
+        if isEmpty {
             switch network.feed {
             case .connecting: ProgressView("Connecting...")
             case .offline: ContentUnavailableView("Last heard is offline", systemImage: "wifi.slash", description: Text("Trying again shortly."))
@@ -192,6 +195,7 @@ struct FeedPlaceholder: View {
 struct HeardRow: View {
     let call: HeardCall
     var body: some View {
+        HStack(spacing: 6) {
         VStack(alignment: .leading, spacing: 4) {
             HStack(alignment: .firstTextBaseline) {
                 Text(verbatim: call.callsign).font(.headline).foregroundStyle(Color.ink)
@@ -207,5 +211,7 @@ struct HeardRow: View {
             }.font(.subheadline).foregroundStyle(Color.inkSoft)
         }
         .accessibilityElement(children: .combine)
+            StationMenuButton(station: Station(call: call.callsign, dmrID: call.sourceID, channel: "DMR TG \(call.talkgroup)"))
+        }
     }
 }

@@ -27,7 +27,8 @@ import Testing
         defaults = UserDefaults(suiteName: suite)!
         defaults.removePersistentDomain(forName: suite)
     }
-    func settings() -> OperatorSettings { OperatorSettings(defaults: defaults, keychain: keychain) }
+    /// Terms accepted, as after the first launch. dmrAsksForItsHardware checks the terms themselves.
+    func settings() -> OperatorSettings { let s = OperatorSettings(defaults: defaults, keychain: keychain); s.acceptTerms(); return s }
 
     @Test func settingsSurviveRelaunch() throws {
         let a = settings()
@@ -96,7 +97,9 @@ import Testing
     }
     @Test func dmrAsksForItsHardware() {
         let s = settings(), r = RadioModel(settings: s, network: NetworkModel(settings: s, offline: true), audio: SilentAudio(), loopbackOnly: false)
-        s.values.mode = .dmr
+        s.values.mode = .dmr; s.safety = .init()
+        r.connect(); #expect(r.termsNeeded && r.problem == nil, "terms come first")
+        s.acceptTerms(); r.termsNeeded = false
         r.connect(); #expect(r.problem == .gate(.invalidCallsign))
         s.values.callsign = "SV9DEMO"; r.connect(); #expect(r.problem == .gate(.missingDMRID))
         s.values.dmrID = "2021234"; r.connect(); #expect(r.problem == .setup(.vocoder))

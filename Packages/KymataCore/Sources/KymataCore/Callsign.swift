@@ -27,6 +27,33 @@ public enum Callsign {
     }
 }
 
+/// A station the operator does not want to hear. Networks name stations by callsign, by DMR ID or by both.
+public struct BlockedStation: Codable, Hashable, Sendable {
+    public var call: String
+    public var dmrID: Int?
+    public init(call: String, dmrID: Int? = nil) { self.call = call; self.dmrID = dmrID }
+
+    public var isEmpty: Bool { call.isEmpty && dmrID == nil }
+    public var title: String { call.isEmpty ? "ID \(dmrID.map(String.init) ?? "")" : call }
+    public func matches(_ name: String, id: Int?) -> Bool {
+        (dmrID != nil && dmrID == id) || (!call.isEmpty && call == Self.key(name))
+    }
+
+    public static func of(_ name: String, id: Int?) -> BlockedStation { BlockedStation(call: key(name), dmrID: id) }
+    /// What the operator types: a callsign, or a DMR ID.
+    public static func typed(_ text: String) -> BlockedStation {
+        let t = text.trimmingCharacters(in: .whitespaces)
+        if let id = Int(t) { return BlockedStation(call: "", dmrID: DMRID.isValid(id) ? id : nil) }
+        return of(t, id: nil)
+    }
+    /// The home callsign, without the module or device that M17 and D-STAR add: "M0DEMO D" and "M0DEMO-9" both give "M0DEMO".
+    static func key(_ name: String) -> String {
+        let first = name.trimmingCharacters(in: .whitespaces).split(whereSeparator: { " -._".contains($0) }).first.map(String.init) ?? ""
+        let base = Callsign.base(first)
+        return Callsign.isValid(base) ? base : ""
+    }
+}
+
 /// ICAO/ITU/NATO spelling alphabet.
 public enum Phonetics {
     static let words: [Character: String] = [
