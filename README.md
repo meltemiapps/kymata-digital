@@ -1,6 +1,6 @@
 # Kymata Digital
 
-<a href="https://apps.apple.com/app/id6846518423"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+<a href="https://apps.apple.com/app/id6846518423"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a> <a href="https://play.google.com/store/apps/details?id=uk.co.meltemiapps.kymatadigital"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="60"></a>
 
 Website: [meltemiapps.co.uk/kymata-digital](https://meltemiapps.co.uk/kymata-digital/)
 
